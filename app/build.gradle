@@ -19,7 +19,7 @@ android {
         // Play (fork Sport Dash de FIMMA): paquete propio; GitHub/F-Droid conservan el del proyecto original
         applicationId play ? 'com.fimma.sportdash' : 'com.stradaos.launcher'
         // Android 4.1+: el objetivo del proyecto es revivir pantallas de carro antiguas.
-        minSdk play ? 23 : 16
+        minSdk play ? 24 : 16
         // 28 a propósito: mantiene el comportamiento probado en pantallas viejas y nuevas (Play exige 36).
         targetSdk play ? 36 : 28
         versionCode play ? 1 : 87
