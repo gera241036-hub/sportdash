@@ -23,7 +23,7 @@ public class Updates {
     public static final String SITE_URL = "https://" + OWNER + ".github.io/" + REPO + "/";
     /** Ficha de StradaOS en Google Play (mismo paquete que la de GitHub). */
     /** Dónde está publicado el código de Sport Dash (GPL-3.0). Vacío = no se muestra la fila en Acerca de. */
-    public static final String FORK_URL = "";
+    public static final String FORK_URL = "https://github.com/gera241036-hub/sportdash";
     public static final String PLAY_URL = "https://play.google.com/store/apps/details?id=com.fimma.sportdash";
     /** Ficha de StradaOS Link en Google Play (P5): la versión de Play manda ahí el código QR del panel del celular. */
     public static final String LINK_PLAY_URL = "https://play.google.com/store/apps/details?id=com.stradaos.link";
