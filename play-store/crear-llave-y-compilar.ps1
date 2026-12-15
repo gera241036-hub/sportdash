@@ -3,6 +3,7 @@
 $ErrorActionPreference = 'Stop'
 $ks = "$HOME\sportdash-upload.jks"
 $env:JAVA_HOME = 'D:\Dev\Herramientas\jdk-21\jdk-21.0.13.1+2'
+$env:ANDROID_HOME = "$env:LOCALAPPDATA\Android\Sdk"
 $keytool = "$env:JAVA_HOME\bin\keytool.exe"
 if (-not (Test-Path $ks)) {
     & $keytool -genkeypair -v -keystore $ks -alias sportdash -keyalg RSA -keysize 2048 -validity 10000 -dname "CN=FIMMA, O=FIMMA, C=MX"
