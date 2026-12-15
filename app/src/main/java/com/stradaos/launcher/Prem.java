@@ -10,13 +10,15 @@ import android.graphics.Canvas;
 final class Prem {
     private Prem() { }
 
-    static final String[] IDS = {Aurora.ID, Cobalto.ID, Faro.ID, Carbono.ID, Cards.ID, Cockpit.ID, Mirage.ID};
+    // Canal.SOLO_LIBRES (Google Play): solo los temas gratuitos; los de pago son del proyecto original y no se venden aquí
+    static final String[] IDS = Canal.SOLO_LIBRES ? new String[]{Swift.ID, Aurora.ID, Cobalto.ID}
+        : new String[]{Aurora.ID, Cobalto.ID, Faro.ID, Carbono.ID, Cards.ID, Cockpit.ID, Mirage.ID, Swift.ID};
     static String style = Aurora.ID;
 
-    static boolean known(String id) { return Aurora.ID.equals(id) || Cobalto.ID.equals(id) || Faro.ID.equals(id) || Carbono.ID.equals(id) || Cards.ID.equals(id) || Cockpit.ID.equals(id) || Mirage.ID.equals(id); }
+    static boolean known(String id) { if (Canal.SOLO_LIBRES && !free(id)) return false; return Aurora.ID.equals(id) || Cobalto.ID.equals(id) || Faro.ID.equals(id) || Carbono.ID.equals(id) || Cards.ID.equals(id) || Cockpit.ID.equals(id) || Mirage.ID.equals(id) || Swift.ID.equals(id); }
 
     /** Temas premium que se regalan a todos (lanzamiento de la 2.24). Los que vengan después se desbloquean con una donación (Fase 3). */
-    static boolean free(String id) { return Aurora.ID.equals(id) || Cobalto.ID.equals(id); }
+    static boolean free(String id) { return Aurora.ID.equals(id) || Cobalto.ID.equals(id) || Swift.ID.equals(id); }
     /** Cuántos temas se desbloquean con donación. Con dos o más, la app ofrece sola el paquete de 8 USD por dos temas. */
     static int paidCount() {
         int n = 0;
@@ -27,6 +29,7 @@ final class Prem {
     static boolean forceBundle;
     static boolean bundle() { return forceBundle || paidCount() >= 2; }
     static boolean cob() { return Cobalto.ID.equals(style); }
+    static boolean swift() { return Swift.ID.equals(style); }
     static boolean faro() { return Faro.ID.equals(style); }
     static boolean carb() { return Carbono.ID.equals(style); }
     static boolean cards() { return Cards.ID.equals(style); }
@@ -34,12 +37,14 @@ final class Prem {
     /** Mirage Glass (2.46): vidrio sobre un fondo elegido; no es de la familia Faro (arma todo con sus propias piezas). */
     static boolean mirage() { return Mirage.ID.equals(style); }
     /** Faro, Carbono, Premium Cards y Sport Cockpit comparten el mapa limpio y las piezas de las tarjetas. */
-    static boolean faroFam() { return faro() || carb() || cards() || cockpit(); }
+    static boolean faroFam() { return faro() || carb() || cards() || cockpit() || swift(); }
     /** Solo Aurora tiene «Solo mapa» (Cobalto y Faro son fijos). */
     static boolean mapOnlyOk() { return Aurora.ID.equals(style); }
 
-    static String name(String id) { return Cobalto.ID.equals(id) ? "Cobalto" : Faro.ID.equals(id) ? "Faro" : Carbono.ID.equals(id) ? "Carbono" : Cards.ID.equals(id) ? "Premium Cards" : Cockpit.ID.equals(id) ? "Sport Cockpit" : Mirage.ID.equals(id) ? "Mirage Glass" : "Aurora"; }
+    static String name(String id) { return Swift.ID.equals(id) ? "Sport Red" : Cobalto.ID.equals(id) ? "Cobalto" : Faro.ID.equals(id) ? "Faro" : Carbono.ID.equals(id) ? "Carbono" : Cards.ID.equals(id) ? "Premium Cards" : Cockpit.ID.equals(id) ? "Sport Cockpit" : Mirage.ID.equals(id) ? "Mirage Glass" : "Aurora"; }
     static String desc(String id) {
+        if (Swift.ID.equals(id))
+            return "Negro carbón con rojo sport. Un hatchback deportivo rojo rueda a la velocidad real, con tacómetro, faros que siguen las luces del carro y animación de arranque con sonido de motor.";
         if (Mirage.ID.equals(id))
             return "Tarjetas de vidrio sobre el fondo de pantalla que elijas (9 incluidos o una imagen tuya). La ventana del celular de StradaOS Link va a un costado y, sin celular, muestra el mapa en vivo. La hora, el clima, el velocímetro en sus tres estilos y el reproductor con la carátula detrás del vidrio. Toca sostenido un espacio libre del fondo para cambiarlo.";
         if (Cockpit.ID.equals(id))
@@ -90,7 +95,8 @@ final class Prem {
             return b;
         }
         Canvas c = new Canvas(b);
-        if (cockpit()) Cockpit.paint(c, bw, bh, light, accent);
+        if (swift()) Swift.paint(c, bw, bh, light);
+        else if (cockpit()) Cockpit.paint(c, bw, bh, light, accent);
         else if (cards()) Cards.paint(c, bw, bh, light, accent);
         else if (carb()) Carbono.paint(c, bw, bh, light, accent);
         else if (faro()) Faro.paint(c, bw, bh, light, accent);

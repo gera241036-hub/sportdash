@@ -873,7 +873,7 @@ class PhonePanel extends FrameLayout implements TextureView.SurfaceTextureListen
         steps.setOrientation(LinearLayout.VERTICAL);
         String[][] st = {
             {"Instala StradaOS Link", Canal.PLAY ? "En tu celular Android (5 o más nuevo): escanea el código o búscala en Google Play."
-                : "En tu celular Android (5 o más nuevo): escanea el código o entra a la página de StradaOS."},
+                : "En tu celular Android (5 o más nuevo): escanea el código o entra a la página de Sport Dash."},
             {"Conecta los dos a la misma red", "Lo más fácil: la pantalla se conecta al punto de acceso (hotspot) del celular."},
             {"Toca «Transmitir» en el celular", "Android te pide permiso cada vez. El sonido sigue por el Bluetooth del carro."},
         };
@@ -931,7 +931,7 @@ class PhonePanel extends FrameLayout implements TextureView.SurfaceTextureListen
         nl.topMargin = px(12);
         box.addView(note, nl);
         LinkServer ls = LinkServer.get();
-        if (host.testBuild() && ls != null && ls.decError != null) {      // StradaOS Prueba: por qué no se vio el video
+        if (host.testBuild() && ls != null && ls.decError != null) {      // Sport Dash Prueba: por qué no se vio el video
             TextView de = tv("Decodificador: " + ls.decError + " · Android " + android.os.Build.VERSION.SDK_INT + " · "
                     + android.os.Build.MANUFACTURER + " " + android.os.Build.MODEL, 11, ObdDialogs.DANGER, false);
             de.setSingleLine(false);

@@ -211,6 +211,16 @@ public class Main extends Activity {
         if (getPackageName().endsWith(".debug") && getIntent() != null && "saltar".equals(getIntent().getStringExtra("prueba")))
             prefs.edit().putBoolean("setup_done", true).apply();
         migrateOrSetup();
+        // primer arranque de este fork: Swift Sport como tema y el modo «Sistema», que sigue las luces del carro
+        if (!prefs.getBoolean("swift_init", false))
+            prefs.edit().putBoolean("swift_init", true).putString("premium_theme", Swift.ID).putString("theme", "system").putString("speed_unit", "kmh").apply();
+        // 2.º ajuste del fork: seguir las luces del carro (pantallas FYT) o la hora, y mostrar las RPM reales del escáner
+        if (!prefs.getBoolean("swift_init2", false)) {
+            SharedPreferences.Editor e = prefs.edit().putBoolean("swift_init2", true).putBoolean("speedo_rpm", true);
+            if ("generic".equals(prefs.getString("hw", "generic"))) e.putString("hw", "auto");
+            e.putString("theme", Fyt.detect(this) ? "system" : "auto");
+            e.apply();
+        }
         if (Canal.PLAY) Pay.init(this, new Runnable() { public void run() { playOwnedChanged(); } });
         testHook(getIntent());
         applyTheme();
@@ -364,7 +374,7 @@ public class Main extends Activity {
     /** El celular empezó a sonar por Bluetooth. */
     private void onPhoneStartedBt() {
         if (!btAutoOn()) return;
-        if (SystemClock.elapsedRealtime() - startedAt < 60000) { BtBridge.log("no se cambió: StradaOS acaba de arrancar"); return; }
+        if (SystemClock.elapsedRealtime() - startedAt < 60000) { BtBridge.log("no se cambió: Sport Dash acaba de arrancar"); return; }
         String top = topPackage();
         if (top != null && (top.contains("btphone") || top.contains("dialer") || top.contains("incallui"))) { BtBridge.log("no se cambió: llamada en curso"); return; }
         if ("Android Auto".equals(curSource) && aaRunning()) { BtBridge.log("no se cambió: Android Auto tiene el sonido"); return; }
@@ -514,7 +524,7 @@ public class Main extends Activity {
         front = true;
         if (videoCard != null) videoCard.onResume();
         Obd.addListener(obdWatch);
-        try { odoFromObd(); } catch (Throwable ignored) { }   // lo recorrido con el escáner mientras StradaOS estaba detrás
+        try { odoFromObd(); } catch (Throwable ignored) { }   // lo recorrido con el escáner mientras Sport Dash estaba detrás
         if (homeFixing && SDK < 29) h.postDelayed(new Runnable() { public void run() { homeResult(); } }, 700);
         immersive();
         if (SDK >= 23 && !askedPerms) {
@@ -778,6 +788,7 @@ public class Main extends Activity {
                     ComponentName g = btMusicApp();
                     btExportRun(BtExport.candidates(Main.this, g != null ? g.getPackageName() : null), Backup.primary());
                 }
+                else if (v.startsWith("obd-swift:") && swiftScene != null) { String[] q = v.substring(10).split(","); swiftScene.setObd(Float.parseFloat(q[0]), Float.parseFloat(q[1]), Float.parseFloat(q[2])); }
                 else if (v.startsWith("boton:")) dockMenu(Integer.parseInt(v.substring(6)), null);
                 else if (v.startsWith("elegir:")) pickDock(Integer.parseInt(v.substring(7)), null);
                 else if ("cajon".equals(v)) openDrawer();
@@ -792,14 +803,14 @@ public class Main extends Activity {
                     // 2.35 r7: la ventana de «Nueva versión» con notas en español e inglés (sale la del idioma elegido)
                     Updates.Release r = new Updates.Release();
                     r.version = "9.9.9";
-                    r.notes = "# StradaOS 9.9.9\n\n- **Prueba.** Notas en español.\n\n[](#lang-en)\n# StradaOS 9.9.9 (English)\n\n- **Test.** Notes in English.\n\n---\n**Cómo instalar:** …";
+                    r.notes = "# Sport Dash 9.9.9\n\n- **Prueba.** Notas en español.\n\n[](#lang-en)\n# Sport Dash 9.9.9 (English)\n\n- **Test.** Notes in English.\n\n---\n**Cómo instalar:** …";
                     updateDialog(r);
                 }
                 // 2.41: la misma ventana con la marca «[](#sin-aviso)» en las notas: sin el aviso contra estafas
                 else if ("actualizacion-sin-aviso".equals(v)) {
                     Updates.Release r = new Updates.Release();
                     r.version = "9.9.9";
-                    r.notes = "# StradaOS 9.9.9\n\n- **Prueba.** Sin aviso.\n\n[](#sin-aviso)\n\n[](#lang-en)\n# StradaOS 9.9.9 (English)\n\n- **Test.** No notice.";
+                    r.notes = "# Sport Dash 9.9.9\n\n- **Prueba.** Sin aviso.\n\n[](#sin-aviso)\n\n[](#lang-en)\n# Sport Dash 9.9.9 (English)\n\n- **Test.** No notice.";
                     updateDialog(r);
                 }
                 else if ("obd-elegir".equals(v)) obdDialogs().pickAdapter();
@@ -880,7 +891,7 @@ public class Main extends Activity {
                     // (con coma: «|» lo corta la consola del equipo)
                     String[] a = v.substring(7).split(",");
                     NowPlaying.Track t = new NowPlaying.Track();
-                    t.origin = "rcc"; t.title = a[0].replace('_', ' '); t.artist = "StradaOS"; t.source = "Android Auto";
+                    t.origin = "rcc"; t.title = a[0].replace('_', ' '); t.artist = "Sport Dash"; t.source = "Android Auto";
                     t.durationMs = a.length > 1 ? Long.parseLong(a[1]) * 1000 : -1; t.playing = true;
                     showTrack(t);
                 }
@@ -914,8 +925,8 @@ public class Main extends Activity {
                     long ps = Long.parseLong(a[1]), ds = Long.parseLong(a[2]);
                     String prog = String.format(Locale.US, "%02d:%02d / %02d:%02d", ps / 60, ps % 60, ds / 60, ds % 60);
                     java.util.List<String> tx = new java.util.ArrayList<String>();
-                    tx.add(a[0].replace('_', ' ')); tx.add("StradaOS"); tx.add(prog);
-                    NotifArt.lastTitle = tx.get(0); NotifArt.lastArtist = "StradaOS";
+                    tx.add(a[0].replace('_', ' ')); tx.add("Sport Dash"); tx.add(prog);
+                    NotifArt.lastTitle = tx.get(0); NotifArt.lastArtist = "Sport Dash";
                     NotifArt.lastPosMs = ps * 1000; NotifArt.lastDurMs = ds * 1000; NotifArt.lastPlaying = Boolean.TRUE;
                     NotifArt.lastTexts = tx; NotifArt.lastAt = SystemClock.elapsedRealtime();
                     applyAaNotif(curArt, tx);
@@ -923,7 +934,7 @@ public class Main extends Activity {
                 else if ("pista-demo".equals(v) || v.startsWith("pista-demo:")) {
                     // canción de ejemplo con duración y posición, para ver la línea de tiempo en las capturas
                     // («pista-demo:Night_Drive» cambia el título; «_» = espacio)
-                    curTitle = v.length() > 11 ? v.substring(11).replace('_', ' ') : "Canción de prueba"; curArtist = "StradaOS"; curSource = "Bluetooth";
+                    curTitle = v.length() > 11 ? v.substring(11).replace('_', ' ') : "Canción de prueba"; curArtist = "Sport Dash"; curSource = "Bluetooth";
                     durMs = 215000; posBaseMs = 68000; posBaseAt = SystemClock.elapsedRealtime(); posKnown = true; playingState = false;
                     // carátula de ejemplo (degradado con una nota), sin portadas reales
                     int az = 400;
@@ -1295,7 +1306,7 @@ public class Main extends Activity {
                     // ida y vuelta: se guarda una copia, se cambian datos, se restaura y deben volver los de antes
                     prefs.edit().putString("car_name", "Carro de prueba").putFloat("odo_base_km", 12345.5f).putInt("accent", 0xFF2D7FF9).apply();
                     String json = Backup.build(Main.this);
-                    File f = Backup.save(Main.this, Backup.primary(), "StradaOS-backup-prueba.json", json);
+                    File f = Backup.save(Main.this, Backup.primary(), "Sport Dash-backup-prueba.json", json);
                     prefs.edit().putString("car_name", "Otro").putFloat("odo_base_km", 1f).remove("accent").putString("maint", "[]").apply();
                     String err = Backup.apply(Main.this, new String(Backup.readAll(new java.io.FileInputStream(f)), "UTF-8"));
                     boolean ok = err == null && "Carro de prueba".equals(prefs.getString("car_name", "")) && prefs.getFloat("odo_base_km", 0) == 12345.5f
@@ -1346,7 +1357,7 @@ public class Main extends Activity {
             if (ppanel != null && ppanel.isOpen()) ppanel.close();
             if (settingsView != null) closeSettings();
             closeDrawer();
-        } catch (Throwable e) { android.util.Log.w("StradaOS", "Inicio: " + e); }
+        } catch (Throwable e) { android.util.Log.w("Sport Dash", "Inicio: " + e); }
     }
 
     @Override
@@ -1516,6 +1527,16 @@ public class Main extends Activity {
         build0(W, H);
         attachVehicle();
         attachPhone();
+        if (!swiftBooted) swiftBoot();
+    }
+
+    /** La animación ya salió en este proceso (no se repite al rearmar la pantalla). */
+    private static boolean swiftBooted;
+
+    private void swiftBoot() {
+        if (root == null || !premium || !Prem.swift()) return;
+        swiftBooted = true;
+        SwiftBoot.play(root, prefs.getBoolean("swift_sound", false));
     }
 
     private void build0(int W, int H) {
@@ -2440,7 +2461,7 @@ public class Main extends Activity {
     private void oilSetup() {
         new TB(this, dlg())
             .setTitle("Recordatorio de cambio de aceite")
-            .setMessage("StradaOS no puede leer el kilometraje del tablero del carro. Escríbelo una vez y StradaOS le irá sumando lo que recorras con el GPS, para avisarte cuando toque el cambio.\n\nDe vez en cuando puedes corregirlo con el valor real del tablero.")
+            .setMessage("Sport Dash no puede leer el kilometraje del tablero del carro. Escríbelo una vez y Sport Dash le irá sumando lo que recorras con el GPS, para avisarte cuando toque el cambio.\n\nDe vez en cuando puedes corregirlo con el valor real del tablero.")
             .setPositiveButton("Empezar", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) {
                 askOilUnit(new Runnable() { public void run() {
                     askOdo(new Runnable() { public void run() {
@@ -2539,7 +2560,7 @@ public class Main extends Activity {
 
     /** Aviso en el inicio cuando toca el cambio. «Aún no» lo vuelve a mostrar tras 100 km (60 mi). */
     private android.app.Dialog oilDlg;
-    private static boolean oilLater;   // cerró el aviso sin elegir: se vuelve a mostrar la próxima vez que abra StradaOS
+    private static boolean oilLater;   // cerró el aviso sin elegir: se vuelve a mostrar la próxima vez que abra Sport Dash
 
     private boolean oilAlert() {
         if (oilLater || (oilDlg != null && oilDlg.isShowing())) return false;
@@ -2896,7 +2917,7 @@ public class Main extends Activity {
                 if (!prefs.contains("odo_base_km")) {
                     new TB(Main.this, dlg())
                         .setTitle("Kilometraje del tablero")
-                        .setMessage("StradaOS no puede leer el kilometraje del carro. Escríbelo una vez y StradaOS le suma lo que recorras con el GPS.")
+                        .setMessage("Sport Dash no puede leer el kilometraje del carro. Escríbelo una vez y Sport Dash le suma lo que recorras con el GPS.")
                         .setPositiveButton("Escribirlo", new DialogInterface.OnClickListener() { public void onClick(DialogInterface dd, int ww) {
                             askOilUnit(new Runnable() { public void run() { askOdo(askKm); } });
                         }})
@@ -3921,7 +3942,7 @@ public class Main extends Activity {
                     startActivity(new Intent(Settings.ACTION_APPLICATION_DETAILS_SETTINGS, Uri.parse("package:" + getPackageName()))
                         .addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
                     toast("Permisos → Ubicación → Permitir");
-                } catch (Throwable e) { toast("Activa la ubicación para StradaOS en los ajustes de la pantalla"); }
+                } catch (Throwable e) { toast("Activa la ubicación para Sport Dash en los ajustes de la pantalla"); }
             }
             prefs.edit().putBoolean("loc_asked", true).apply();
         } else if (st == 2) {
@@ -3946,7 +3967,7 @@ public class Main extends Activity {
         String head = "Permiso de ubicación: " + (st == 1 ? "NO (toca el letrero del mapa)" : "sí")
             + "\nGPS del equipo: " + (!hasGps ? "no encontrado" : gpsOn ? "encendido" : "apagado")
             + " · ubicación por red: " + (netOn ? "encendida" : "apagada")
-            + "\nÚltima señal: " + (ago < 0 ? "ninguna desde que abrió StradaOS" : ago < 120 ? "hace " + ago + " s" : "hace " + (ago / 60) + " min")
+            + "\nÚltima señal: " + (ago < 0 ? "ninguna desde que abrió Sport Dash" : ago < 120 ? "hace " + ago + " s" : "hace " + (ago / 60) + " min")
             + (gpsStartAt > 0 ? "\nBuscando desde hace " + ((SystemClock.elapsedRealtime() - gpsStartAt) / 60000) + " min" : "")
             + (hasGps ? "\n" + Sats.line() : "");
         return I18n.lines(head + "\n\n" + (liveMap != null ? liveMap.diag() : "Mapa en vivo apagado"));
@@ -4712,7 +4733,7 @@ public class Main extends Activity {
         if (Prem.cockpit()) { cockpitMetrics(); return; }
         if (Prem.cards()) { cardsMetrics(); return; }
         if (Prem.carb()) { carbMetrics(); return; }
-        if (Prem.faro()) { faroMetrics(); return; }
+        if (Prem.faro() || Prem.swift()) { faroMetrics(); return; }
         if (Prem.cob()) { cobaltoMetrics(); return; }
         if (mapOnly) premHeadH = 0;
         else if (vertical) premHeadH = 92 + 8 + (shortVertical ? 150 : 172);
@@ -4734,12 +4755,12 @@ public class Main extends Activity {
 
     private void buildPremium() {
         carCard = null; mapGauge = null; mapGaugeBox = null; carGauge = null; chipTv = null; carDataTv = null;
-        faroGauge = null; faroBar = null; faroWxIc = null; faroMaintBox = null; faroPillTv = null; carbMaintBox = null; carbRpm = null;
+        swiftScene = null; faroGauge = null; faroBar = null; faroWxIc = null; faroMaintBox = null; faroPillTv = null; carbMaintBox = null; carbRpm = null;
         if (Prem.mirage()) { buildMirage(); setGps(false, 0); return; }
         if (Prem.cockpit()) { buildCockpit(); setGps(false, 0); return; }
         if (Prem.cards()) { buildCards(); setGps(false, 0); return; }
         if (Prem.carb()) { buildCarbono(); setGps(false, 0); return; }
-        if (Prem.faro()) { buildFaro(); setGps(false, 0); return; }
+        if (Prem.faro() || Prem.swift()) { buildFaro(); setGps(false, 0); return; }
         buildPremiumTop();
         buildAaCard();
         if (mapOnly) premiumDetached();
@@ -5050,7 +5071,7 @@ public class Main extends Activity {
         faroPlH = showPlayer ? (vertical ? 80 : 74) : 0;
         faroPlY = bottom - faroPlH;
         float above = faroPlY - (showPlayer ? 10 : 0);   // donde terminan el mapa y las tarjetas
-        boolean wx = prefs.getBoolean("weather_on", true);
+        boolean wx = prefs.getBoolean("weather_on", true) && !Prem.swift();
         if (vertical) {
             float rh = shortVertical ? 300 : Math.max(300, Math.min(470, boardH * 0.36f));
             float ry = above - rh;
@@ -5073,6 +5094,21 @@ public class Main extends Activity {
             faroWxY = mapY; faroWxH = wx ? Math.round(mapH * 0.54f) : 0;
             faroPlX = rx0; faroPlW = W0 - 12 - rx0;
         }
+        if (!vertical && Prem.swift()) {
+            float colW = Math.round((W0 - 36) * 0.52f), rowH = Math.round(boardH * 0.34f), rowY0 = boardH - 8 - rowH, half = (colW - 10) / 2;
+            faroColX = 12; faroColY = top; faroColW = colW; faroColH = rowY0 - 8 - top;
+            float rx0 = faroColX + colW + 12;
+            faroTopX = rx0; mapX = rx0; mapY = top + topH + 4; mapW = W0 - 12 - rx0;
+            mapH = Math.max(120, (showPlayer ? bottom : above) - mapY);   // la música va abajo a la izquierda: el mapa baja hasta la barra de apps
+            faroPlX = 12; faroPlW = Math.round(colW * 0.62f);
+            faroPlY = rowY0; faroPlH = rowH;
+            faroWxY = rowY0; faroWxH = 0;
+            faroRX = showPlayer ? 12 + faroPlW + 10 : 12; faroRW = showPlayer ? colW - faroPlW - 10 : colW;
+            faroMtY = rowY0; faroMtH = rowH;
+            cardH = mapH; rowY = mapY; insL = insR = 0;
+            carX = audX = 16; audW = 248;
+            return;
+        }
         faroMtY = wx ? faroWxY + faroWxH + 10 : faroWxY;
         faroMtH = (vertical ? faroColY + faroColH : mapY + mapH) - faroMtY;
         cardH = mapH; rowY = mapY; insL = insR = 0;
@@ -5090,11 +5126,11 @@ public class Main extends Activity {
             place(board, sh, mapX - 8, mapY - 8, mapW + 16, mapH + 16);
         }
         buildAaCard();
-        buildFaroColumn();
+        if (Prem.swift()) buildSwiftColumn(); else buildFaroColumn();
         if (faroWxH > 0) buildFaroWeather(faroRX, faroWxY, faroRW, faroWxH);
         else { faroWxIc = null; panelWx = null; }
         buildFaroMaint(faroRX, faroMtY, faroRW, faroMtH);
-        if (showPlayer) buildFaroPlayer(faroPlX, faroPlY, faroPlW, faroPlH);
+        if (showPlayer) { if (Prem.swift() && !vertical) buildSwiftPlayer(faroPlX, faroPlY, faroPlW, faroPlH); else buildFaroPlayer(faroPlX, faroPlY, faroPlW, faroPlH); }
         else { trackTv = null; artistTv = null; sourceTv = null; timePosTv = null; playerArt = null; playIc = null; }
         if (!noDock) buildFaroDock();
         updateOilBadge();
@@ -5176,6 +5212,48 @@ public class Main extends Activity {
         right.addView(gear, glp);
         gear.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { openSettings(); } });
         place(board, right, x + w * 0.4f, 9, w * 0.6f, 32);
+    }
+
+    // ── tema «Swift Sport» ──
+
+    private Swift.Scene swiftScene;
+    /** Encendido a mano tocando el coche: null = seguir la señal del carro. */
+    private Boolean swiftLightsManual;
+
+    /** Luces del carro: la señal real en FYT; si no la hay, el modo oscuro en uso. El toque manual manda. */
+    private boolean carLights() {
+        if (swiftLightsManual != null) return swiftLightsManual;
+        int l = fytLights();
+        return l >= 0 ? l == 1 : !LIGHT;
+    }
+
+    private void buildSwiftColumn() {
+        float x = faroColX, y = faroColY, w = faroColW, hh = faroColH, labelH = 20;
+        swiftScene = new Swift.Scene(this, LIGHT, carLights(), useMph());
+        place(board, swiftScene, x, y, w, hh - labelH);
+        swiftScene.setOnClickListener(new View.OnClickListener() { public void onClick(View v) {
+            swiftLightsManual = !swiftScene.lights();
+            swiftScene.setLights(swiftLightsManual);
+        }});
+        swiftScene.setOnLongClickListener(new View.OnLongClickListener() { public boolean onLongClick(View v) { showSettings(C_VEHICLE); return true; } });
+        speedTv = tv("0", 12, TEXT, true);   // no se muestra: el número va en la escena
+        carGauge = null; mapGauge = null;
+        LinearLayout lab = new LinearLayout(this);
+        lab.setGravity(Gravity.CENTER);
+        carTv = tv(prefs.getString("car_name", "Mi vehículo"), 13, MUTED, true);
+        carTv.setMaxWidth((int) ((w - 90) * s));
+        lab.addView(carTv);
+        gpsDot = new View(this);
+        gpsDot.setBackground(round(MUTED, 4));
+        LinearLayout.LayoutParams dlp = new LinearLayout.LayoutParams((int) (7 * s), (int) (7 * s));
+        dlp.leftMargin = (int) (10 * s);
+        lab.addView(gpsDot, dlp);
+        gpsTv = tv("GPS", 11, MUTED, false);
+        gpsTv.setPadding((int) (5 * s), 0, 0, 0);
+        lab.addView(gpsTv);
+        place(board, lab, x, y + hh - labelH, w, labelH);
+        chipTv = null;
+        oilValTv = null; oilBar = null; oilBarBg = null; oilLblTv = null; oilIc = null;
     }
 
     /** Columna izquierda: velocímetro arriba, nombre del vehículo con el GPS y el carro visto desde arriba. */
@@ -5505,6 +5583,47 @@ public class Main extends Activity {
         renderTrack();
     }
 
+    /** Swift Sport: reproductor grande (carátula, título, línea de tiempo y botones) en el lugar donde iba el clima. */
+    private void buildSwiftPlayer(float x, float y, float w, float hh) {
+        final FrameLayout card = faroCard(x, y, w, hh);
+        float art = Math.min(hh * 0.46f, w * 0.30f);
+        playerArt = new PlayerArt(this, s, asset("ic/music_note.png"));
+        playerArt.setTile(0x1FFFFFFF);
+        place(card, playerArt, 14, 14, art, art);
+        float tx = 14 + art + 14, tw = w - tx - 14;
+        sourceTv = tv("", 10, MUTED, true);
+        place(card, sourceTv, tx, 14, tw, 14);
+        trackTv = tv("Nada sonando", 20, TEXT, true);
+        place(card, trackTv, tx, 32, tw, 26);
+        artistTv = tv("Radio, Bluetooth o USB", 14, MUTED, false);
+        place(card, artistTv, tx, 60, tw, 20);
+        timePosTv = tv("", 12, MUTED, false);
+        timePosTv.setGravity(Gravity.RIGHT);
+        float by = 14 + art + 10;
+        place(card, timePosTv, w - 14 - 90, by, 90, 16);
+        faroBar = new Faro.Timeline(this, s, Faro.track(LIGHT), TEXT);
+        place(card, faroBar, 9, by + 14, w - 18, 18);
+        FrameLayout prev = faroIconBtn(Faro.I_PREV, 56, 28, 0), next = faroIconBtn(Faro.I_NEXT, 56, 28, 0);
+        FrameLayout play = new FrameLayout(this);
+        play.setBackground(round(RED, 32));
+        playIc = new ImageView(this);
+        playIc.setImageBitmap(asset("ic/play_arrow.png"));
+        playIc.setColorFilter(0xFFFFFFFF);
+        FrameLayout.LayoutParams plp = new FrameLayout.LayoutParams((int) (36 * s), (int) (36 * s));
+        plp.gravity = Gravity.CENTER;
+        play.addView(playIc, plp);
+        float cy = by + 36 + (hh - by - 36 - 8) / 2, pw = 64;
+        place(card, prev, w / 2 - pw / 2 - 12 - 56, cy - 28, 56, 56);
+        place(card, play, w / 2 - pw / 2, cy - pw / 2, pw, pw);
+        place(card, next, w / 2 + pw / 2 + 12, cy - 28, 56, 56);
+        prev.setOnClickListener(mediaClick(KeyEvent.KEYCODE_MEDIA_PREVIOUS));
+        play.setOnClickListener(mediaClick(KeyEvent.KEYCODE_MEDIA_PLAY_PAUSE));
+        next.setOnClickListener(mediaClick(KeyEvent.KEYCODE_MEDIA_NEXT));
+        card.setOnLongClickListener(new View.OnLongClickListener() { public boolean onLongClick(View v) { showPlayerDiag(); return true; } });
+        card.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { openMusicApp(); } });
+        renderTrack();
+    }
+
     /** Barra de apps compacta y centrada: cada función en un recuadro redondeado; las apps con su propio ícono. */
     private void buildFaroDock() {
         final int n = dockCount;
@@ -5513,6 +5632,7 @@ public class Main extends Activity {
         float pillH = premPillH;
         // centrada en el reproductor y sin pasarse de sus bordes: crece desde el centro hacia los lados
         float areaX = faroPlX, areaW = faroPlW;
+        if (Prem.swift() && !vertical) { areaX = faroTopX; areaW = premW() - 12 - faroTopX; }   // Swift: la barra va bajo el mapa; la música, abajo a la izquierda
         float itemW = Math.min(vertical ? 66 : 62, (areaW - 16) / n), pillW = itemW * n + 16;
         float px = areaX + (areaW - pillW) / 2, py = dockTop;
         View bg = new View(this);
@@ -5567,6 +5687,13 @@ public class Main extends Activity {
     private void buildFaroMapTop(FrameLayout card) {
         FrameLayout box = new FrameLayout(this);
         place(card, box, 0, 0, mapW, mapH);
+        final boolean swiftExt = Prem.swift() && !"internal".equals(prefs.getString("nav_app", null));
+        if (swiftExt) {   // el mapa de adorno abre la navegación; el buscador y los botones quedan encima
+            View hit = new View(this);
+            place(box, hit, 0, 0, mapW, mapH);
+            hit.setOnClickListener(new View.OnClickListener() { public void onClick(View v) { openNavApp(); } });
+            hit.setOnLongClickListener(new View.OnLongClickListener() { public boolean onLongClick(View v) { pickFor("nav_app", "Navegación"); return true; } });
+        }
         LinearLayout pill = new LinearLayout(this);
         pill.setGravity(Gravity.CENTER_VERTICAL);
         GradientDrawable pd = round(LIGHT ? 0xF2FFFFFF : 0xEB1C1E23, 12);
@@ -5581,6 +5708,7 @@ public class Main extends Activity {
         float pw = Math.min(250, Math.max(140, mapW - 12 - 12 - 40 - 12));
         place(box, pill, 12, 12, pw, 40);
         pill.setOnClickListener(new View.OnClickListener() { public void onClick(View v) {
+            if (swiftExt) { openNavApp(); return; }
             if (liveMap == null || !liveMap.hasFix()) { fixGps(); return; }
             if ("internal".equals(prefs.getString("nav_app", null))) openNavSearch(); else openNavApp();
         }});
@@ -5779,7 +5907,7 @@ public class Main extends Activity {
             li.setScaleType(ImageView.ScaleType.FIT_CENTER);
             logo.addView(li, new LinearLayout.LayoutParams((int) (22 * s), (int) (22 * s)));
             TextView lt = tv("", 15, TEXT, true);
-            lt.setText("StradaOS");
+            lt.setText("Sport Dash");
             lt.setPadding((int) (8 * s), 0, 0, 0);
             logo.addView(lt);
             place(board, logo, x + w / 2 - 80, y, 160, cdTopH);
@@ -9151,9 +9279,9 @@ public class Main extends Activity {
 
     /** Temas premium (2.42): en cuadrícula, 2 por fila (3 con la vista vertical, que es alta), una miniatura por tema. */
     private void premiumGallery(LinearLayout body, boolean portrait) {
-        TextView note = tv(Canal.PLAY ? "Aurora y Cobalto son gratis. Los demás se compran una sola vez en Google Play. Todas las funciones de StradaOS siguen siendo gratis."
-            : Prem.bundle() ? "Aurora y Cobalto son gratis. Los demás se desbloquean con una donación de 5 USD, o 8 USD por dos temas. Todas las funciones de StradaOS siguen siendo gratis."
-            : "Aurora y Cobalto son gratis. Los demás se desbloquean con una donación. Todas las funciones de StradaOS siguen siendo gratis.", 12, MUTED, false);
+        TextView note = tv(Canal.SOLO_LIBRES ? "Todos los temas son gratis. Todas las funciones de Sport Dash son gratis." : Canal.PLAY ? "Aurora y Cobalto son gratis. Los demás se compran una sola vez en Google Play. Todas las funciones de Sport Dash siguen siendo gratis."
+            : Prem.bundle() ? "Aurora y Cobalto son gratis. Los demás se desbloquean con una donación de 5 USD, o 8 USD por dos temas. Todas las funciones de Sport Dash siguen siendo gratis."
+            : "Aurora y Cobalto son gratis. Los demás se desbloquean con una donación. Todas las funciones de Sport Dash siguen siendo gratis.", 12, MUTED, false);
         multiLine(note);
         note.setPadding((int) (6 * s), 0, (int) (6 * s), (int) (10 * s));
         body.addView(note);
@@ -9192,6 +9320,7 @@ public class Main extends Activity {
 
     private View premiumThumb(String id, boolean portrait, boolean light, boolean sel) {
         if (Cobalto.ID.equals(id)) { Cobalto.Thumb t = new Cobalto.Thumb(this, s, portrait, light); t.selected = sel; return t; }
+        if (Swift.ID.equals(id)) { Swift.Thumb t = new Swift.Thumb(this, s, portrait, light); t.selected = sel; return t; }
         if (Faro.ID.equals(id)) { Faro.Thumb t = new Faro.Thumb(this, s, portrait, light); t.selected = sel; return t; }
         if (Carbono.ID.equals(id)) { Carbono.Thumb t = new Carbono.Thumb(this, s, portrait, light); t.selected = sel; return t; }
         if (Cards.ID.equals(id)) { Cards.Thumb t = new Cards.Thumb(this, s, portrait, light); t.selected = sel; return t; }
@@ -9407,7 +9536,7 @@ public class Main extends Activity {
             .replace("{}", Prem.name(id));
         new TB(this, dlg()).raw()
             .setTitle(I18n.t("Desbloquear {}").replace("{}", Prem.name(id)))
-            .setMessage(msg + "\n\n" + I18n.t("Todas las funciones de StradaOS siguen siendo gratis."))
+            .setMessage(msg + "\n\n" + I18n.t("Todas las funciones de Sport Dash siguen siendo gratis."))
             .setPositiveButton(known ? I18n.t("Comprar · {}").replace("{}", price) : I18n.t("Comprar"), new DialogInterface.OnClickListener() {
                 public void onClick(DialogInterface d, int w) { playBuy(id); } })
             .setNeutralButton(I18n.t("Restaurar compras"), new DialogInterface.OnClickListener() {
@@ -9439,7 +9568,7 @@ public class Main extends Activity {
         if (settingsView != null && settingsCat == C_STYLE) showSettings(C_STYLE);
         new TB(this, dlg()).raw()
             .setTitle(I18n.t("¡Listo!"))
-            .setMessage(I18n.t("{} es tuyo. Gracias por apoyar StradaOS.").replace("{}", Prem.name(id)))
+            .setMessage(I18n.t("{} es tuyo. Gracias por apoyar Sport Dash.").replace("{}", Prem.name(id)))
             .setPositiveButton(I18n.t("Aplicar ahora"), new DialogInterface.OnClickListener() {
                 public void onClick(DialogInterface d, int w) { applyPremium(id); } })
             .setNegativeButton(I18n.t("Después"), null)
@@ -9549,7 +9678,7 @@ public class Main extends Activity {
         if (settingsView != null && settingsCat == C_STYLE) showSettings(C_STYLE);
         new TB(this, dlg())
             .setTitle("¡Listo!")
-            .setMessage(I18n.t("{} quedó desbloqueado en esta pantalla. Gracias por apoyar StradaOS.").replace("{}", Prem.known(th) ? Prem.name(th) : th))
+            .setMessage(I18n.t("{} quedó desbloqueado en esta pantalla. Gracias por apoyar Sport Dash.").replace("{}", Prem.known(th) ? Prem.name(th) : th))
             .setPositiveButton("Aplicar ahora", new DialogInterface.OnClickListener() {
                 public void onClick(DialogInterface d, int w) { if (Prem.known(th)) applyPremium(th); } })
             .setNegativeButton("Después", null)
@@ -9635,7 +9764,7 @@ public class Main extends Activity {
             dockChanged(after);
         }};
         final List<String[]> extra = new ArrayList<String[]>();
-        extra.add(new String[]{"fns", "★  Funciones de StradaOS (Música, Navegación, Android Auto…)", "apps"});
+        extra.add(new String[]{"fns", "★  Funciones de Sport Dash (Música, Navegación, Android Auto…)", "apps"});
         pickApp("¿Qué abre el botón " + (i + 1) + "?", extra, null, true, new TargetCb() { public void on(String target) {
             if (!"fns".equals(target)) { save.on(target); return; }
             List<String[]> fns = new ArrayList<String[]>();
@@ -9752,7 +9881,7 @@ public class Main extends Activity {
     private void askNotifAccess() {
         new TB(this, dlg())
             .setTitle("Ver la canción de tus apps")
-            .setMessage("Para mostrar la canción, el artista y la carátula de Spotify, YouTube Music y otras apps, StradaOS necesita «Acceso a notificaciones». Solo lo usa para leer lo que suena: no guarda ni envía nada.")
+            .setMessage("Para mostrar la canción, el artista y la carátula de Spotify, YouTube Music y otras apps, Sport Dash necesita «Acceso a notificaciones». Solo lo usa para leer lo que suena: no guarda ni envía nada.")
             .setPositiveButton("Activar", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) {
                 try { startActivity(new Intent("android.settings.ACTION_NOTIFICATION_LISTENER_SETTINGS").addFlags(Intent.FLAG_ACTIVITY_NEW_TASK)); }
                 catch (Throwable e) { notifAccessAdb(); }
@@ -10475,7 +10604,7 @@ public class Main extends Activity {
     private String autoLabel(String key, String[] pkgs, String none) {
         String c = prefs.getString(key, null);
         if ("nav_app".equals(key) && "internal".equals(c)) {
-            return I18n.t("En el mapa de StradaOS");
+            return I18n.t("En el mapa de Sport Dash");
         }
         if (c != null) return labelOf(c);
         String p = firstInstalled(pkgs);
@@ -10711,11 +10840,23 @@ public class Main extends Activity {
         return Obd.RPM.value;
     }
 
+    /** Valor del escáner si está en vivo y es reciente; si no, NaN. */
+    private float obdFresh(Obd.Sensor sn) {
+        if (!obdOn() || Obd.status != Obd.LIVE || !sn.has() || obdDemoAddr()) return Float.NaN;
+        return SystemClock.elapsedRealtime() - sn.at > 5000 ? Float.NaN : sn.value;
+    }
+
     private void showRpm() {
         float r = obdRpm();
         if (carGauge != null) carGauge.setRpm(r);
         if (mapGauge != null) mapGauge.setRpm(r);
         if (faroGauge != null) faroGauge.setRpm(r);
+        if (swiftScene != null) {
+            swiftScene.setRpm(r);
+            float map = obdFresh(Obd.MAP);
+            float baro = Obd.BARO.has() ? Obd.BARO.value : 101.3f;
+            swiftScene.setObd(Float.isNaN(map) ? Float.NaN : (map - baro) / 100f, obdFresh(Obd.COOLANT), obdFresh(Obd.VOLT));
+        }
         if (ckGauge != null) ckGauge.setRpm(r);
         if (mgGauge != null) mgGauge.setRpm(r);
         if (carbRpm != null) carbRpm.set(r);
@@ -10862,7 +11003,7 @@ public class Main extends Activity {
         roadAlertTv.bringToFront();
     }
 
-    private float speedSim = Float.NaN;   // solo el gancho de prueba «vel-alerta» (StradaOS Prueba)
+    private float speedSim = Float.NaN;   // solo el gancho de prueba «vel-alerta» (Sport Dash Prueba)
 
     private void showSpeed() {
         float ob = obdKmh();
@@ -10891,6 +11032,7 @@ public class Main extends Activity {
             faroGauge.setLimit(limitShown());
         }
         if (mgGauge != null) mgGauge.setSpeed(kmh < 2 ? 0 : v, ok);
+        if (swiftScene != null) swiftScene.setSpeed(kmh < 2 ? 0 : v, ok);
         if (mgSpeedHead != null) mgSpeedHead.setText(I18n.t("Velocidad") + " · " + (fromObd ? "OBD" : "GPS"));
         if (ckGauge != null) {
             ckGauge.setSpeed(kmh < 2 ? 0 : v, ok);
@@ -11317,7 +11459,7 @@ public class Main extends Activity {
                 + "\nCarátula: " + (curArt != null ? curArt.getWidth() + "x" + curArt.getHeight() : "no")
                 + "\nCarátula de internet: " + (prefs.getBoolean("cover_online", false) ? CoverFetch.lastInfo
                     + (coverArt != null ? " · en pantalla " + coverArt.getWidth() + "x" + coverArt.getHeight() : "") : "apagada")
-                + "\nTiempo en StradaOS: " + (currentPos() / 1000) + "/" + (durMs / 1000) + " s · " + posSrc
+                + "\nTiempo en Sport Dash: " + (currentPos() / 1000) + "/" + (durMs / 1000) + " s · " + posSrc
                 + "\nÚltimo tiempo por Bluetooth: " + (btPosMs < 0 ? "ninguno"
                     : (btPosMs / 1000) + " s, hace " + ((SystemClock.elapsedRealtime() - btPosAt) / 1000) + " s")
                 + "\n\nLector de notificaciones (accesibilidad): " + (NotifArt.running ? "ACTIVO" : "apagado")
@@ -11329,7 +11471,7 @@ public class Main extends Activity {
                     + (NotifArt.lastPlaying == null ? "estado ?" : NotifArt.lastPlaying ? "sonando" : "en pausa"))
                 + "\nOpen Headunit corriendo: " + (processRunning(PKG_HUR) ? "sí" : "no")
                 + " · celular por USB en modo Android Auto: " + (aaUsbState() == 1 ? "sí" : aaUsbState() == 0 ? "no" : "no se sabe")
-                + "\nAndroid Auto conectado (para StradaOS): " + (aaRunning() ? "sí" : "no")
+                + "\nAndroid Auto conectado (para Sport Dash): " + (aaRunning() ? "sí" : "no")
                 + "\nApps de Android Auto / CarPlay con notificación: " + Projection.describe(Projection.any)
                 + " · multimedia: " + Projection.describe(Projection.media)
                 + "\n▶ sin nada sonando abre tu app de música: " + (projectionActive() ? "no (Android Auto / CarPlay conectado)" : "sí")
@@ -11485,8 +11627,8 @@ public class Main extends Activity {
 
     /** «Mostrar sobre otras apps» para abrirse solo al encender (Android 10+, versión de GitHub). */
     private void askOverlay() {
-        new TB(this, dlg()).setTitle("Abrir StradaOS al encender")
-            .setMessage("Desde Android 10, una app solo puede abrirse sola al encender si tiene el permiso «Mostrar sobre otras apps». StradaOS lo usa únicamente para eso.\n\nEn la ventana que se abre, busca StradaOS y actívalo.")
+        new TB(this, dlg()).setTitle("Abrir Sport Dash al encender")
+            .setMessage("Desde Android 10, una app solo puede abrirse sola al encender si tiene el permiso «Mostrar sobre otras apps». Sport Dash lo usa únicamente para eso.\n\nEn la ventana que se abre, busca Sport Dash y actívalo.")
             .setPositiveButton("Abrir el ajuste", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) {
                 try {
                     startActivity(new Intent("android.settings.action.MANAGE_OVERLAY_PERMISSION", Uri.parse("package:" + getPackageName()))
@@ -11502,8 +11644,8 @@ public class Main extends Activity {
 
     /** La vuelta a StradaOS usa el servicio de Accesibilidad de StradaOS (el mismo de la carátula de Open Headunit). */
     private void askGuardAccess() {
-        new TB(this, dlg()).setTitle("Volver a StradaOS al tocar Inicio")
-            .setMessage("Algunas pantallas abren su menú de fábrica al encender o al tocar Inicio aunque StradaOS sea el launcher. Con esto, StradaOS vuelve solo cuando aparece ese menú.\n\nPara verlo, Android pide activar la Accesibilidad de StradaOS («Carátula de Android Auto»). No lee lo que escribes ni guarda ni envía nada. Para entrar al menú de fábrica: Ajustes → Sistema → Abrir el launcher de fábrica.")
+        new TB(this, dlg()).setTitle("Volver a Sport Dash al tocar Inicio")
+            .setMessage("Algunas pantallas abren su menú de fábrica al encender o al tocar Inicio aunque Sport Dash sea el launcher. Con esto, Sport Dash vuelve solo cuando aparece ese menú.\n\nPara verlo, Android pide activar la Accesibilidad de Sport Dash («Carátula de Android Auto»). No lee lo que escribes ni guarda ni envía nada. Para entrar al menú de fábrica: Ajustes → Sistema → Abrir el launcher de fábrica.")
             .setPositiveButton("Abrir Accesibilidad", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) { openAccessibility(); } })
             .setNegativeButton("Ahora no", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) { showSettings(settingsCat); } })
             .show();
@@ -11512,7 +11654,7 @@ public class Main extends Activity {
     private void openAccessibility() {
         try {
             startActivity(new Intent(Settings.ACTION_ACCESSIBILITY_SETTINGS).addFlags(Intent.FLAG_ACTIVITY_NEW_TASK));
-            toast("Activa «Carátula de Android Auto» (StradaOS)");
+            toast("Activa «Carátula de Android Auto» (Sport Dash)");
         } catch (Throwable e) {
             toast("No se pudo abrir Accesibilidad");
         }
@@ -11674,7 +11816,7 @@ public class Main extends Activity {
                     public void run() {
                         new TB(Main.this, dlg())
                             .setTitle("Diagnóstico listo")
-                            .setMessage("Se guardó en:\n" + r + "\n\nCopia la carpeta StradaDiag a una memoria USB y adjúntala en un «issue» del repositorio de StradaOS en GitHub.")
+                            .setMessage("Se guardó en:\n" + r + "\n\nCopia la carpeta StradaDiag a una memoria USB y adjúntala en un «issue» del repositorio de Sport Dash en GitHub.")
                             .setPositiveButton("OK", null).show();
                     }
                 });
@@ -11738,7 +11880,7 @@ public class Main extends Activity {
                 public void onClick(DialogInterface d, int w) {
                     prefs.edit().putString(key, et.getText().toString().trim()).apply();
                     if ("city_manual".equals(key)) refreshWeatherNow();
-                    if ("map_url".equals(key)) toast("Se aplicará al reiniciar StradaOS");
+                    if ("map_url".equals(key)) toast("Se aplicará al reiniciar Sport Dash");
                     if ("tomtom_key".equals(key) || "traffic_url".equals(key)) {
                         if ("tomtom_key".equals(key) && et.getText().toString().trim().length() > 0) {
                             prefs.edit().putBoolean("map_traffic", true).apply();
@@ -11760,7 +11902,7 @@ public class Main extends Activity {
 
     // ───────────────────────── universal: asistente, color, foto, CarPlay ─────────────────────────
 
-    static final String[] ACCENT_NAMES = {"StradaOS", "Rojo", "Naranja", "Amarillo", "Verde", "Turquesa", "Azul", "Morado", "Rosa", "Plata"};
+    static final String[] ACCENT_NAMES = {"Sport Dash", "Rojo", "Naranja", "Amarillo", "Verde", "Turquesa", "Azul", "Morado", "Rosa", "Plata"};
     static final int[] ACCENT_COLORS = {0xFFFE3211, 0xFFE3262F, 0xFFFF7A1A, 0xFFF5B800, 0xFF2DBE6C, 0xFF14B8B0, 0xFF2F7CF6, 0xFF8E5CF7, 0xFFE8457C, 0xFF9AA3AF};
     static final String[] CARPLAY_PKGS = {"com.zjinnova.zlink", "com.zjinnova.zlink5", "com.autokit", "cn.manstep.phonemirrorBox",
             "cn.manstep.phonemirrorBox.nomap", "com.suding.speedplay", "com.tlink.carplay", "com.syu.carlink", "com.carlinkit.autokit"};
@@ -11818,7 +11960,7 @@ public class Main extends Activity {
 
     private void wizardWelcome() {
         new TB(this, dlg())
-            .setTitle("Bienvenido a StradaOS")
+            .setTitle("Bienvenido a Sport Dash")
             .setMessage("Vamos a dejar el launcher a tu gusto: tu nombre, tu vehículo, el color y la foto. Toma menos de un minuto y lo puedes cambiar después en el engranaje ⚙.")
             .setPositiveButton("Empezar", new DialogInterface.OnClickListener() {
                 public void onClick(DialogInterface d, int w) {
@@ -12391,7 +12533,9 @@ public class Main extends Activity {
     private final android.database.ContentObserver lightsObs = new android.database.ContentObserver(new Handler(android.os.Looper.getMainLooper())) {
         @Override public void onChange(boolean selfChange) {
             try {
-                if (prefs == null || root == null || !themeUses("system") || !fytOn()) return;
+                if (prefs == null || root == null || !fytOn()) return;
+                if (swiftScene != null) { swiftLightsManual = null; swiftScene.setLights(carLights()); }
+                if (!themeUses("system")) return;
                 h.removeCallbacks(brightApply);
                 h.postDelayed(brightApply, 300);
             } catch (Throwable ignored) { }
@@ -12731,7 +12875,7 @@ public class Main extends Activity {
     // 2.42 (Bloque 28): en tres grupos: Pantalla · Tu carro · StradaOS
     static final int[] CAT_ORDER = {0, C_STYLE, C_LOOK, C_HOME, C_DOCK, C_VEHICLE, C_MAINT, C_MAP, C_MUSIC, C_CONN, C_SYS, C_ABOUT};
     /** Título del grupo que empieza en esta categoría (barra lateral de Ajustes), o null. */
-    static String catGroup(int c) { return c == C_STYLE ? "Pantalla" : c == C_VEHICLE ? "Tu carro" : c == C_SYS ? "StradaOS" : null; }
+    static String catGroup(int c) { return c == C_STYLE ? "Pantalla" : c == C_VEHICLE ? "Tu carro" : c == C_SYS ? "Sport Dash" : null; }
 
     private android.widget.ScrollView settingsScroll;
     private int settingsScrollCat = -1;
@@ -12799,7 +12943,7 @@ public class Main extends Activity {
         ImageView logo = new ImageView(this);
         logo.setImageBitmap(asset("logo.png"));
         brand.addView(logo, new LinearLayout.LayoutParams((int) (30 * s), (int) (30 * s)));
-        TextView bt = tv("StradaOS", 18, TEXT, true);
+        TextView bt = tv("Sport Dash", 18, TEXT, true);
         bt.setPadding((int) (10 * s), 0, 0, 0);
         brand.addView(bt);
         side.addView(brand);
@@ -12810,7 +12954,7 @@ public class Main extends Activity {
             String grp = catGroup(i);
             if (grp != null) {
                 TextView gt = tv("", 10.5f, MUTED, true);
-                gt.setText("StradaOS".equals(grp) ? "STRADAOS" : I18n.t(grp).toUpperCase(I18n.loc));
+                gt.setText("Sport Dash".equals(grp) ? "STRADAOS" : I18n.t(grp).toUpperCase(I18n.loc));
                 gt.setPadding((int) (12 * s), (int) (6 * s), 0, (int) (3 * s));
                 side.addView(gt);
             }
@@ -13449,7 +13593,7 @@ public class Main extends Activity {
             rowIc(k, "speed", "Kilometraje actual", "Estimado con el GPS. Corrígelo con el del tablero cuando quieras", "≈ " + fmtDist(odoKm()),
                 new Runnable() { public void run() { askOdo(null); } });
         else
-            rowIc(k, "speed", "Kilometraje del tablero", "Escríbelo una vez y StradaOS le suma lo que recorras con el GPS", I18n.t("Configurar"),
+            rowIc(k, "speed", "Kilometraje del tablero", "Escríbelo una vez y Sport Dash le suma lo que recorras con el GPS", I18n.t("Configurar"),
                 new Runnable() { public void run() { askOilUnit(new Runnable() { public void run() { askOdo(null); } }); } });
         LinearLayout o = section(body, "Cambio de aceite");
         toggle(o, "Recordatorio de cambio de aceite", "Avisa cuando toca el cambio", oilOn(), new IntCb() { public void on(int i) {
@@ -13609,7 +13753,7 @@ public class Main extends Activity {
     private void secIcons(LinearLayout body) {
         LinearLayout ic = section(body, "Íconos");
         boolean appStyle = "apps".equals(prefs.getString("dock_style", "circle"));
-        segmented(ic, "Íconos de la barra", "Apps: el ícono de la app que abre cada botón (radio, cámara…)", new String[]{"StradaOS", "Apps"}, appStyle ? 1 : 0, new IntCb() { public void on(int i) {
+        segmented(ic, "Íconos de la barra", "Apps: el ícono de la app que abre cada botón (radio, cámara…)", new String[]{"Sport Dash", "Apps"}, appStyle ? 1 : 0, new IntCb() { public void on(int i) {
             prefs.edit().putString("dock_style", i == 1 ? "apps" : "circle").apply(); rebuild(); showSettings(settingsCat);
         }});
         final List<String[]> packs = IconPack.installed(this);
@@ -14336,7 +14480,7 @@ public class Main extends Activity {
         boolean ours = !doc && f.getParentFile() != null && f.getParentFile().equals(dir);
         String title = LiveMapView.fileMap != null ? LiveMapView.fileMap.name : doc ? Store.name(Uri.parse(mf)) : f.getName();
         android.app.AlertDialog.Builder b = new TB(this, dlg()).setTitle(title)
-            .setMessage(ours ? "Este mapa lo descargó StradaOS. Puedes dejar de usarlo o borrarlo para liberar espacio." : "Puedes dejar de usar este mapa (el archivo no se borra).")
+            .setMessage(ours ? "Este mapa lo descargó Sport Dash. Puedes dejar de usarlo o borrarlo para liberar espacio." : "Puedes dejar de usar este mapa (el archivo no se borra).")
             .setPositiveButton("Dejar de usarlo", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) {
                 prefs.edit().remove("map_file").apply();
                 LiveMapView.loadFile(Main.this);
@@ -14583,7 +14727,7 @@ public class Main extends Activity {
             .setItems(names, new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) {
                 final DocFile t = trees.get(w);
                 new TB(Main.this, dlg()).setTitle(t.getName())
-                    .setMessage("StradaOS dejará de ver los videos de esta carpeta. Los videos no se borran.")
+                    .setMessage("Sport Dash dejará de ver los videos de esta carpeta. Los videos no se borran.")
                     .setPositiveButton("Quitar", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d2, int w2) {
                         String key = DocFile.key(t.tree);
                         Store.release(t.tree);
@@ -14624,7 +14768,7 @@ public class Main extends Activity {
         if (Canal.PLAY && Store.saf()) {
             // versión Play en Android 11+: solo se pueden leer los mapas de StradaOS (los demás, con el selector)
             roots.add(MapDownload.folder(this).getAbsolutePath());
-            roots.add(new File(Store.root(), "StradaOS").getAbsolutePath());
+            roots.add(new File(Store.root(), "Sport Dash").getAbsolutePath());
         } else {
             roots.add(android.os.Environment.getExternalStorageDirectory().getAbsolutePath());
             String sec = System.getenv("SECONDARY_STORAGE");
@@ -14697,7 +14841,7 @@ public class Main extends Activity {
                 toast("Carátulas borradas");
             }});
         row(c, "Diagnóstico del reproductor", "Fuente activa, lector de notificaciones y Bluetooth", null, new Runnable() { public void run() { showPlayerDiag(); } });
-        row(c, "Exportar la app de Bluetooth de fábrica", "Si la música Bluetooth no aparece en el inicio: guarda esa app en un archivo .zip (en la pantalla o en una USB) para enviarlo y que StradaOS aprenda a leerla. Sin ADB",
+        row(c, "Exportar la app de Bluetooth de fábrica", "Si la música Bluetooth no aparece en el inicio: guarda esa app en un archivo .zip (en la pantalla o en una USB) para enviarlo y que Sport Dash aprenda a leerla. Sin ADB",
             null, new Runnable() { public void run() { btExport(); } });
         LinearLayout b = section(body, "Audio Bluetooth");
         row(b, "¿La música Bluetooth se corta o no aparece?", "Qué hacer en cada caso", null, new Runnable() { public void run() { btHelp(); } });
@@ -14706,7 +14850,7 @@ public class Main extends Activity {
                 prefs.edit().putBoolean("aa_off_bt", i == 1).apply(); showSettings(settingsCat);
             }});
         if (clwBt) {
-            row(b, "Escuchar el Bluetooth", "En esta pantalla, toca ▶ en el inicio: StradaOS pasa el sonido a Bluetooth (por ejemplo, si venías de la radio)", null, null);
+            row(b, "Escuchar el Bluetooth", "En esta pantalla, toca ▶ en el inicio: Sport Dash pasa el sonido a Bluetooth (por ejemplo, si venías de la radio)", null, null);
             toggle(b, "Pasar a Bluetooth al dar play en el celular (en prueba)", "Abre un instante «Audio Bluetooth» y vuelve. En algunas pantallas no detecta el play del celular",
                 prefs.getBoolean("bt_auto3", false), new IntCb() { public void on(int i) {
                     prefs.edit().putBoolean("bt_auto3", i == 1).apply(); showSettings(settingsCat);
@@ -14764,12 +14908,12 @@ public class Main extends Activity {
         }});
         LinearLayout hm = section(body, "Al encender");
         final boolean def = isDefaultHome();
-        row(hm, "Launcher predeterminado", "La que aparece al encender y al tocar Inicio", def ? "StradaOS ✓" : "Otra · toca para cambiar", new Runnable() { public void run() {
+        row(hm, "Launcher predeterminado", "La que aparece al encender y al tocar Inicio", def ? "Sport Dash ✓" : "Otra · toca para cambiar", new Runnable() { public void run() {
             if (isDefaultHome()) homeHelp(); else makeDefaultHome();
         }});
         // 2.47 (Keishan_k, A18 con Android 13): desde Android 10, abrirse solo necesita «Mostrar sobre otras apps»
         final boolean needOverlay = !Canal.PLAY && SDK >= 29 && !Modern.canOverlay(this);
-        toggle(hm, "Abrir StradaOS al encender", !Canal.PLAY && SDK >= 29
+        toggle(hm, "Abrir Sport Dash al encender", !Canal.PLAY && SDK >= 29
                 ? (prefs.getBoolean("boot_open", false) && needOverlay ? "Falta el permiso «Mostrar sobre otras apps»: toca para darlo"
                     : "Para pantallas que siempre arrancan en su menú de fábrica. En Android 10 o más pide «Mostrar sobre otras apps»")
                 : SDK >= 29 ? "Para pantallas que siempre arrancan en su menú de fábrica (Android 4 a 9)"
@@ -14780,9 +14924,9 @@ public class Main extends Activity {
             }});
         if (!Canal.PLAY) {
             final boolean gOn = prefs.getBoolean("home_guard", false);
-            toggle(hm, "Volver a StradaOS al tocar Inicio", gOn && !NotifArt.running
-                    ? "Falta activar la Accesibilidad de StradaOS: toca para abrirla"
-                    : "Para pantallas que vuelven a su menú de fábrica aunque StradaOS sea el launcher. Usa la Accesibilidad de StradaOS",
+            toggle(hm, "Volver a Sport Dash al tocar Inicio", gOn && !NotifArt.running
+                    ? "Falta activar la Accesibilidad de Sport Dash: toca para abrirla"
+                    : "Para pantallas que vuelven a su menú de fábrica aunque Sport Dash sea el launcher. Usa la Accesibilidad de Sport Dash",
                 gOn, new IntCb() { public void on(int i) {
                     prefs.edit().putBoolean("home_guard", i == 1).apply();
                     NotifArt.refresh();
@@ -14791,7 +14935,7 @@ public class Main extends Activity {
         }
         // 2.21 (rvilonen-spec, #15): abrir una app al encender (la radio, para que empiece a sonar) y volver al inicio
         String bootApp = prefs.getString("boot_app", "");
-        row(hm, "Abrir una app al encender", "StradaOS la abre un momento al arrancar (por ejemplo la radio, para que empiece a sonar) y vuelve al inicio",
+        row(hm, "Abrir una app al encender", "Sport Dash la abre un momento al arrancar (por ejemplo la radio, para que empiece a sonar) y vuelve al inicio",
             bootApp.length() > 0 ? labelOf(bootApp) : I18n.t("Ninguna"), new Runnable() { public void run() {
                 List<String[]> extra = new ArrayList<String[]>();
                 extra.add(new String[]{"none", "Ninguna", null});
@@ -14832,10 +14976,10 @@ public class Main extends Activity {
         // 2.42: antes al final de Pantalla de inicio
         secIdle(body);
         secFullscreen(body);
-        LinearLayout out = section(body, "Salir de StradaOS");
-        row(out, "Abrir el launcher de fábrica", "Sale de StradaOS sin desinstalarlo", null, new Runnable() { public void run() { openFactoryLauncher(); } });
-        row(out, "Desactivar StradaOS", "Si la pantalla quedó atrapada en StradaOS: se apaga solo, sin ventanas de Android", null, new Runnable() { public void run() { confirmDisableSelf(); } });
-        row(out, "Desinstalar StradaOS", "Android pide confirmar", null, new Runnable() { public void run() { uninstallSelf(); } });
+        LinearLayout out = section(body, "Salir de Sport Dash");
+        row(out, "Abrir el launcher de fábrica", "Sale de Sport Dash sin desinstalarlo", null, new Runnable() { public void run() { openFactoryLauncher(); } });
+        row(out, "Desactivar Sport Dash", "Si la pantalla quedó atrapada en Sport Dash: se apaga solo, sin ventanas de Android", null, new Runnable() { public void run() { confirmDisableSelf(); } });
+        row(out, "Desinstalar Sport Dash", "Android pide confirmar", null, new Runnable() { public void run() { uninstallSelf(); } });
         if (getPackageName().endsWith(".debug")) {
             LinearLayout sm = section(body, "Versión de prueba");
             choice(sm, "Simular pantalla", "Para probar otros tamaños en una tablet o celular", new String[]{"Real", "1024×600", "1280×720", "1920×720", "2000×1200", "1280×480", "768×1024", "1080×1920"},
@@ -14885,7 +15029,7 @@ public class Main extends Activity {
         final List<File> roots = new ArrayList<File>();
         final List<String> items = new ArrayList<String>();
         roots.add(Backup.primary());
-        items.add(I18n.t("Memoria de la pantalla") + "\n" + new File(Backup.primary(), "StradaOS").getAbsolutePath());
+        items.add(I18n.t("Memoria de la pantalla") + "\n" + new File(Backup.primary(), "Sport Dash").getAbsolutePath());
         for (File u : Backup.removable(this)) {
             roots.add(u);
             items.add(I18n.t("Memoria USB") + "  ·  " + u.getName() + "\n" + u.getAbsolutePath());
@@ -14981,14 +15125,14 @@ public class Main extends Activity {
         if (found.isEmpty() && doc == null) {
             new TB(this, dlg())
                 .setTitle("No se encontró ninguna copia")
-                .setMessage("No hay copias de StradaOS en la memoria de la pantalla ni en las USB conectadas. El archivo se llama «StradaOS-backup» y termina en .json.")
+                .setMessage("No hay copias de Sport Dash en la memoria de la pantalla ni en las USB conectadas. El archivo se llama «Sport Dash-backup» y termina en .json.")
                 .setPositiveButton("OK", null).show();
             return;
         }
         List<String> items = new ArrayList<String>();
         java.text.DateFormat df = I18n.sdf("d MMM yyyy, HH:mm");
         for (Backup.Info i : found) {
-            items.add(df.format(new Date(i.created)) + "  ·  StradaOS " + i.version
+            items.add(df.format(new Date(i.created)) + "  ·  Sport Dash " + i.version
                 + (Backup.AUTO.equals(i.file.getName()) ? "  ·  " + I18n.t("automática") : "") + "\n" + i.file.getParent());
         }
         if (doc != null) items.add(I18n.t("Buscar el archivo…"));
@@ -15010,14 +15154,14 @@ public class Main extends Activity {
         Backup.Info i = json == null ? null : Backup.peek(json);
         if (i == null) {
             new TB(this, dlg()).setTitle("No se pudo restaurar")
-                .setMessage("Este archivo no es una copia de seguridad de StradaOS").setPositiveButton("OK", null).show();
+                .setMessage("Este archivo no es una copia de seguridad de Sport Dash").setPositiveButton("OK", null).show();
             return;
         }
         String when = i.created > 0 ? I18n.sdf("d MMM yyyy, HH:mm").format(new Date(i.created)) : "—";
-        String msg = I18n.t("Copia del") + " " + when + "  ·  StradaOS " + i.version
+        String msg = I18n.t("Copia del") + " " + when + "  ·  Sport Dash " + i.version
             + (i.device.length() > 0 ? "\n" + I18n.t("Pantalla:") + " " + i.device : "")
             + "\n" + I18n.t("Ajustes guardados:") + " " + i.settings + (i.photo ? "  ·  " + I18n.t("con la foto del vehículo") : "")
-            + "\n\n" + I18n.t("Se reemplaza toda la configuración actual de StradaOS por la de la copia.");
+            + "\n\n" + I18n.t("Se reemplaza toda la configuración actual de Sport Dash por la de la copia.");
         new TB(this, dlg()).raw()
             .setTitle(I18n.t("¿Restaurar esta copia?"))
             .setMessage(msg)
@@ -15140,6 +15284,8 @@ public class Main extends Activity {
     private final BroadcastReceiver screenReceiver = new BroadcastReceiver() {
         public void onReceive(Context c, Intent i) {
             if (Intent.ACTION_SCREEN_OFF.equals(i.getAction())) { screenOffAt = SystemClock.elapsedRealtime(); return; }
+            // al volver a encender el carro (pantalla apagada más de un minuto) se repite el arranque
+            if (screenOffAt > 0 && SystemClock.elapsedRealtime() - screenOffAt > 60000L && hasWindowFocus()) swiftBoot();
             if (screenOffAt > 0 && SystemClock.elapsedRealtime() - screenOffAt > 5 * 60000L && hasWindowFocus()) {
                 if (welcomeOn()) showWelcome(-1);
                 runBootApp(1500);
@@ -15229,7 +15375,7 @@ public class Main extends Activity {
         compatLine(b, "Android Auto / CarPlay de la pantalla", "Si la pantalla lo trae", nativeProjectionApp() != null, nativeProjectionApp() != null ? labelOf(nativeProjectionApp()) : "no detectado");
         compatLine(b, "CarPlay", "Pantalla con CarPlay o adaptador USB", carPlayApp() != null, carPlayApp() != null ? labelOf(carPlayApp()) : "no detectado");
         compatLine(b, "Mapa en 3D (inclinado) y nombre de la calle", "Android 4.1+", true, LiveMapView.fileMap != null ? "nombre de la calle desde el mapa sin conexión" : "nombre de la calle por internet (Photon)");
-        compatLine(b, "Mapa con internet seguro (TLS 1.2)", "Android 4.1+ (StradaOS lo activa)", true, SDK < 20 ? "en Android 4.x solo algunos servidores de mapas responden" : null);
+        compatLine(b, "Mapa con internet seguro (TLS 1.2)", "Android 4.1+ (Sport Dash lo activa)", true, SDK < 20 ? "en Android 4.x solo algunos servidores de mapas responden" : null);
         compatLine(b, "Instalar actualizaciones desde la app", "Android 4.1+", true, SDK >= 26 ? "pide permiso «Instalar apps desconocidas»" : null);
         compatLine(b, "Íconos de Wi-Fi y Bluetooth arriba", "Android 4.1+", true, clwBt ? "Bluetooth: estado del celular desde la app de fábrica; toca para abrirla" : null);
         compatLine(b, "Tema según el modo oscuro del sistema", "Pantallas que lo cambian (p. ej. con las luces)", true,
@@ -15256,7 +15402,7 @@ public class Main extends Activity {
     private void btHelp() {
         new TB(this, dlg())
             .setTitle("Música Bluetooth")
-            .setMessage("• Se corta al salir de la app Bluetooth: sal con el botón Inicio (la casita), no con Atrás. Atrás cierra la app de fábrica y con ella la música.\n\n• No suena hasta abrir la app Bluetooth: activa «Abrir la app de música Bluetooth al conectar el celular» (aquí mismo). Abre la app un instante y vuelve al inicio.\n\n• La canción no aparece en el inicio (Android 5 o más nuevo): activa «Música de cualquier app» arriba y dale acceso a notificaciones a StradaOS.\n\n• Revisa en Ajustes → Accesos y apps que «Música Bluetooth» sea la app Bluetooth de tu pantalla.")
+            .setMessage("• Se corta al salir de la app Bluetooth: sal con el botón Inicio (la casita), no con Atrás. Atrás cierra la app de fábrica y con ella la música.\n\n• No suena hasta abrir la app Bluetooth: activa «Abrir la app de música Bluetooth al conectar el celular» (aquí mismo). Abre la app un instante y vuelve al inicio.\n\n• La canción no aparece en el inicio (Android 5 o más nuevo): activa «Música de cualquier app» arriba y dale acceso a notificaciones a Sport Dash.\n\n• Revisa en Ajustes → Accesos y apps que «Música Bluetooth» sea la app Bluetooth de tu pantalla.")
             .setPositiveButton("Entendido", null)
             .show();
     }
@@ -15282,20 +15428,20 @@ public class Main extends Activity {
     }
 
     private void catAbout(LinearLayout body) {
-        LinearLayout c = section(body, "StradaOS");
-        LinearLayout r = rowBase(c, "StradaOS · Auto Head Unit UI", "Gratis y de código abierto. Una nueva vida para las pantallas Android del carro.");
+        LinearLayout c = section(body, "Sport Dash");
+        LinearLayout r = rowBase(c, "Sport Dash · Auto Head Unit UI", "Gratis y de código abierto. Una nueva vida para las pantallas Android del carro.");
         ImageView logo = new ImageView(this);
         logo.setImageBitmap(asset("logo.png"));
         r.addView(logo, 0, new LinearLayout.LayoutParams((int) (56 * s), (int) (56 * s)));
         ((LinearLayout.LayoutParams) r.getChildAt(1).getLayoutParams()).leftMargin = (int) (14 * s);
-        // 2.41: descarga oficial (por la página falsa stradaos.com)
-        if (Canal.PLAY) row(c, "Descarga oficial", "StradaOS es gratis. Descárgalo solo desde Google Play, GitHub o nuestra página", null,
-            new Runnable() { public void run() { linkDialog("Descarga oficial", "Las únicas fuentes oficiales de StradaOS son Google Play, GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página. Esta es StradaOS en Google Play:", Updates.PLAY_URL); } });
-        else row(c, "Descarga oficial", "StradaOS es gratis. Descárgalo solo desde GitHub o desde nuestra página", null,
-            new Runnable() { public void run() { linkDialog("Descarga oficial", "StradaOS es gratis y no se vende. Las únicas fuentes oficiales son GitHub (github.com/lordnordic-debug/StradaOS) y nuestra página:", Updates.SITE_URL); } });
+        // Fork Sport Dash: crédito al proyecto original (GPL-3.0) en lugar de la nota de «descarga oficial» de StradaOS
+        row(c, "Software libre (GPL-3.0)", "Basado en StradaOS, de lordnordic-debug. Toca para ver el proyecto original", null,
+            new Runnable() { public void run() { linkDialog("Software libre", "Sport Dash es una versión modificada de StradaOS (autor: lordnordic-debug), publicada bajo la licencia GPL-3.0. Puedes ver el código, usarlo y modificarlo bajo esa misma licencia.", Updates.REPO_URL); } });
+        if (Updates.FORK_URL.length() > 0) row(c, "Código de Sport Dash", "El código fuente de esta versión", null,
+            new Runnable() { public void run() { linkDialog("Código de Sport Dash", "El código fuente de esta versión está disponible bajo GPL-3.0.", Updates.FORK_URL); } });
         row(c, "Versión", null, Updates.currentVersion(this), null);
         row(c, "Android de la pantalla", "Real: " + androidName(SDK) + " · ver qué funciona aquí", android.os.Build.VERSION.RELEASE + " (API " + SDK + ")", new Runnable() { public void run() { showCompat(); } });
-        row(c, "Registro de fallos", "Cierres inesperados o bloqueos de StradaOS en esta pantalla", Guard.read(this) == null ? "Sin fallos" : "Ver",
+        row(c, "Registro de fallos", "Cierres inesperados o bloqueos de Sport Dash en esta pantalla", Guard.read(this) == null ? "Sin fallos" : "Ver",
             new Runnable() { public void run() { showGuardLog(); } });
 
         LinearLayout u = section(body, "Actualizaciones");
@@ -15306,7 +15452,7 @@ public class Main extends Activity {
         final boolean fd = Updates.fromFdroid(this);
         if (fd) row(u, "Instalado desde " + Updates.storeName(this), "Las actualizaciones llegan por esa app", null, null);
         toggle(u, fd ? "Avisar también de versiones en GitHub" : "Comprobar actualizaciones automáticamente",
-            fd ? "Opcional: las descargas de GitHub no pasan por la revisión de la tienda" : "Al abrir StradaOS con internet, una vez al día",
+            fd ? "Opcional: las descargas de GitHub no pasan por la revisión de la tienda" : "Al abrir Sport Dash con internet, una vez al día",
             prefs.getBoolean("auto_update", !fd), new IntCb() { public void on(final int i) {
                 if (i == 1 && fd) {
                     new TB(Main.this, dlg()).setTitle("Actualizaciones desde GitHub")
@@ -15327,10 +15473,10 @@ public class Main extends Activity {
         }
 
         LinearLayout k = section(body, "Comunidad");
-        row(k, "Dar una estrella en GitHub", "Ayuda a que más personas encuentren StradaOS", "★",
+        row(k, "Dar una estrella en GitHub", "Ayuda a que más personas encuentren Sport Dash", "★",
             new Runnable() { public void run() { linkDialog("Dar una estrella ⭐", "Abre el repositorio y toca «Star». ¡Gracias!", Updates.REPO_URL); } });
-        if (!Canal.PLAY) row(k, "Donar", "Si StradaOS revivió tu pantalla, invítame un café", "☕",
-            new Runnable() { public void run() { linkDialog("Apoya el proyecto ☕", "StradaOS es gratis. Las donaciones ayudan a mantenerlo y a probarlo en más pantallas.", Updates.donateUrl(Main.this)); } });
+        if (!Canal.PLAY) row(k, "Donar", "Si Sport Dash revivió tu pantalla, invítame un café", "☕",
+            new Runnable() { public void run() { linkDialog("Apoya el proyecto ☕", "Sport Dash es gratis. Las donaciones ayudan a mantenerlo y a probarlo en más pantallas.", Updates.donateUrl(Main.this)); } });
         row(k, "Reportar un problema o sugerir algo", "Crea un «issue» en GitHub (adjunta el diagnóstico)", null,
             new Runnable() { public void run() { linkDialog("Reportar un problema", "Cuenta tu modelo de pantalla y su versión de Android. Puedes adjuntar la carpeta StradaDiag (Sistema → Exportar diagnóstico).", Updates.ISSUES_URL); } });
         row(k, "Código fuente", Updates.REPO_URL.replace("https://", ""), null,
@@ -15423,7 +15569,7 @@ public class Main extends Activity {
         // con el aviso contra estafas las notas quedan un poco más bajas, para que la ventana quepa en 600 px
         box.addView(sc, new LinearLayout.LayoutParams(-1, (int) ((Updates.scamNotice(r.notes) ? 150 : 200) * s)));
         AlertDialog.Builder b = new TB(this, dlg())
-            .setTitle("Nueva versión de StradaOS")
+            .setTitle("Nueva versión de Sport Dash")
             .setView(box);
         if (Updates.fromFdroid(this) && !prefs.getBoolean("auto_update", false)) {
             // instalada desde una tienda: se actualiza por ahí; GitHub queda como opción explícita
@@ -15431,14 +15577,14 @@ public class Main extends Activity {
                 + "\nActualiza desde " + Updates.storeName(this) + " cuando llegue. Descargar de GitHub omite la revisión de la tienda."));
             b.setPositiveButton("Entendido", null)
              .setNeutralButton("Ver en GitHub", new DialogInterface.OnClickListener() {
-                 public void onClick(DialogInterface d, int w) { linkDialog("StradaOS " + r.version, "Descarga desde GitHub:", r.pageUrl); } })
+                 public void onClick(DialogInterface d, int w) { linkDialog("Sport Dash " + r.version, "Descarga desde GitHub:", r.pageUrl); } })
              .show();
             return;
         }
         b
             .setPositiveButton(r.apkUrl != null ? "Descargar e instalar" : "Ver en GitHub", new DialogInterface.OnClickListener() {
                 public void onClick(DialogInterface d, int w) {
-                    if (r.apkUrl != null) downloadUpdate(r); else linkDialog("StradaOS " + r.version, "Descarga la nueva versión desde:", r.pageUrl);
+                    if (r.apkUrl != null) downloadUpdate(r); else linkDialog("Sport Dash " + r.version, "Descarga la nueva versión desde:", r.pageUrl);
                 }
             })
             .setNeutralButton("Omitir esta versión", new DialogInterface.OnClickListener() {
@@ -15464,7 +15610,7 @@ public class Main extends Activity {
         card.setBackgroundDrawable(bg);
         TextView t = tv("Cuidado con las estafas", 14, RED, true);
         card.addView(t);
-        TextView m = tv("StradaOS es gratis y no se vende. stradaos.com y páginas parecidas no son nuestras: no pagues ni descargues nada de ahí. Las únicas fuentes oficiales son:", 13, TEXT, false);
+        TextView m = tv("Sport Dash es gratis y no se vende. stradaos.com y páginas parecidas no son nuestras: no pagues ni descargues nada de ahí. Las únicas fuentes oficiales son:", 13, TEXT, false);
         m.setSingleLine(false);
         m.setPadding(0, (int) (4 * s), 0, 0);
         card.addView(m);
@@ -15472,7 +15618,7 @@ public class Main extends Activity {
         links.setSingleLine(false);
         links.setPadding(0, (int) (4 * s), 0, 0);
         card.addView(links);
-        TextView f = tv("Si algún día hay una página nueva, lo anunciaremos aquí y donde siempre hemos promocionado StradaOS.", 12, MUTED, false);
+        TextView f = tv("Si algún día hay una página nueva, lo anunciaremos aquí y donde siempre hemos promocionado Sport Dash.", 12, MUTED, false);
         f.setSingleLine(false);
         f.setPadding(0, (int) (4 * s), 0, 0);
         card.addView(f);
@@ -15485,7 +15631,7 @@ public class Main extends Activity {
     /** Descarga el APK y abre el instalador; si esta pantalla no puede conectarse, muestra el código QR. */
     private void downloadUpdate(final Updates.Release r) {
         if (Canal.PLAY || !unknownSourcesOk()) return;   // en Play actualiza la tienda
-        final ProgressDialogLite pd = new ProgressDialogLite("Descargando StradaOS " + r.version + "…");
+        final ProgressDialogLite pd = new ProgressDialogLite("Descargando Sport Dash " + r.version + "…");
         new Thread(new Runnable() { public void run() {
             File out = null;
             try {
@@ -15494,13 +15640,13 @@ public class Main extends Activity {
                 File dir = getExternalFilesDir(null);
                 if (dir == null) dir = getFilesDir();
                 dir.mkdirs();
-                out = new File(dir, "StradaOS-" + r.version + ".apk");
+                out = new File(dir, "Sport Dash-" + r.version + ".apk");
                 java.io.FileOutputStream os = new java.io.FileOutputStream(out);
                 os.write(data);
                 os.close();
                 out.setReadable(true, false);
                 if (!verifyApk(out)) {
-                    Guard.log("Actualización rechazada: el APK descargado no es StradaOS firmado con la misma llave.");
+                    Guard.log("Actualización rechazada: el APK descargado no es Sport Dash firmado con la misma llave.");
                     out.delete();
                     out = null;
                 }
@@ -15508,7 +15654,7 @@ public class Main extends Activity {
             final File f = out;
             runOnUiThread(new Runnable() { public void run() {
                 pd.dismiss();
-                if (f != null) installFile(f, "StradaOS " + r.version);
+                if (f != null) installFile(f, "Sport Dash " + r.version);
                 else linkDialog("Descárgala desde tu celular", "Esta pantalla no pudo descargar el archivo. Escanea el código, descarga el APK y pásalo por USB.", r.pageUrl);
             }});
         }}).start();
@@ -15523,12 +15669,12 @@ public class Main extends Activity {
         ImageView logo = new ImageView(this);
         logo.setImageBitmap(asset("logo.png"));
         box.addView(logo, new LinearLayout.LayoutParams((int) (64 * s), (int) (64 * s)));
-        TextView t = tv("¿Disfrutando StradaOS?", 20, TEXT, true);
+        TextView t = tv("¿Disfrutando Sport Dash?", 20, TEXT, true);
         t.setGravity(Gravity.CENTER);
         t.setPadding(0, (int) (14 * s), 0, (int) (8 * s));
         box.addView(t);
-        TextView m = tv(Canal.PLAY ? "Si te gusta usar StradaOS, dale una estrella en GitHub."
-            : "Si te gusta usar StradaOS, dale una estrella en GitHub. Y si revivió tu pantalla, considera invitarme un café ☕", 14, SOFT, false);
+        TextView m = tv(Canal.PLAY ? "Si te gusta usar Sport Dash, dale una estrella en GitHub."
+            : "Si te gusta usar Sport Dash, dale una estrella en GitHub. Y si revivió tu pantalla, considera invitarme un café ☕", 14, SOFT, false);
         m.setSingleLine(false);
         m.setGravity(Gravity.CENTER);
         box.addView(m);
@@ -15543,7 +15689,7 @@ public class Main extends Activity {
         if (!Canal.PLAY) enjoy.setNeutralButton("Donar", new DialogInterface.OnClickListener() {
                 public void onClick(DialogInterface d, int w) {
                     prefs.edit().putBoolean("enjoy_done", true).apply();
-                    linkDialog("Apoya el proyecto ☕", "StradaOS es gratis. Las donaciones ayudan a mantenerlo.", Updates.donateUrl(Main.this));
+                    linkDialog("Apoya el proyecto ☕", "Sport Dash es gratis. Las donaciones ayudan a mantenerlo.", Updates.donateUrl(Main.this));
                 }
             });
         enjoy.setNegativeButton("Más tarde", new DialogInterface.OnClickListener() {
@@ -15881,12 +16027,12 @@ public class Main extends Activity {
         final List<ResolveInfo> homes = otherHomes();
         if (homes.isEmpty()) {
             // sin otra pantalla de inicio, desactivar dejaría el equipo sin inicio
-            toast("No encontré otra pantalla de inicio: StradaOS no se puede desactivar en este equipo");
+            toast("No encontré otra pantalla de inicio: Sport Dash no se puede desactivar en este equipo");
             return;
         }
         new TB(this, dlg())
-            .setTitle("¿Desactivar StradaOS?")
-            .setMessage("StradaOS deja de ser la pantalla de inicio, ya no se abre al encender y vuelve el launcher de fábrica. No pide confirmaciones de Android, así que sirve aunque la pantalla haya quedado atrapada.\n\nPara volver a usarlo después: desinstálalo desde los ajustes de la pantalla e instálalo de nuevo.")
+            .setTitle("¿Desactivar Sport Dash?")
+            .setMessage("Sport Dash deja de ser la pantalla de inicio, ya no se abre al encender y vuelve el launcher de fábrica. No pide confirmaciones de Android, así que sirve aunque la pantalla haya quedado atrapada.\n\nPara volver a usarlo después: desinstálalo desde los ajustes de la pantalla e instálalo de nuevo.")
             .setPositiveButton("Desactivar", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) { disableSelf(homes.get(0)); } })
             .setNegativeButton("Cancelar", null)
             .show();
@@ -15932,8 +16078,8 @@ public class Main extends Activity {
         if (isDefaultHome()) return false;
         homeAsked = true;
         new TB(this, dlg())
-            .setTitle("StradaOS aún no es tu pantalla de inicio")
-            .setMessage("Por eso al encender el carro o al tocar Inicio aparece el menú de fábrica.\n\nToca «Fijar ahora», elige StradaOS y luego «Siempre».")
+            .setTitle("Sport Dash aún no es tu pantalla de inicio")
+            .setMessage("Por eso al encender el carro o al tocar Inicio aparece el menú de fábrica.\n\nToca «Fijar ahora», elige Sport Dash y luego «Siempre».")
             .setPositiveButton("Fijar ahora", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) { makeDefaultHome(); if (after != null) after.run(); } })
             .setNegativeButton("Ahora no", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) { if (after != null) after.run(); } })
             .setNeutralButton("No volver a preguntar", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) {
@@ -15948,7 +16094,7 @@ public class Main extends Activity {
         if (SDK >= 29) {
             try { if (Modern.requestHomeRole(this, REQ_HOME)) return; } catch (Throwable ignored) { }
         }
-        toast("Elige StradaOS y toca «Siempre»");
+        toast("Elige Sport Dash y toca «Siempre»");
         PackageManager pm = getPackageManager();
         ComponentName fake = new ComponentName(this, FakeHome.class);
         try {
@@ -15966,14 +16112,14 @@ public class Main extends Activity {
     private void homeResult() {
         if (!homeFixing) return;
         homeFixing = false;
-        if (isDefaultHome()) toast("Listo: StradaOS es tu pantalla de inicio");
+        if (isDefaultHome()) toast("Listo: Sport Dash es tu pantalla de inicio");
         else homeHelp();
     }
 
     private void homeHelp() {
         new TB(this, dlg())
-            .setTitle("Fijar StradaOS a mano")
-            .setMessage("Algunas pantallas no muestran la lista para elegir. Prueba así:\n\n1. Toca el botón Inicio (la casita) de la pantalla. Si pregunta qué app usar, elige StradaOS → Siempre.\n2. Si no pregunta: en los ajustes de la pantalla busca Aplicaciones → Aplicaciones predeterminadas → Pantalla de inicio (o «App de inicio») y elige StradaOS.\n3. Con Android 10 o más nuevo, no lo elijas desde el modo fábrica de la pantalla («Launcher», «Interfaz» o «UI»): en algunas marcas eso deja las demás apps sin poder abrirse. En Android 4 a 9 sí puedes usar esa opción.\n\nSi tu pantalla siempre vuelve a su menú de fábrica al encender, activa «Abrir StradaOS al encender» en Ajustes → Sistema.")
+            .setTitle("Fijar Sport Dash a mano")
+            .setMessage("Algunas pantallas no muestran la lista para elegir. Prueba así:\n\n1. Toca el botón Inicio (la casita) de la pantalla. Si pregunta qué app usar, elige Sport Dash → Siempre.\n2. Si no pregunta: en los ajustes de la pantalla busca Aplicaciones → Aplicaciones predeterminadas → Pantalla de inicio (o «App de inicio») y elige Sport Dash.\n3. Con Android 10 o más nuevo, no lo elijas desde el modo fábrica de la pantalla («Launcher», «Interfaz» o «UI»): en algunas marcas eso deja las demás apps sin poder abrirse. En Android 4 a 9 sí puedes usar esa opción.\n\nSi tu pantalla siempre vuelve a su menú de fábrica al encender, activa «Abrir Sport Dash al encender» en Ajustes → Sistema.")
             .setPositiveButton("Entendido", null)
             .show();
     }
@@ -15999,7 +16145,7 @@ public class Main extends Activity {
     private void pickFor(final String key, String name, final Runnable after) {
         List<String[]> extra = new ArrayList<String[]>();
         extra.add(new String[]{"auto", "↺  Automático (por defecto)", "restart_alt"});
-        if ("nav_app".equals(key)) extra.add(new String[]{"internal", "★  En el mapa de StradaOS (integrada)", "navigation"});
+        if ("nav_app".equals(key)) extra.add(new String[]{"internal", "★  En el mapa de Sport Dash (integrada)", "navigation"});
         String[] pin = "nav_app".equals(key) ? NAV_PKGS : "music_app".equals(key) ? MUSIC_PKGS : null;
         pickApp("¿Qué app abre «" + name + "»?", extra, pin, true, new TargetCb() { public void on(String target) {
             if ("auto".equals(target)) {
@@ -16150,7 +16296,7 @@ public class Main extends Activity {
         if (SDK >= 26) {
             try {
                 if (Modern.canInstall(this)) return true;
-                toast("Permite «Instalar apps desconocidas» para StradaOS y vuelve a tocar.");
+                toast("Permite «Instalar apps desconocidas» para Sport Dash y vuelve a tocar.");
                 return false;
             } catch (Throwable e) { return true; }
         }
@@ -16840,7 +16986,7 @@ public class Main extends Activity {
         i.addCategory(Intent.CATEGORY_LAUNCHER);
         List<ResolveInfo> out = new ArrayList<ResolveInfo>();
         for (ResolveInfo r : getPackageManager().queryIntentActivities(i, 0))
-            if (!r.activityInfo.packageName.startsWith("com.stradaos.launcher")) out.add(r);
+            if (!r.activityInfo.packageName.startsWith("com.stradaos.launcher") && !r.activityInfo.packageName.equals(getPackageName())) out.add(r);
         Collections.sort(out, new Comparator<ResolveInfo>() {
             public int compare(ResolveInfo a, ResolveInfo b) { return a.activityInfo.packageName.compareTo(b.activityInfo.packageName); }
         });
@@ -16913,7 +17059,7 @@ public class Main extends Activity {
 
     private String linkName() {
         String car = prefs.getString("car_name", "");
-        return car == null || car.trim().length() == 0 || "Mi vehículo".equals(car) ? "StradaOS" : "StradaOS · " + car.trim();
+        return car == null || car.trim().length() == 0 || "Mi vehículo".equals(car) ? "Sport Dash" : "Sport Dash · " + car.trim();
     }
 
     /** Enciende, apaga o renombra el receptor según el ajuste. */
@@ -17316,7 +17462,7 @@ public class Main extends Activity {
             int nc = Obd.dtcs.size();
             for (String x : Obd.pending) if (!Obd.dtcs.contains(x)) nc++;
             LinearLayout dg = section(body, "Diagnóstico");
-            row(dg, "Alertas", "Qué vigila StradaOS y cuándo avisa por voz",
+            row(dg, "Alertas", "Qué vigila Sport Dash y cuándo avisa por voz",
                 al.isEmpty() ? I18n.t("Todo normal") : I18n.t(al.size() == 1 ? "1 activa" : al.size() + " activas"), obdGo("obd_alerts"));
             row(dg, "Códigos de falla", "Qué significan y qué hacer; borrarlos con el motor apagado",
                 nc == 0 ? I18n.t(Obd.lastDtcCheck > 0 ? "Ninguno" : "—") : String.valueOf(nc), obdGo("obd_codes"));
@@ -17329,7 +17475,7 @@ public class Main extends Activity {
             LinearLayout c = section(body, "Escáner");
             row(c, "Escáner", "Bluetooth emparejado, Wi-Fi (IP y puerto), cable USB o un auto simulado para probar", ObdDialogs.deviceName(this),
                 new Runnable() { public void run() { d.pickAdapter(); } });
-            row(c, "Buscar escáneres Bluetooth cercanos", "Empareja el escáner sin salir de StradaOS (clave 1234 o 0000)", null,
+            row(c, "Buscar escáneres Bluetooth cercanos", "Empareja el escáner sin salir de Sport Dash (clave 1234 o 0000)", null,
                 new Runnable() { public void run() { d.discover(); } });
             // 2.31 (#51): escáner por cable USB (pantallas cuyo Bluetooth no ve el escáner, como muchas FYT)
             row(c, "Escáner por cable USB", "Cable ELM327 USB (chips CH340, FTDI, PL2303 o CP2102)", null,
@@ -17337,7 +17483,7 @@ public class Main extends Activity {
             liveRow(c, "Conexión", null, "status", new Runnable() { public void run() { d.reconnect(); } });
             row(c, "Reconectar", null, null, new Runnable() { public void run() { d.reconnect(); } });
             LinearLayout o = section(body, "Al encender");
-            toggle(o, "Conectar al iniciar StradaOS", "Las alertas funcionan aunque estés en otra app (con una notificación fija)",
+            toggle(o, "Conectar al iniciar Sport Dash", "Las alertas funcionan aunque estés en otra app (con una notificación fija)",
                 prefs.getBoolean("obd_autostart", true), new IntCb() { public void on(int i) {
                     prefs.edit().putBoolean("obd_autostart", i == 1).apply(); showSettings(C_VEHICLE); }});
             LinearLayout h2 = section(body, "Ayuda");
@@ -17435,7 +17581,7 @@ public class Main extends Activity {
             final boolean multiBad = prefs.getString("obd_multi_bad", "").length() > 0
                 && prefs.getString("obd_multi_bad", "").equals(prefs.getString("obd_addr", "demo"));
             toggle(m, "Leer varios datos por consulta", multiBad
-                    ? "Tu escáner no lo entiende: StradaOS lee de a un dato. Actívalo para volver a probar"
+                    ? "Tu escáner no lo entiende: Sport Dash lee de a un dato. Actívalo para volver a probar"
                     : "Más rápido. Apágalo si tu escáner se desconecta a cada rato",
                 prefs.getBoolean("obd_multi", true) && !multiBad, new IntCb() { public void on(int i) {
                     prefs.edit().putBoolean("obd_multi", i == 1).remove("obd_multi_bad").apply();
@@ -17446,7 +17592,7 @@ public class Main extends Activity {
                     prefs.edit().putBoolean("obd_speed", i == 1).apply(); showSpeed(); showSettings(C_VEHICLE); }});
             // Solo en StradaOS Prueba: ver el velocímetro con el auto simulado, para probar sin escáner
             if (getPackageName().endsWith(".debug"))
-                toggle(ve, "Prueba: usar también el auto simulado", "Solo en StradaOS Prueba. Elige «Auto simulado» en Conexión y mira el inicio",
+                toggle(ve, "Prueba: usar también el auto simulado", "Solo en Sport Dash Prueba. Elige «Auto simulado» en Conexión y mira el inicio",
                     prefs.getBoolean("obd_speed_demo", false), new IntCb() { public void on(int i) {
                         prefs.edit().putBoolean("obd_speed_demo", i == 1).apply(); showSpeed(); showSettings(C_VEHICLE); }});
             LinearLayout pn = section(body, "Panel del vehículo");

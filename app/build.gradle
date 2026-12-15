@@ -16,14 +16,15 @@ android {
     compileSdk play ? 36 : 35
 
     defaultConfig {
-        applicationId 'com.stradaos.launcher'
+        // Play (fork Sport Dash de FIMMA): paquete propio; GitHub/F-Droid conservan el del proyecto original
+        applicationId play ? 'com.fimma.sportdash' : 'com.stradaos.launcher'
         // Android 4.1+: el objetivo del proyecto es revivir pantallas de carro antiguas.
         minSdk play ? 23 : 16
         // 28 a propósito: mantiene el comportamiento probado en pantallas viejas y nuevas (Play exige 36).
         targetSdk play ? 36 : 28
-        versionCode 87
-        versionName '2.49.0'
-        manifestPlaceholders = [appLabel: 'StradaOS']
+        versionCode play ? 1 : 87
+        versionName play ? '1.0.0' : '2.49.0'
+        manifestPlaceholders = [appLabel: play ? 'Sport Dash' : 'StradaOS']
     }
 
     signingConfigs {
@@ -49,7 +50,7 @@ android {
         debug {
             applicationIdSuffix '.debug'
             versionNameSuffix '-prueba'
-            manifestPlaceholders = [appLabel: play ? 'StradaOS Play Prueba' : 'StradaOS Prueba']
+            manifestPlaceholders = [appLabel: play ? 'Sport Dash Prueba' : 'StradaOS Prueba']
             if (ksPath) signingConfig signingConfigs.release
         }
     }
@@ -82,7 +83,7 @@ android {
 
     applicationVariants.configureEach { variant ->
         variant.outputs.configureEach {
-            outputFileName = play ? "StradaOS-Play-${variant.versionName}.apk" : "StradaOS-${variant.versionName}.apk"
+            outputFileName = play ? "SportDash-${variant.versionName}.apk" : "StradaOS-${variant.versionName}.apk"
         }
     }
 }
@@ -123,10 +124,6 @@ tasks.named('preBuild') { dependsOn legacyJar }
 dependencies {
     // P4: cobro de Google para los temas de pago, SOLO en la versión de Play (la de GitHub sigue sin librerías).
     // Necesita -Pandroid.useAndroidX=true (lo pasan play.yml y regresion-play.yml).
-    if (play) {
-        implementation 'com.android.billingclient:billing:9.1.0'
-        // la librería trae kotlin-stdlib 1.8 y, por otra dependencia, kotlin-stdlib-jdk8 1.6 (clases repetidas): se alinean
-        implementation platform('org.jetbrains.kotlin:kotlin-bom:1.8.22')
-    }
+    // Sport Dash (Play): sin cobro de Google, así que no se incluye la librería de billing (solo hay temas gratuitos).
     implementation files(layout.buildDirectory.file('intermediates/hiddenapi/stradaos-legacy-rc.jar')).builtBy(legacyJar)
 }

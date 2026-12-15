@@ -1,3 +1,8 @@
+> **Fork personal «Swift Sport»** de [StradaOS](https://github.com/lordnordic-debug/StradaOS), bajo la misma licencia GPL-3.0.
+> La autoría del proyecto original y el archivo LICENSE se conservan. Cambios: tema «Swift Sport» (`Swift.java`, `SwiftBoot.java`)
+> con un coche (render generado por IA, sin logos) animado según la velocidad, luces y animación de arranque. Para usar tu logo, guárdalo como
+> `app/src/main/assets/swift/logo.png` y vuelve a compilar. No está afiliado a Suzuki.
+
 <div align="center">
 <img src="fastlane/metadata/android/es-ES/images/featureGraphic.png" alt="StradaOS">
 <h1>StradaOS</h1>

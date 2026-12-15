@@ -136,7 +136,7 @@ public class NotifArt extends AccessibilityService {
         try {
             startActivity(new android.content.Intent(this, Main.class)
                 .addFlags(android.content.Intent.FLAG_ACTIVITY_NEW_TASK | android.content.Intent.FLAG_ACTIVITY_REORDER_TO_FRONT));
-            BtBridge.log("Inicio: apareció " + pkg + " y se volvió a StradaOS");
+            BtBridge.log("Inicio: apareció " + pkg + " y se volvió a Sport Dash");
         } catch (Throwable ignored) { }
     }
 

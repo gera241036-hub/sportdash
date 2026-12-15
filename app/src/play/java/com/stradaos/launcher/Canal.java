@@ -9,4 +9,7 @@ final class Canal {
     private Canal() { }
 
     static final boolean PLAY = true;
+
+    /** Solo temas gratuitos (los de pago del proyecto original no se ofrecen). Solo en la versión de Play de este fork. */
+    static final boolean SOLO_LIBRES = true;
 }

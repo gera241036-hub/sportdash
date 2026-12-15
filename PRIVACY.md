@@ -1,4 +1,8 @@
-# Privacidad
+# Privacidad de Sport Dash (FIMMA)
+
+**Sport Dash** (fork de StradaOS, GPL-3.0) no tiene cuentas, anuncios, rastreadores ni analíticas, y FIMMA no recibe tus datos: todo se queda en tu equipo, salvo las consultas a servicios de mapas, clima y rutas descritas abajo. Para dudas de privacidad escribe al correo de contacto que FIMMA publique en la ficha de Google Play.
+
+El texto siguiente es el del proyecto original, que describe el mismo funcionamiento.
 
 StradaOS **no tiene cuentas, anuncios, rastreadores ni analíticas**, y no envía tus datos a servidores propios.
 

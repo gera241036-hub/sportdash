@@ -206,7 +206,7 @@ public class MapDownload {
             File app = c.getExternalFilesDir(null);
             return app != null ? new File(app, "mapas") : new File(c.getFilesDir(), "mapas");
         }
-        File d = new File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS), "StradaOS");
+        File d = new File(Environment.getExternalStoragePublicDirectory(Environment.DIRECTORY_DOWNLOADS), "Sport Dash");
         if ((d.isDirectory() || d.mkdirs()) && d.canWrite()) return d;
         File app = c.getExternalFilesDir(null);
         return app != null ? new File(app, "mapas") : new File(c.getFilesDir(), "mapas");

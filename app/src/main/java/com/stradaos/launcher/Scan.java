@@ -125,7 +125,7 @@ public class Scan {
     static String run(Elm elm, Progress p) throws java.io.IOException {
         StringBuilder r = new StringBuilder();
         // 2.47 (Reddit): el informe sale en el idioma elegido en StradaOS (antes, siempre en español)
-        r.append(I18n.t("Informe OBD-II de StradaOS")).append(" · ")
+        r.append(I18n.t("Informe OBD-II de Sport Dash")).append(" · ")
             .append(new java.text.SimpleDateFormat("yyyy-MM-dd HH:mm", Locale.US).format(new java.util.Date())).append('\n');
         r.append(I18n.t("Escáner")).append(": ").append(elm.version).append('\n');
         r.append(I18n.t("Protocolo")).append(": ").append(elm.protocol).append(elm.can ? " (CAN)" : "").append('\n');
