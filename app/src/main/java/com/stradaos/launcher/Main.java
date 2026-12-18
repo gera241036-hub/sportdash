@@ -459,6 +459,7 @@ public class Main extends Activity {
             // la app de música esté al frente; antes eso se leía como «el usuario abrió otra app» y nunca se volvía.
             boolean self = getPackageName().equals(now);
             if (self && hasWindowFocus()) { BtBridge.log("no se volvió: ya estás en el inicio"); return; }
+            if (projBusy()) { BtBridge.log("no se volvió: Android Auto / CarPlay de la pantalla activo"); return; }
             if (now != null && !(self && SDK >= 21) && !now.equals(BtBridge.PKG) && !now.equals(btMusicApp() != null ? btMusicApp().getPackageName() : "")) {
                 BtBridge.log("no se volvió: el usuario abrió " + now); return;
             }
@@ -1453,6 +1454,13 @@ public class Main extends Activity {
             for (android.app.ActivityManager.RunningAppProcessInfo p : ps)
                 if (p.processName != null && (p.processName.equals(pkg) || p.processName.startsWith(pkg + ":"))) return true;
         } catch (Throwable ignored) { }
+        return false;
+    }
+
+    /** ZLink / AutoKit / CarLink (Android Auto y CarPlay de la pantalla) con notificación o proceso corriendo: no le quitamos el frente. */
+    private boolean projBusy() {
+        if (!Projection.any.isEmpty()) return true;
+        for (String pkg : CARPLAY_PKGS) if (processRunning(pkg)) return true;
         return false;
     }
 
@@ -15372,6 +15380,7 @@ public class Main extends Activity {
                 String now = topPackage();
                 if (now != null && !now.equals(cn.getPackageName()) && !now.equals(getPackageName())) return;
                 if (getPackageName().equals(now) && hasWindowFocus()) return;   // ya está en el inicio
+                if (projBusy()) { BtBridge.log("Al encender: no se vuelve, ZLink / proyección activa"); return; }
                 // 2.41: como la vuelta del Bluetooth (2.30): solo startActivity no traía StradaOS al frente (comprobado en
                 // los emuladores 4.1, 4.2, 6 y 14: se quedaba en la app abierta). Primero la tarea propia (REORDER_TASKS).
                 try { ((android.app.ActivityManager) getSystemService(ACTIVITY_SERVICE)).moveTaskToFront(getTaskId(), 0); }
