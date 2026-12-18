@@ -189,7 +189,7 @@ final class Swift {
             float w = getWidth(), h = getHeight();
             if (w <= 0 || h <= 0) return;
             long now = SystemClock.uptimeMillis();
-            float dt = last == 0 ? 0.016f : Math.min(0.05f, (now - last) / 1000f);
+            float dt = last == 0 ? 0.033f : Math.min(0.08f, (now - last) / 1000f);
             last = now;
             shownKmh += (kmh - shownKmh) * Math.min(1f, dt * 4f);
             if (Math.abs(kmh - shownKmh) < 0.3f) shownKmh = kmh;
@@ -214,8 +214,24 @@ final class Swift {
             drawDash(c, w, h);
 
             boolean moving = shownKmh > 0.5f || kmh > 0.5f || lampsNow != target;
-            if (moving && getWindowVisibility() == VISIBLE && isShown()) postInvalidateDelayed(16);
+            // 30 fps y solo con esta ventana al frente: detrás de Android Auto o de otra app no gasta procesador
+            if (moving && getWindowVisibility() == VISIBLE && isShown() && hasWindowFocus()) postInvalidateDelayed(33);
             else last = 0;
+        }
+
+        private Shader shGlow, shRoad, shRedLine;
+        private float shKey;
+
+        /** Los degradados del paisaje solo cambian con el tamaño o el día/noche: se arman una vez, no en cada cuadro. */
+        private void buildScenerySh(float w, float h, float horizon, int glow) {
+            int road1 = day ? 0xFF4A4C54 : 0xFF141317;
+            shGlow = new RadialGradient(w / 2, horizon, w * 0.5f,
+                new int[]{Aurora.a(glow, day ? 0.30f : 0.60f), Aurora.a(glow, 0.14f), 0}, new float[]{0f, 0.55f, 1f}, Shader.TileMode.CLAMP);
+            shRoad = new LinearGradient(0, 0, w, 0,
+                new int[]{road1 & 0x00FFFFFF, road1, road1, road1 & 0x00FFFFFF}, new float[]{0f, 0.14f, 0.86f, 1f}, Shader.TileMode.CLAMP);
+            shRedLine = new LinearGradient(0, 0, w, 0,
+                new int[]{RED & 0x00FFFFFF, RED, RED & 0x00FFFFFF}, null, Shader.TileMode.CLAMP);
+            shKey = w + h * 7919f + (day ? 1 : 0);
         }
 
         /** Luces de ciudad lejanas, postes, carretera y líneas. */
@@ -224,8 +240,8 @@ final class Swift {
             float horizon = groundY - 62 * u;
             int glow = day ? 0xFFFF8A65 : RED_DEEP;
             p.setColor(0xFF000000);
-            p.setShader(new RadialGradient(w / 2, horizon, w * 0.5f,
-                new int[]{Aurora.a(glow, day ? 0.30f : 0.60f), Aurora.a(glow, 0.14f), 0}, new float[]{0f, 0.55f, 1f}, Shader.TileMode.CLAMP));
+            if (shGlow == null || shKey != w + h * 7919f + (day ? 1 : 0)) buildScenerySh(w, h, horizon, glow);
+            p.setShader(shGlow);
             c.drawRect(0, 0, w, horizon, p);
             p.setShader(null);
             // siluetas de edificios (lentas)
@@ -247,13 +263,11 @@ final class Swift {
             // asfalto
             int road1 = day ? 0xFF4A4C54 : 0xFF141317;
             p.setColor(0xFF000000);
-            p.setShader(new LinearGradient(0, 0, w, 0,
-                new int[]{road1 & 0x00FFFFFF, road1, road1, road1 & 0x00FFFFFF}, new float[]{0f, 0.14f, 0.86f, 1f}, Shader.TileMode.CLAMP));
+            p.setShader(shRoad);
             c.drawRect(0, horizon, w, h, p);
             p.setShader(null);
             p.setColor(0xFF000000);
-            p.setShader(new LinearGradient(0, 0, w, 0,
-                new int[]{RED & 0x00FFFFFF, RED, RED & 0x00FFFFFF}, null, Shader.TileMode.CLAMP));
+            p.setShader(shRedLine);
             c.drawRect(0, horizon, w, horizon + 2.2f * u, p);
             p.setShader(null);
             // postes de la orilla (media distancia)
@@ -468,6 +482,11 @@ final class Swift {
         @Override protected void onWindowVisibilityChanged(int visibility) {
             super.onWindowVisibilityChanged(visibility);
             if (visibility == VISIBLE) { last = 0; invalidate(); }
+        }
+
+        @Override public void onWindowFocusChanged(boolean hasFocus) {
+            super.onWindowFocusChanged(hasFocus);
+            if (hasFocus) { last = 0; invalidate(); }
         }
     }
 

@@ -278,6 +278,7 @@ public class Main extends Activity {
         try {
             getContentResolver().registerContentObserver(android.provider.Settings.System.getUriFor(Fyt.CAR_MODE), false, lightsObs);
         } catch (Throwable ignored) { }
+        watchLights();
         startFyt();
         IntentFilter t = new IntentFilter(Intent.ACTION_TIME_TICK);
         t.addAction(Intent.ACTION_TIME_CHANGED);
@@ -12527,13 +12528,72 @@ public class Main extends Activity {
     // En estas pantallas el modo oscuro de Android está bloqueado (mNightModeLocked), así que uiMode nunca cambia.
 
     /** Luces del carro si la pantalla es FYT y las informa: 1 encendidas, 0 apagadas; -1 si no (se usa uiMode). */
-    private int fytLights() { return fytOn() ? Fyt.lights(this) : -1; }
+    private int fytLights() {
+        if (LightProbe.has(prefs)) { int c = LightProbe.read(this, prefs); if (c >= 0) return c; }   // señal aprendida en Equipo
+        return fytOn() ? Fyt.lights(this) : -1;
+    }
+
+    /** Observa los ajustes del sistema para enterarse de la señal de luces aprendida (cualquier cambio revisa el tema, con espera corta). */
+    private void watchLights() {
+        if (!LightProbe.has(prefs)) return;
+        try {
+            android.content.ContentResolver cr = getContentResolver();
+            cr.registerContentObserver(android.provider.Settings.System.CONTENT_URI, true, lightsObs);
+            cr.registerContentObserver(android.provider.Settings.Global.CONTENT_URI, true, lightsObs);
+            cr.registerContentObserver(android.provider.Settings.Secure.CONTENT_URI, true, lightsObs);
+        } catch (Throwable ignored) { }
+    }
+
+    private java.util.Map<String, String> lightsBefore;
+
+    /** Asistente: foto con las luces apagadas, foto con las encendidas y elegir el ajuste que cambió. */
+    private void lightsWizard() {
+        TB b = new TB(this, dlg()).setTitle("Aprender las luces del carro");
+        b.setMessage("1) Apaga las luces del carro.\n2) Pulsa «Guardar estado».\n\nDespués te pediré encenderlas para ver qué ajuste de la pantalla cambia.");
+        b.setPositiveButton("Guardar estado", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) {
+            lightsBefore = LightProbe.snapshot(Main.this);
+            new TB(Main.this, dlg()).setTitle("Ahora enciende las luces")
+                .setMessage("Enciende las luces del carro (los faros) y pulsa «Comparar».")
+                .setPositiveButton("Comparar", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d2, int w2) {
+                    lightsPick(LightProbe.compare(lightsBefore, LightProbe.snapshot(Main.this)));
+                }})
+                .setNegativeButton("Cancelar", null).show();
+        }});
+        if (LightProbe.has(prefs))
+            b.setNeutralButton("Quitar señal", new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) {
+                LightProbe.clear(prefs); applyThemeNow(); applyAccent(); rebuild(); showSettings(settingsCat);
+            }});
+        b.setNegativeButton("Cancelar", null);
+        b.show();
+    }
+
+    private void lightsPick(final java.util.List<LightProbe.Diff> all) {
+        if (all.isEmpty()) {
+            new TB(this, dlg()).setTitle("No cambió ningún ajuste")
+                .setMessage("Esta pantalla no avisa las luces con un ajuste del sistema. Prueba otra vez con las luces bien apagadas al guardar, o usa el modo «Auto» por horario o brillo.")
+                .setPositiveButton("Entendido", null).show();
+            return;
+        }
+        int n = Math.min(14, all.size());
+        final java.util.List<LightProbe.Diff> top = all.subList(0, n);
+        CharSequence[] labels = new CharSequence[n];
+        for (int i = 0; i < n; i++) labels[i] = top.get(i).label();
+        new TB(this, dlg()).raw().wide().setTitle(I18n.t("Elige el que sea de las luces"))
+            .setItems(labels, new DialogInterface.OnClickListener() { public void onClick(DialogInterface d, int w) {
+                LightProbe.save(prefs, top.get(w));
+                prefs.edit().putString("theme", "system").putString("map_theme", "same").apply();
+                watchLights();
+                swiftLightsManual = null;
+                applyThemeNow(); applyAccent(); rebuild(); showSettings(settingsCat);
+            }})
+            .setNegativeButton(I18n.t("Cancelar"), null).show();
+    }
 
     /** Encendieron o apagaron las luces: en el modo «Sistema» de una FYT se revisa el tema (con la espera elegida). */
     private final android.database.ContentObserver lightsObs = new android.database.ContentObserver(new Handler(android.os.Looper.getMainLooper())) {
         @Override public void onChange(boolean selfChange) {
             try {
-                if (prefs == null || root == null || !fytOn()) return;
+                if (prefs == null || root == null || (!fytOn() && !LightProbe.has(prefs))) return;
                 if (swiftScene != null) { swiftLightsManual = null; swiftScene.setLights(carLights()); }
                 if (!themeUses("system")) return;
                 h.removeCallbacks(brightApply);
@@ -12954,7 +13014,7 @@ public class Main extends Activity {
             String grp = catGroup(i);
             if (grp != null) {
                 TextView gt = tv("", 10.5f, MUTED, true);
-                gt.setText("Sport Dash".equals(grp) ? "STRADAOS" : I18n.t(grp).toUpperCase(I18n.loc));
+                gt.setText("Sport Dash".equals(grp) ? "SPORT DASH" : I18n.t(grp).toUpperCase(I18n.loc));
                 gt.setPadding((int) (12 * s), (int) (6 * s), 0, (int) (3 * s));
                 side.addView(gt);
             }
@@ -13545,6 +13605,9 @@ public class Main extends Activity {
                 stopFyt(); startFyt();
                 applyThemeNow(); applyAccent(); rebuild(); showSettings(settingsCat);   // «Sistema» pasa a seguir (o no) las luces
             }});
+        row(eq, "Aprender las luces del carro", LightProbe.has(prefs) ? I18n.t("Siguiendo:") + " " + LightProbe.describe(prefs)
+                : "Si el modo noche no sigue las luces, enséñale a la app qué ajuste cambia la pantalla",
+            LightProbe.has(prefs) ? I18n.t(LightProbe.read(this, prefs) == 1 ? "Encendidas" : "Apagadas") : "", new Runnable() { public void run() { lightsWizard(); } });
         if (fytOn()) {
             toggle(eq, "Datos del carro", "Elige qué datos del carro se ven arriba, junto al Wi-Fi",
                 prefs.getBoolean("fyt_data", false), new IntCb() { public void on(int i) {
