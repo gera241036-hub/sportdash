@@ -9280,7 +9280,7 @@ public class Main extends Activity {
 
     /** Temas premium (2.42): en cuadrícula, 2 por fila (3 con la vista vertical, que es alta), una miniatura por tema. */
     private void premiumGallery(LinearLayout body, boolean portrait) {
-        TextView note = tv(Canal.SOLO_LIBRES ? "Todos los temas son gratis. Todas las funciones de Sport Dash son gratis." : Canal.PLAY ? "Aurora y Cobalto son gratis. Los demás se compran una sola vez en Google Play. Todas las funciones de Sport Dash siguen siendo gratis."
+        TextView note = tv(Canal.PERSONAL ? "Todos los temas están desbloqueados en esta versión." : Canal.SOLO_LIBRES ? "Todos los temas son gratis. Todas las funciones de Sport Dash son gratis." : Canal.PLAY ? "Aurora y Cobalto son gratis. Los demás se compran una sola vez en Google Play. Todas las funciones de Sport Dash siguen siendo gratis."
             : Prem.bundle() ? "Aurora y Cobalto son gratis. Los demás se desbloquean con una donación de 5 USD, o 8 USD por dos temas. Todas las funciones de Sport Dash siguen siendo gratis."
             : "Aurora y Cobalto son gratis. Los demás se desbloquean con una donación. Todas las funciones de Sport Dash siguen siendo gratis.", 12, MUTED, false);
         multiLine(note);
@@ -15569,7 +15569,7 @@ public class Main extends Activity {
         long now = System.currentTimeMillis();
         boolean auto = prefs.getBoolean("auto_update", !Updates.fromFdroid(this));
         if (getPackageName().endsWith(".debug")) auto = false;   // la versión de prueba no ofrece actualizar a la normal
-        if (Canal.PLAY) auto = false;                            // en Play actualiza la tienda
+        if (Canal.PLAY || Canal.PERSONAL) auto = false;          // en Play actualiza la tienda; la versión personal no se actualiza sola
         if (auto && now - prefs.getLong("upd_last", 0) > 20L * 3600 * 1000) { checkUpdates(false); return; }
         // recuadro tipo SimpMusic: tras 5 días de uso y 15 aperturas, y luego cada 45 días si eligió «Más tarde»
         int opens = prefs.getInt("opens", 0) + 1;
@@ -15578,7 +15578,7 @@ public class Main extends Activity {
         if (first == 0) e.putLong("first_use", first = now);
         e.apply();
         long next = prefs.getLong("enjoy_next", first + 5L * 24 * 3600 * 1000);
-        if (!promptShown && opens >= 15 && now >= next && !prefs.getBoolean("enjoy_done", false)) {
+        if (!Canal.PERSONAL && !promptShown && opens >= 15 && now >= next && !prefs.getBoolean("enjoy_done", false)) {
             promptShown = true;
             enjoyDialog();
         }

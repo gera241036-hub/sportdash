@@ -17,14 +17,14 @@ android {
 
     defaultConfig {
         // Play (fork Sport Dash de FIMMA): paquete propio; GitHub/F-Droid conservan el del proyecto original
-        applicationId play ? 'com.fimma.sportdash' : 'com.stradaos.launcher'
+        applicationId play ? 'com.fimma.sportdash' : 'com.fimma.sportdash.pro'
         // Android 4.1+: el objetivo del proyecto es revivir pantallas de carro antiguas.
         minSdk play ? 24 : 16
         // 28 a propósito: mantiene el comportamiento probado en pantallas viejas y nuevas (Play exige 36).
         targetSdk play ? 36 : 28
-        versionCode play ? 2 : 87
-        versionName play ? '1.0.1' : '2.49.0'
-        manifestPlaceholders = [appLabel: play ? 'Sport Dash' : 'StradaOS']
+        versionCode play ? 2 : 3
+        versionName play ? '1.0.1' : '1.1.0'
+        manifestPlaceholders = [appLabel: 'Sport Dash']
     }
 
     signingConfigs {
@@ -50,7 +50,7 @@ android {
         debug {
             applicationIdSuffix '.debug'
             versionNameSuffix '-prueba'
-            manifestPlaceholders = [appLabel: play ? 'Sport Dash Prueba' : 'StradaOS Prueba']
+            manifestPlaceholders = [appLabel: 'Sport Dash Prueba']
             if (ksPath) signingConfig signingConfigs.release
         }
     }
@@ -83,7 +83,7 @@ android {
 
     applicationVariants.configureEach { variant ->
         variant.outputs.configureEach {
-            outputFileName = play ? "SportDash-${variant.versionName}.apk" : "StradaOS-${variant.versionName}.apk"
+            outputFileName = play ? "SportDash-${variant.versionName}.apk" : "SportDash-Pro-${variant.versionName}.apk"
         }
     }
 }

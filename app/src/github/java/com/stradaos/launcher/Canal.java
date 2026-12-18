@@ -11,5 +11,8 @@ final class Canal {
     static final boolean PLAY = false;
 
     /** Solo temas gratuitos (los de pago del proyecto original no se ofrecen). Solo en la versión de Play de este fork. */
+    /** Versión personal (no se distribuye): todos los temas desbloqueados, sin avisos de actualización ni de donación. */
+    static final boolean PERSONAL = true;
+
     static final boolean SOLO_LIBRES = false;
 }
