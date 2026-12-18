@@ -1,0 +1,1581 @@
+--------- beginning of main
+12-18 22:18:28.368  2637  2637 I AndroidRuntime: VM exiting with result code 1.
+12-18 22:18:28.446  2650  2650 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:18:28.447  2650  2650 D AndroidRuntime: CheckJNI is OFF
+12-18 22:18:28.453  2650  2650 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:18:28.461  2650  2650 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:18:28.461  2650  2650 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:18:28.461  2650  2650 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:18:28.465  2650  2650 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+--------- beginning of system
+12-18 22:18:28.466  1560  2115 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main} from uid 0 on display 0
+12-18 22:18:28.467  2650  2650 D AndroidRuntime: Shutting down VM
+12-18 22:18:37.877  1560  1750 I ActivityManager: Killing 2236:com.android.carrierconfig/u0a3 (adj 15): empty #17
+12-18 22:18:40.693  1231  1995 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:18:40.694  1231  1999 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:18:40.694  1231  1999 D         : HostConnection::get() New Host Connection established 0xb65b01c0, tid 1999
+12-18 22:18:40.696  2659  2659 D         : HostConnection::get() New Host Connection established 0xb658d300, tid 2659
+12-18 22:18:40.829  2665  2665 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:18:40.830  2665  2665 D AndroidRuntime: CheckJNI is OFF
+12-18 22:18:40.836  2665  2665 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:18:40.844  2665  2665 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:18:40.844  2665  2665 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:18:40.845  2665  2665 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:18:40.848  2665  2665 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:18:40.851  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:18:40.851  2665  2665 D AndroidRuntime: Shutting down VM
+12-18 22:18:41.141  2675  2675 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:18:41.141  2675  2675 D AndroidRuntime: CheckJNI is OFF
+12-18 22:18:41.148  2675  2675 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:18:41.155  2675  2675 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:18:41.155  2675  2675 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:18:41.156  2675  2675 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:18:41.159  2675  2675 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:18:41.160  2675  2675 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=46696, downTime=46696, deviceId=-1, source=0x101 }
+12-18 22:18:41.161  2675  2675 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=46696, downTime=46696, deviceId=-1, source=0x101 }
+12-18 22:18:41.161  2675  2675 D AndroidRuntime: Shutting down VM
+12-18 22:18:41.203  2249  2518 D InitAlarmsService: Clearing and rescheduling alarms.
+12-18 22:18:41.205  1560  1572 I ActivityManager: Killing 2219:com.android.settings/1000 (adj 15): empty #17
+12-18 22:18:43.441  2684  2684 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:18:43.442  2684  2684 D AndroidRuntime: CheckJNI is OFF
+12-18 22:18:43.448  2684  2684 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:18:43.456  2684  2684 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:18:43.456  2684  2684 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:18:43.456  2684  2684 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:18:43.460  2684  2684 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:18:43.461  1560  2111 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:18:43.461  2684  2684 D AndroidRuntime: Shutting down VM
+12-18 22:18:53.687  1231  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:18:53.687  1231  1265 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:18:53.689  2694  2694 D         : HostConnection::get() New Host Connection established 0xb654d300, tid 2694
+12-18 22:18:53.822  2700  2700 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:18:53.823  2700  2700 D AndroidRuntime: CheckJNI is OFF
+12-18 22:18:53.829  2700  2700 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:18:53.837  2700  2700 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:18:53.837  2700  2700 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:18:53.837  2700  2700 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:18:53.841  2700  2700 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:18:53.843  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:18:53.844  2700  2700 D AndroidRuntime: Shutting down VM
+12-18 22:18:54.129  2709  2709 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:18:54.129  2709  2709 D AndroidRuntime: CheckJNI is OFF
+12-18 22:18:54.136  2709  2709 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:18:54.143  2709  2709 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:18:54.143  2709  2709 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:18:54.144  2709  2709 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:18:54.147  2709  2709 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:18:54.148  1560  2114 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:18:54.149  2709  2709 D AndroidRuntime: Shutting down VM
+12-18 22:19:00.235  1231  1294 D hwcomposer: hw_composer sent 185 syncs in 64s
+12-18 22:19:00.373  1231  1995 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:19:00.374  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:19:00.375  2719  2719 D         : HostConnection::get() New Host Connection established 0xb658d300, tid 2719
+12-18 22:19:00.508  2724  2724 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:00.509  2724  2724 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:00.515  2724  2724 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:00.523  2724  2724 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:00.523  2724  2724 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:00.524  2724  2724 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:00.528  2724  2724 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:00.530  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:19:00.530  2724  2724 D AndroidRuntime: Shutting down VM
+12-18 22:19:00.815  2733  2733 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:00.815  2733  2733 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:00.821  2733  2733 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:00.828  2733  2733 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:00.828  2733  2733 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:00.829  2733  2733 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:00.833  2733  2733 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:19:00.833  2733  2733 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=66370, downTime=66370, deviceId=-1, source=0x101 }
+12-18 22:19:00.834  2733  2733 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=66370, downTime=66370, deviceId=-1, source=0x101 }
+12-18 22:19:00.835  2733  2733 D AndroidRuntime: Shutting down VM
+12-18 22:19:01.254  1560  2143 I MediaFocusControl:  AudioFocus  abandonAudioFocus() from android.media.AudioManager@183504dcom.android.music.MediaPlaybackService$3@feed702
+12-18 22:19:01.254  1560  1706 I ActivityManager: Killing 2204:com.android.music/u0a36 (adj 15): empty #17
+12-18 22:19:03.112  2742  2742 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:03.113  2742  2742 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:03.119  2742  2742 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:03.127  2742  2742 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:03.127  2742  2742 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:03.128  2742  2742 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:03.132  2742  2742 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:03.133  1560  2111 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:19:03.133  2742  2742 D AndroidRuntime: Shutting down VM
+12-18 22:19:09.359  1231  1995 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:19:09.360  1231  1601 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:19:09.362  2751  2751 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 2751
+12-18 22:19:09.494  2756  2756 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:09.495  2756  2756 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:09.501  2756  2756 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:09.509  2756  2756 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:09.509  2756  2756 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:09.510  2756  2756 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:09.514  2756  2756 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:09.518  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:19:09.519  2756  2756 D AndroidRuntime: Shutting down VM
+12-18 22:19:09.803  2765  2765 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:09.804  2765  2765 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:09.810  2765  2765 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:09.817  2765  2765 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:09.817  2765  2765 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:09.818  2765  2765 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:09.822  2765  2765 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:19:09.822  2765  2765 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=75359, downTime=75359, deviceId=-1, source=0x101 }
+12-18 22:19:09.823  2765  2765 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=75359, downTime=75359, deviceId=-1, source=0x101 }
+12-18 22:19:09.823  2765  2765 D AndroidRuntime: Shutting down VM
+12-18 22:19:12.106  2774  2774 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:12.106  2774  2774 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:12.113  2774  2774 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:12.120  2774  2774 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:12.120  2774  2774 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:12.121  2774  2774 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:12.124  2774  2774 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:12.126  1560  1704 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:19:12.126  2774  2774 D AndroidRuntime: Shutting down VM
+12-18 22:19:18.351  1231  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:19:18.352  1231  1265 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:19:18.354  2783  2783 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 2783
+12-18 22:19:18.487  2789  2789 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:18.487  2789  2789 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:18.494  2789  2789 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:18.501  2789  2789 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:18.501  2789  2789 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:18.502  2789  2789 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:18.505  2789  2789 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:18.507  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:19:18.512  2789  2789 D AndroidRuntime: Shutting down VM
+12-18 22:19:18.795  2798  2798 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:18.796  2798  2798 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:18.802  2798  2798 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:18.809  2798  2798 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:18.809  2798  2798 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:18.809  2798  2798 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:18.813  2798  2798 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:18.814  1560  2115 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:19:18.815  2798  2798 D AndroidRuntime: Shutting down VM
+12-18 22:19:25.040  1231  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:19:25.040  1231  1601 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:19:25.042  2807  2807 D         : HostConnection::get() New Host Connection established 0xb654d300, tid 2807
+12-18 22:19:25.175  2812  2812 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:25.176  2812  2812 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:25.182  2812  2812 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:25.190  2812  2812 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:25.190  2812  2812 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:25.190  2812  2812 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:25.194  2812  2812 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:25.196  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:19:25.196  2812  2812 D AndroidRuntime: Shutting down VM
+12-18 22:19:25.481  2821  2821 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:25.481  2821  2821 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:25.488  2821  2821 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:25.496  2821  2821 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:25.496  2821  2821 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:25.496  2821  2821 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:25.500  2821  2821 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:25.501  1560  1750 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:19:25.501  2821  2821 D AndroidRuntime: Shutting down VM
+12-18 22:19:31.727  1231  1265 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:19:31.727  1231  1995 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:19:31.729  2830  2830 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 2830
+12-18 22:19:31.861  2836  2836 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:31.862  2836  2836 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:31.868  2836  2836 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:31.875  2836  2836 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:31.875  2836  2836 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:31.876  2836  2836 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:31.879  2836  2836 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:31.881  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:19:31.882  2836  2836 D AndroidRuntime: Shutting down VM
+12-18 22:19:32.207  2845  2845 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:32.208  2845  2845 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:32.215  2845  2845 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:32.222  2845  2845 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:32.222  2845  2845 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:32.222  2845  2845 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:32.226  2845  2845 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:32.227  1560  2143 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:19:32.228  2845  2845 D AndroidRuntime: Shutting down VM
+12-18 22:19:38.453  1231  1265 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:19:38.453  1231  1601 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:19:38.455  2854  2854 D         : HostConnection::get() New Host Connection established 0xb658d300, tid 2854
+12-18 22:19:38.589  2859  2859 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:38.589  2859  2859 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:38.596  2859  2859 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:38.603  2859  2859 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:38.603  2859  2859 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:38.604  2859  2859 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:38.608  2859  2859 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:38.609  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:19:38.610  2859  2859 D AndroidRuntime: Shutting down VM
+12-18 22:19:38.895  2868  2868 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:38.896  2868  2868 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:38.902  2868  2868 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:38.910  2868  2868 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:38.910  2868  2868 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:38.910  2868  2868 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:38.914  2868  2868 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:38.916  1560  1706 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:19:38.916  2868  2868 D AndroidRuntime: Shutting down VM
+12-18 22:19:45.142  1231  1265 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:19:45.142  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:19:45.144  2877  2877 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 2877
+12-18 22:19:45.276  2882  2882 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:45.276  2882  2882 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:45.283  2882  2882 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:45.291  2882  2882 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:45.291  2882  2882 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:45.291  2882  2882 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:45.295  2882  2882 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:45.297  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:19:45.298  2882  2882 D AndroidRuntime: Shutting down VM
+12-18 22:19:45.586  2891  2891 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:45.587  2891  2891 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:45.593  2891  2891 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:45.599  2891  2891 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:45.599  2891  2891 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:45.600  2891  2891 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:45.604  2891  2891 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:19:45.604  2891  2891 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=111141, downTime=111141, deviceId=-1, source=0x101 }
+12-18 22:19:45.605  2891  2891 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=111141, downTime=111141, deviceId=-1, source=0x101 }
+12-18 22:19:45.606  2891  2891 D AndroidRuntime: Shutting down VM
+12-18 22:19:47.884  2900  2900 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:47.885  2900  2900 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:47.891  2900  2900 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:47.898  2900  2900 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:47.898  2900  2900 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:47.899  2900  2900 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:47.903  2900  2900 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:47.904  1560  1572 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:19:47.904  2900  2900 D AndroidRuntime: Shutting down VM
+12-18 22:19:54.130  1231  1601 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:19:54.130  1231  1995 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:19:54.132  2909  2909 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 2909
+12-18 22:19:54.264  2914  2914 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:54.265  2914  2914 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:54.271  2914  2914 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:54.278  2914  2914 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:54.278  2914  2914 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:54.279  2914  2914 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:54.282  2914  2914 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:54.284  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:19:54.285  2914  2914 D AndroidRuntime: Shutting down VM
+12-18 22:19:54.568  2923  2923 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:54.569  2923  2923 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:54.575  2923  2923 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:54.583  2923  2923 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:54.583  2923  2923 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:54.584  2923  2923 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:54.587  2923  2923 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:54.588  1560  1751 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:19:54.589  2923  2923 D AndroidRuntime: Shutting down VM
+12-18 22:19:58.866  2932  2932 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:19:58.867  2932  2932 D AndroidRuntime: CheckJNI is OFF
+12-18 22:19:58.873  2932  2932 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:19:58.882  2932  2932 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:19:58.882  2932  2932 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:19:58.883  2932  2932 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:19:58.887  2932  2932 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:19:58.888  1560  2115 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:19:58.888  2932  2932 D AndroidRuntime: Shutting down VM
+12-18 22:20:00.040  1231  1294 D hwcomposer: hw_composer sent 150 syncs in 60s
+12-18 22:20:05.114  1231  1263 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:20:05.114  1231  1999 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:20:05.116  2941  2941 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 2941
+12-18 22:20:05.248  2947  2947 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:05.249  2947  2947 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:05.255  2947  2947 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:05.264  2947  2947 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:05.264  2947  2947 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:05.264  2947  2947 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:05.268  2947  2947 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:05.270  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:20:05.271  2947  2947 D AndroidRuntime: Shutting down VM
+12-18 22:20:05.554  2956  2956 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:05.555  2956  2956 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:05.562  2956  2956 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:05.569  2956  2956 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:05.569  2956  2956 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:05.569  2956  2956 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:05.573  2956  2956 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:20:05.574  2956  2956 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=131110, downTime=131110, deviceId=-1, source=0x101 }
+12-18 22:20:05.575  2956  2956 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=131110, downTime=131110, deviceId=-1, source=0x101 }
+12-18 22:20:05.575  2956  2956 D AndroidRuntime: Shutting down VM
+12-18 22:20:07.857  2965  2965 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:07.858  2965  2965 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:07.864  2965  2965 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:07.872  2965  2965 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:07.872  2965  2965 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:07.873  2965  2965 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:07.876  2965  2965 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:07.877  1560  2139 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:20:07.878  2965  2965 D AndroidRuntime: Shutting down VM
+12-18 22:20:13.104  1231  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:20:13.104  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:20:13.106  2974  2974 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 2974
+12-18 22:20:13.240  2980  2980 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:13.241  2980  2980 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:13.247  2980  2980 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:13.255  2980  2980 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:13.255  2980  2980 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:13.255  2980  2980 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:13.259  2980  2980 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:13.261  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:20:13.261  2980  2980 D AndroidRuntime: Shutting down VM
+12-18 22:20:13.545  2989  2989 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:13.546  2989  2989 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:13.553  2989  2989 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:13.559  2989  2989 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:13.559  2989  2989 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:13.560  2989  2989 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:13.564  2989  2989 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:20:13.564  2989  2989 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=139101, downTime=139101, deviceId=-1, source=0x101 }
+12-18 22:20:13.565  2989  2989 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=139101, downTime=139101, deviceId=-1, source=0x101 }
+12-18 22:20:13.566  2989  2989 D AndroidRuntime: Shutting down VM
+12-18 22:20:15.845  2998  2998 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:15.846  2998  2998 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:15.853  2998  2998 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:15.860  2998  2998 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:15.860  2998  2998 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:15.860  2998  2998 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:15.864  2998  2998 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:20:15.865  2998  2998 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=141401, downTime=141401, deviceId=-1, source=0x101 }
+12-18 22:20:15.866  2998  2998 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=141401, downTime=141401, deviceId=-1, source=0x101 }
+12-18 22:20:15.866  2998  2998 D AndroidRuntime: Shutting down VM
+12-18 22:20:18.149  3007  3007 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:18.149  3007  3007 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:18.156  3007  3007 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:18.163  3007  3007 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:18.163  3007  3007 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:18.164  3007  3007 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:18.168  3007  3007 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:18.169  1560  2114 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:20:18.169  3007  3007 D AndroidRuntime: Shutting down VM
+12-18 22:20:24.395  1231  1265 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:20:24.396  1231  1999 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:20:24.397  3016  3016 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 3016
+12-18 22:20:24.529  3022  3022 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:24.530  3022  3022 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:24.536  3022  3022 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:24.543  3022  3022 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:24.543  3022  3022 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:24.543  3022  3022 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:24.547  3022  3022 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:24.552  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:20:24.552  3022  3022 D AndroidRuntime: Shutting down VM
+12-18 22:20:24.837  3031  3031 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:24.837  3031  3031 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:24.844  3031  3031 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:24.851  3031  3031 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:24.851  3031  3031 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:24.852  3031  3031 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:24.856  3031  3031 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:24.857  1560  2115 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:20:24.857  3031  3031 D AndroidRuntime: Shutting down VM
+12-18 22:20:31.083  1231  1601 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:20:31.083  1231  1995 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:20:31.085  3040  3040 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 3040
+12-18 22:20:31.218  3046  3046 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:31.219  3046  3046 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:31.225  3046  3046 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:31.233  3046  3046 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:31.233  3046  3046 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:31.234  3046  3046 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:31.237  3046  3046 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:31.239  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:20:31.240  3046  3046 D AndroidRuntime: Shutting down VM
+12-18 22:20:31.566  3055  3055 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:31.567  3055  3055 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:31.573  3055  3055 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:31.580  3055  3055 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:31.580  3055  3055 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:31.581  3055  3055 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:31.585  3055  3055 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:31.586  1560  1751 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:20:31.586  3055  3055 D AndroidRuntime: Shutting down VM
+12-18 22:20:37.812  1231  1265 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:20:37.813  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:20:37.814  3064  3064 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 3064
+12-18 22:20:37.948  3070  3070 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:37.949  3070  3070 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:37.955  3070  3070 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:37.963  3070  3070 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:37.963  3070  3070 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:37.964  3070  3070 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:37.968  3070  3070 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:37.970  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:20:37.970  3070  3070 D AndroidRuntime: Shutting down VM
+12-18 22:20:38.296  3079  3079 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:38.297  3079  3079 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:38.303  3079  3079 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:38.311  3079  3079 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:38.311  3079  3079 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:38.312  3079  3079 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:38.316  3079  3079 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:20:38.316  3079  3079 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=163853, downTime=163853, deviceId=-1, source=0x101 }
+12-18 22:20:38.317  3079  3079 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=163853, downTime=163853, deviceId=-1, source=0x101 }
+12-18 22:20:38.317  3079  3079 D AndroidRuntime: Shutting down VM
+12-18 22:20:40.597  3088  3088 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:40.598  3088  3088 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:40.605  3088  3088 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:40.613  3088  3088 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:40.613  3088  3088 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:40.614  3088  3088 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:40.618  3088  3088 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:40.618  1560  2139 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:20:40.619  3088  3088 D AndroidRuntime: Shutting down VM
+12-18 22:20:46.846  1231  1601 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:20:46.846  1231  1999 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:20:46.848  3097  3097 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 3097
+12-18 22:20:46.981  3103  3103 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:46.981  3103  3103 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:46.988  3103  3103 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:46.996  3103  3103 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:46.996  3103  3103 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:46.996  3103  3103 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:47.000  3103  3103 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:47.002  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:20:47.003  3103  3103 D AndroidRuntime: Shutting down VM
+12-18 22:20:47.288  3112  3112 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:47.288  3112  3112 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:47.295  3112  3112 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:47.302  3112  3112 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:47.302  3112  3112 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:47.303  3112  3112 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:47.307  3112  3112 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:47.308  1560  2114 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:20:47.308  3112  3112 D AndroidRuntime: Shutting down VM
+12-18 22:20:53.535  1231  1263 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:20:53.536  1231  1265 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:20:53.537  3121  3121 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 3121
+12-18 22:20:53.672  3127  3127 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:53.672  3127  3127 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:53.679  3127  3127 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:53.686  3127  3127 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:53.686  3127  3127 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:53.687  3127  3127 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:53.691  3127  3127 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:53.693  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:20:53.693  3127  3127 D AndroidRuntime: Shutting down VM
+12-18 22:20:53.978  3136  3136 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:53.979  3136  3136 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:53.985  3136  3136 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:53.992  3136  3136 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:53.992  3136  3136 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:53.993  3136  3136 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:53.997  3136  3136 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:53.998  1560  1682 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:20:53.998  3136  3136 D AndroidRuntime: Shutting down VM
+12-18 22:20:58.276  3145  3145 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:20:58.277  3145  3145 D AndroidRuntime: CheckJNI is OFF
+12-18 22:20:58.283  3145  3145 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:20:58.290  3145  3145 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:20:58.290  3145  3145 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:20:58.291  3145  3145 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:20:58.295  3145  3145 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:20:58.296  1560  1571 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:20:58.296  3145  3145 D AndroidRuntime: Shutting down VM
+12-18 22:21:00.041  1231  1294 D hwcomposer: hw_composer sent 199 syncs in 60s
+12-18 22:21:04.523  1231  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:21:04.523  1231  1995 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:21:04.525  3154  3154 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 3154
+12-18 22:21:04.657  3159  3159 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:04.658  3159  3159 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:04.664  3159  3159 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:04.671  3159  3159 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:04.671  3159  3159 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:04.672  3159  3159 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:04.675  3159  3159 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:04.677  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:21:04.678  3159  3159 D AndroidRuntime: Shutting down VM
+12-18 22:21:04.962  3168  3168 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:04.963  3168  3168 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:04.969  3168  3168 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:04.977  3168  3168 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:04.977  3168  3168 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:04.977  3168  3168 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:04.981  3168  3168 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:04.982  1560  2111 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:21:04.983  3168  3168 D AndroidRuntime: Shutting down VM
+12-18 22:21:11.208  1231  1601 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:21:11.209  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:21:11.210  3177  3177 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 3177
+12-18 22:21:11.341  3183  3183 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:11.342  3183  3183 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:11.348  3183  3183 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:11.356  3183  3183 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:11.356  3183  3183 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:11.356  3183  3183 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:11.360  3183  3183 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:11.362  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:21:11.362  3183  3183 D AndroidRuntime: Shutting down VM
+12-18 22:21:11.646  3192  3192 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:11.647  3192  3192 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:11.653  3192  3192 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:11.661  3192  3192 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:11.661  3192  3192 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:11.662  3192  3192 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:11.666  3192  3192 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:11.667  1560  2115 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:21:11.667  3192  3192 D AndroidRuntime: Shutting down VM
+12-18 22:21:17.893  1231  1995 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:21:17.893  1231  1265 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:21:17.895  3201  3201 D         : HostConnection::get() New Host Connection established 0xb658d300, tid 3201
+12-18 22:21:18.027  3206  3206 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:18.027  3206  3206 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:18.033  3206  3206 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:18.040  3206  3206 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:18.040  3206  3206 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:18.041  3206  3206 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:18.045  3206  3206 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:18.047  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:21:18.047  3206  3206 D AndroidRuntime: Shutting down VM
+12-18 22:21:18.332  3215  3215 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:18.332  3215  3215 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:18.339  3215  3215 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:18.347  3215  3215 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:18.347  3215  3215 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:18.347  3215  3215 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:18.351  3215  3215 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:18.352  1560  2119 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:21:18.352  3215  3215 D AndroidRuntime: Shutting down VM
+12-18 22:21:24.578  1231  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:21:24.579  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:21:24.581  3224  3224 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 3224
+12-18 22:21:24.713  3230  3230 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:24.714  3230  3230 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:24.720  3230  3230 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:24.728  3230  3230 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:24.728  3230  3230 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:24.728  3230  3230 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:24.732  3230  3230 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:24.734  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:21:24.735  3230  3230 D AndroidRuntime: Shutting down VM
+12-18 22:21:25.020  3239  3239 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:25.020  3239  3239 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:25.027  3239  3239 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:25.034  3239  3239 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:25.034  3239  3239 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:25.035  3239  3239 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:25.039  3239  3239 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:25.040  1560  1706 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:21:25.040  3239  3239 D AndroidRuntime: Shutting down VM
+12-18 22:21:31.265  1231  1995 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:21:31.266  1231  1265 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:21:31.268  3248  3248 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 3248
+12-18 22:21:31.401  3254  3254 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:31.402  3254  3254 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:31.408  3254  3254 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:31.415  3254  3254 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:31.415  3254  3254 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:31.416  3254  3254 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:31.419  3254  3254 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:31.421  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:21:31.421  3254  3254 D AndroidRuntime: Shutting down VM
+12-18 22:21:31.705  3263  3263 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:31.706  3263  3263 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:31.712  3263  3263 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:31.720  3263  3263 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:31.720  3263  3263 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:31.721  3263  3263 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:31.724  3263  3263 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:31.725  1560  2139 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:21:31.726  3263  3263 D AndroidRuntime: Shutting down VM
+12-18 22:21:34.951  1231  1263 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:21:34.951  1231  1999 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:21:34.953  3272  3272 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 3272
+12-18 22:21:35.086  3278  3278 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:35.086  3278  3278 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:35.093  3278  3278 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:35.100  3278  3278 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:35.100  3278  3278 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:35.100  3278  3278 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:35.104  3278  3278 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:35.106  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:21:35.107  3278  3278 D AndroidRuntime: Shutting down VM
+12-18 22:21:35.391  3287  3287 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:35.392  3287  3287 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:35.398  3287  3287 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:35.406  3287  3287 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:35.406  3287  3287 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:35.407  3287  3287 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:35.411  3287  3287 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:35.412  1560  2111 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:21:35.412  3287  3287 D AndroidRuntime: Shutting down VM
+12-18 22:21:40.637  1231  1263 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:21:40.638  1231  1995 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:21:40.640  3296  3296 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 3296
+12-18 22:21:40.771  3302  3302 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:40.772  3302  3302 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:40.778  3302  3302 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:40.786  3302  3302 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:40.786  3302  3302 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:40.786  3302  3302 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:40.790  3302  3302 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:40.792  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:21:40.792  3302  3302 D AndroidRuntime: Shutting down VM
+12-18 22:21:41.077  3311  3311 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:41.077  3311  3311 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:41.084  3311  3311 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:41.091  3311  3311 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:41.091  3311  3311 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:41.091  3311  3311 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:41.096  3311  3311 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:21:41.096  3311  3311 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=226632, downTime=226632, deviceId=-1, source=0x101 }
+12-18 22:21:41.097  3311  3311 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=226632, downTime=226632, deviceId=-1, source=0x101 }
+12-18 22:21:41.097  3311  3311 D AndroidRuntime: Shutting down VM
+12-18 22:21:43.376  3320  3320 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:43.377  3320  3320 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:43.383  3320  3320 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:43.390  3320  3320 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:43.390  3320  3320 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:43.391  3320  3320 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:43.395  3320  3320 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:43.396  1560  2111 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:21:43.396  3320  3320 D AndroidRuntime: Shutting down VM
+12-18 22:21:49.622  1231  1995 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:21:49.623  1231  1265 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:21:49.625  3329  3329 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 3329
+12-18 22:21:49.757  3334  3334 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:49.758  3334  3334 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:49.764  3334  3334 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:49.772  3334  3334 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:49.772  3334  3334 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:49.773  3334  3334 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:49.776  3334  3334 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:49.778  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:21:49.778  3334  3334 D AndroidRuntime: Shutting down VM
+12-18 22:21:50.063  3343  3343 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:50.064  3343  3343 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:50.071  3343  3343 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:50.078  3343  3343 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:50.078  3343  3343 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:50.078  3343  3343 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:50.082  3343  3343 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:21:50.082  3343  3343 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=235619, downTime=235619, deviceId=-1, source=0x101 }
+12-18 22:21:50.083  3343  3343 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=235619, downTime=235619, deviceId=-1, source=0x101 }
+12-18 22:21:50.084  3343  3343 D AndroidRuntime: Shutting down VM
+12-18 22:21:52.361  3352  3352 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:52.361  3352  3352 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:52.368  3352  3352 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:52.375  3352  3352 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:52.375  3352  3352 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:52.375  3352  3352 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:52.379  3352  3352 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:52.380  1560  2111 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:21:52.380  3352  3352 D AndroidRuntime: Shutting down VM
+12-18 22:21:58.605  1231  1263 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:21:58.606  1231  1999 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:21:58.607  3361  3361 D         : HostConnection::get() New Host Connection established 0xb658d300, tid 3361
+12-18 22:21:58.738  3367  3367 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:58.739  3367  3367 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:58.745  3367  3367 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:58.753  3367  3367 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:58.753  3367  3367 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:58.754  3367  3367 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:58.757  3367  3367 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:58.759  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:21:58.760  3367  3367 D AndroidRuntime: Shutting down VM
+12-18 22:21:59.044  3376  3376 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:21:59.044  3376  3376 D AndroidRuntime: CheckJNI is OFF
+12-18 22:21:59.050  3376  3376 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:21:59.059  3376  3376 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:21:59.059  3376  3376 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:21:59.059  3376  3376 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:21:59.063  3376  3376 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:21:59.064  1560  2144 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:21:59.064  3376  3376 D AndroidRuntime: Shutting down VM
+12-18 22:22:00.037  1231  1294 D hwcomposer: hw_composer sent 102 syncs in 60s
+12-18 22:22:05.290  1231  1995 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:22:05.290  1231  1999 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:22:05.292  3386  3386 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 3386
+12-18 22:22:05.424  3391  3391 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:05.424  3391  3391 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:05.431  3391  3391 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:05.438  3391  3391 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:05.438  3391  3391 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:05.438  3391  3391 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:05.442  3391  3391 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:22:05.444  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:22:05.445  3391  3391 D AndroidRuntime: Shutting down VM
+12-18 22:22:05.729  3400  3400 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:05.730  3400  3400 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:05.736  3400  3400 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:05.743  3400  3400 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:05.743  3400  3400 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:05.744  3400  3400 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:05.748  3400  3400 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:22:05.749  1560  2144 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:22:05.749  3400  3400 D AndroidRuntime: Shutting down VM
+12-18 22:22:11.974  1231  1995 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:22:11.975  1231  1601 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:22:11.977  3410  3410 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 3410
+12-18 22:22:12.109  3416  3416 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:12.110  3416  3416 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:12.116  3416  3416 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:12.124  3416  3416 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:12.124  3416  3416 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:12.124  3416  3416 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:12.128  3416  3416 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:22:12.130  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:22:12.130  3416  3416 D AndroidRuntime: Shutting down VM
+12-18 22:22:12.414  3425  3425 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:12.415  3425  3425 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:12.421  3425  3425 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:12.428  3425  3425 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:12.428  3425  3425 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:12.429  3425  3425 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:12.433  3425  3425 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:22:12.434  1560  1750 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:22:12.434  3425  3425 D AndroidRuntime: Shutting down VM
+12-18 22:22:16.712  3434  3434 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:16.713  3434  3434 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:16.719  3434  3434 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:16.726  3434  3434 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:16.726  3434  3434 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:16.726  3434  3434 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:16.730  3434  3434 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:22:16.731  1560  1572 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:22:16.731  3434  3434 D AndroidRuntime: Shutting down VM
+12-18 22:22:21.008  3443  3443 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:21.009  3443  3443 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:21.015  3443  3443 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:21.021  3443  3443 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:21.021  3443  3443 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:21.022  3443  3443 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:21.027  3443  3443 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-18 22:22:21.027  1560  2115 I WindowManager: Using new display size: 1920x720
+12-18 22:22:21.029  1231  1263 D PermissionCache: checking android.permission.READ_FRAME_BUFFER for uid=1000 => granted (72 us)
+12-18 22:22:21.029  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:22:21.035  3443  3443 D AndroidRuntime: Shutting down VM
+12-18 22:22:21.035  1560  1579 I ActivityManager: Config changes=d00 {1.0 310mcc260mnc en_US ldltr sw720dp w1920dp h696dp 160dpi xlrg long land finger -keyb/v/h tball/v s.8}
+12-18 22:22:21.048  1560  1600 I InputReader: Reconfiguring input devices.  changes=0x00000004
+12-18 22:22:21.048  1560  1600 I InputReader: Device reconfigured: id=0, name='qwerty2', size 1920x1125, orientation 0, mode 1, display id 0
+12-18 22:22:21.079  1773  2094 D EGL_emulation: eglMakeCurrent: 0xa9b82180: ver 3 0 (tinfo 0xa1dd3480)
+12-18 22:22:21.079  2428  2495 D EGL_emulation: eglMakeCurrent: 0xac916700: ver 3 0 (tinfo 0xb2af2500)
+12-18 22:22:21.111  1773  2094 E Surface : getSlotFromBufferLocked: unknown buffer: 0xb407c6c0
+12-18 22:22:21.112  2428  2495 E Surface : getSlotFromBufferLocked: unknown buffer: 0xb407dac0
+12-18 22:22:21.116  1773  2094 D EGL_emulation: eglMakeCurrent: 0xa9b82180: ver 3 0 (tinfo 0xa1dd3480)
+12-18 22:22:21.118  2428  2428 W Launcher: setApplicationContext called twice! old=android.app.Application@da203e4 new=android.app.Application@da203e4
+12-18 22:22:21.134  2428  2428 D Launcher: bindAppWidget: AppWidget(id=3)
+12-18 22:22:21.134  2428  2428 D Launcher: bindAppWidget: id=3 belongs to component ComponentInfo{com.android.deskclock/com.android.alarmclock.AnalogAppWidgetProvider}
+12-18 22:22:21.137  2428  2428 D Launcher: bound widget id=3 in 3ms
+12-18 22:22:21.138  1560  1750 I AccountManagerService: getTypesVisibleToCaller: isPermitted? true
+12-18 22:22:21.154  2428  2495 D EGL_emulation: eglMakeCurrent: 0xac916700: ver 3 0 (tinfo 0xb2af2500)
+12-18 22:22:21.186  1560  1579 I WindowManager: Screen frozen for +158ms due to Window{285f9ea u0 com.android.launcher3/com.android.launcher3.Launcher}
+12-18 22:22:21.319  3458  3458 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:21.320  3458  3458 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:21.330  3458  3458 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:21.337  3458  3458 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:21.337  3458  3458 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:21.338  3458  3458 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:21.343  3458  3458 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-18 22:22:21.437  1560  1682 I WindowManager: Using new display density: 240
+12-18 22:22:21.444  1231  1995 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:22:21.451  3458  3458 D AndroidRuntime: Shutting down VM
+12-18 22:22:21.451  1560  1579 I ActivityManager: Config changes=1d00 {1.0 310mcc260mnc en_US ldltr sw480dp w1280dp h464dp 240dpi lrg long land finger -keyb/v/h tball/v s.9}
+12-18 22:22:21.452  2013  2013 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.452  1560  1560 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.452  1773  1773 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.452  2596  2596 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.452  1959  1959 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2524  2524 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2127  2127 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2428  2428 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2280  2280 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2064  2064 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2096  2096 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2026  2026 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2464  2464 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2268  2268 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2249  2249 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  1983  1983 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2501  2501 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2319  2319 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2481  2481 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  2623  2623 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.453  1819  1819 I ActivityThread: Switching default density from 160 to 240
+12-18 22:22:21.462  2428  2428 I art     : Starting a blocking GC Explicit
+12-18 22:22:21.465  2428  2428 I art     : Explicit concurrent mark sweep GC freed 4287(253KB) AllocSpace objects, 3(684KB) LOS objects, 39% free, 3MB/5MB, paused 46us total 3.086ms
+12-18 22:22:21.466  2428  2428 I art     : Starting a blocking GC Explicit
+12-18 22:22:21.468  2428  2428 I art     : Explicit concurrent mark sweep GC freed 3891(322KB) AllocSpace objects, 2(36KB) LOS objects, 39% free, 3MB/5MB, paused 39us total 1.762ms
+12-18 22:22:21.468  2428  2428 I art     : Starting a blocking GC Explicit
+12-18 22:22:21.470  2428  2428 I art     : Explicit concurrent mark sweep GC freed 3(96B) AllocSpace objects, 0(0B) LOS objects, 39% free, 3MB/5MB, paused 40us total 1.476ms
+12-18 22:22:21.474  2428  2495 D EGL_emulation: eglMakeCurrent: 0xac916700: ver 3 0 (tinfo 0xb2af2500)
+12-18 22:22:21.476  2428  2495 E Surface : getSlotFromBufferLocked: unknown buffer: 0xb407c940
+12-18 22:22:21.478  2428  2428 W Launcher: setApplicationContext called twice! old=android.app.Application@da203e4 new=android.app.Application@da203e4
+12-18 22:22:21.489  2428  2428 D Launcher: bindAppWidget: AppWidget(id=3)
+12-18 22:22:21.489  2428  2428 D Launcher: bindAppWidget: id=3 belongs to component ComponentInfo{com.android.deskclock/com.android.alarmclock.AnalogAppWidgetProvider}
+12-18 22:22:21.491  2428  2428 D Launcher: bound widget id=3 in 2ms
+12-18 22:22:21.494  1560  1751 I AccountManagerService: getTypesVisibleToCaller: isPermitted? true
+12-18 22:22:21.506  2428  2495 D EGL_emulation: eglMakeCurrent: 0xac916700: ver 3 0 (tinfo 0xb2af2500)
+12-18 22:22:21.538  1560  1579 I WindowManager: Screen frozen for +101ms due to Window{de6c6bc u0 com.android.launcher3/com.android.launcher3.Launcher}
+12-18 22:22:23.553  1560  1579 I art     : Starting a blocking GC Explicit
+12-18 22:22:23.559  1560  1579 I art     : Explicit concurrent mark sweep GC freed 17982(1654KB) AllocSpace objects, 3(60KB) LOS objects, 33% free, 5MB/8MB, paused 105us total 6.043ms
+12-18 22:22:26.731  3469  3469 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:26.732  3469  3469 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:26.738  3469  3469 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:26.745  3469  3469 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:26.745  3469  3469 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:26.746  3469  3469 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:26.750  3469  3469 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:22:26.751  1560  1706 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:22:26.751  3469  3469 D AndroidRuntime: Shutting down VM
+12-18 22:22:34.977  1231  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:22:34.978  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:22:34.979  3478  3478 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 3478
+12-18 22:22:35.116  3483  3483 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:35.116  3483  3483 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:35.122  3483  3483 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:35.130  3483  3483 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:35.130  3483  3483 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:35.130  3483  3483 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:35.134  3483  3483 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:22:35.139  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:22:35.139  3483  3483 D AndroidRuntime: Shutting down VM
+12-18 22:22:35.424  3492  3492 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:35.424  3492  3492 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:35.431  3492  3492 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:35.438  3492  3492 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:35.438  3492  3492 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:35.439  3492  3492 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:35.442  3492  3492 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:22:35.443  1560  1704 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:22:35.444  3492  3492 D AndroidRuntime: Shutting down VM
+12-18 22:22:41.669  1231  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:22:41.670  1231  1601 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:22:41.671  3501  3501 D         : HostConnection::get() New Host Connection established 0xb654d300, tid 3501
+12-18 22:22:41.808  3507  3507 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:41.808  3507  3507 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:41.815  3507  3507 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:41.822  3507  3507 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:41.822  3507  3507 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:41.823  3507  3507 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:41.827  3507  3507 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:22:41.829  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:22:41.829  3507  3507 D AndroidRuntime: Shutting down VM
+12-18 22:22:42.113  3516  3516 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:42.113  3516  3516 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:42.120  3516  3516 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:42.127  3516  3516 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:42.127  3516  3516 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:42.128  3516  3516 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:42.131  3516  3516 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:22:42.132  1560  2119 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:22:42.133  3516  3516 D AndroidRuntime: Shutting down VM
+12-18 22:22:45.410  3525  3525 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:45.411  3525  3525 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:45.417  3525  3525 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:45.425  3525  3525 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:45.425  3525  3525 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:45.426  3525  3525 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:45.430  3525  3525 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-18 22:22:45.430  1560  2112 I WindowManager: Using new display size: 1024x600
+12-18 22:22:45.432  1231  1999 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:22:45.439  1560  1579 I ActivityManager: Config changes=d00 {1.0 310mcc260mnc en_US ldltr sw400dp w682dp h376dp 240dpi nrml long land finger -keyb/v/h tball/v s.10}
+12-18 22:22:45.442  3525  3525 D AndroidRuntime: Shutting down VM
+12-18 22:22:45.456  1560  1600 I InputReader: Reconfiguring input devices.  changes=0x00000004
+12-18 22:22:45.456  1560  1600 I InputReader: Device reconfigured: id=0, name='qwerty2', size 1024x600, orientation 0, mode 1, display id 0
+12-18 22:22:45.458  2428  2428 I art     : Starting a blocking GC Explicit
+12-18 22:22:45.461  2428  2428 I art     : Explicit concurrent mark sweep GC freed 1077(50KB) AllocSpace objects, 0(0B) LOS objects, 40% free, 4MB/7MB, paused 52us total 2.737ms
+12-18 22:22:45.462  2428  2428 I art     : Starting a blocking GC Explicit
+12-18 22:22:45.466  2428  2428 I art     : Explicit concurrent mark sweep GC freed 3675(335KB) AllocSpace objects, 4(160KB) LOS objects, 39% free, 4MB/6MB, paused 37us total 4.249ms
+12-18 22:22:45.466  2428  2428 I art     : Starting a blocking GC Explicit
+12-18 22:22:45.468  2428  2428 I art     : Explicit concurrent mark sweep GC freed 3(96B) AllocSpace objects, 0(0B) LOS objects, 39% free, 4MB/6MB, paused 66us total 1.621ms
+12-18 22:22:45.473  2428  2495 D EGL_emulation: eglMakeCurrent: 0xac916700: ver 3 0 (tinfo 0xb2af2500)
+12-18 22:22:45.475  1773  2094 D EGL_emulation: eglMakeCurrent: 0xa9b82180: ver 3 0 (tinfo 0xa1dd3480)
+12-18 22:22:45.475  2428  2495 E Surface : getSlotFromBufferLocked: unknown buffer: 0xb407e4c0
+12-18 22:22:45.478  1773  2094 E Surface : getSlotFromBufferLocked: unknown buffer: 0xb407db60
+12-18 22:22:45.484  2428  2428 W Launcher: setApplicationContext called twice! old=android.app.Application@da203e4 new=android.app.Application@da203e4
+12-18 22:22:45.485  1773  2094 D EGL_emulation: eglMakeCurrent: 0xa9b82180: ver 3 0 (tinfo 0xa1dd3480)
+12-18 22:22:45.498  2428  2428 D Launcher: bindAppWidget: AppWidget(id=3)
+12-18 22:22:45.498  2428  2428 D Launcher: bindAppWidget: id=3 belongs to component ComponentInfo{com.android.deskclock/com.android.alarmclock.AnalogAppWidgetProvider}
+12-18 22:22:45.501  2428  2428 D Launcher: bound widget id=3 in 3ms
+12-18 22:22:45.503  1560  2115 I AccountManagerService: getTypesVisibleToCaller: isPermitted? true
+12-18 22:22:45.523  2428  2495 D EGL_emulation: eglMakeCurrent: 0xac916700: ver 3 0 (tinfo 0xb2af2500)
+12-18 22:22:45.552  1560  1579 I WindowManager: Screen frozen for +121ms due to Window{451a33e u0 com.android.launcher3/com.android.launcher3.Launcher}
+12-18 22:22:45.737  3536  3536 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:45.738  3536  3536 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:45.746  3536  3536 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:45.756  3536  3536 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:45.756  3536  3536 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:45.757  3536  3536 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:45.762  3536  3536 D AndroidRuntime: Calling main entry com.android.commands.wm.Wm
+12-18 22:22:45.763  1560  3453 I WindowManager: Using new display density: 160
+12-18 22:22:45.766  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:22:45.772  1560  1579 I ActivityManager: Config changes=1d00 {1.0 310mcc260mnc en_US ldltr sw600dp w1024dp h564dp 160dpi lrg long land finger -keyb/v/h tball/v s.11}
+12-18 22:22:45.773  2280  2280 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.773  1560  1560 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.773  2319  2319 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.773  2249  2249 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.773  2064  2064 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.773  2428  2428 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.773  2026  2026 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.773  1773  1773 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.773  2501  2501 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.773  2524  2524 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.773  2596  2596 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.774  2127  2127 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.774  2623  2623 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.774  2268  2268 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.774  1959  1959 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.774  1983  1983 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.774  2481  2481 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.774  2464  2464 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.774  2013  2013 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.774  2096  2096 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.774  1819  1819 I ActivityThread: Switching default density from 240 to 160
+12-18 22:22:45.775  3536  3536 D AndroidRuntime: Shutting down VM
+12-18 22:22:45.784  2428  2428 I art     : Starting a blocking GC Explicit
+12-18 22:22:45.788  2428  2428 I art     : Explicit concurrent mark sweep GC freed 2941(172KB) AllocSpace objects, 3(1524KB) LOS objects, 39% free, 4MB/7MB, paused 41us total 4.322ms
+12-18 22:22:45.791  2428  2428 I art     : Starting a blocking GC Explicit
+12-18 22:22:45.793  2428  2428 I art     : Explicit concurrent mark sweep GC freed 3919(261KB) AllocSpace objects, 3(60KB) LOS objects, 40% free, 4MB/6MB, paused 48us total 2.273ms
+12-18 22:22:45.793  2428  2428 I art     : Starting a blocking GC Explicit
+12-18 22:22:45.796  2428  2428 I art     : Explicit concurrent mark sweep GC freed 3(96B) AllocSpace objects, 0(0B) LOS objects, 40% free, 4MB/6MB, paused 76us total 2.847ms
+12-18 22:22:45.802  2428  2495 D EGL_emulation: eglMakeCurrent: 0xac916700: ver 3 0 (tinfo 0xb2af2500)
+12-18 22:22:45.802  2428  2495 E Surface : getSlotFromBufferLocked: unknown buffer: 0xb407dac0
+12-18 22:22:45.806  2428  2428 W Launcher: setApplicationContext called twice! old=android.app.Application@da203e4 new=android.app.Application@da203e4
+12-18 22:22:45.816  2428  2428 D Launcher: bindAppWidget: AppWidget(id=3)
+12-18 22:22:45.816  2428  2428 D Launcher: bindAppWidget: id=3 belongs to component ComponentInfo{com.android.deskclock/com.android.alarmclock.AnalogAppWidgetProvider}
+12-18 22:22:45.818  2428  2428 D Launcher: bound widget id=3 in 2ms
+12-18 22:22:45.819  1560  1706 I AccountManagerService: getTypesVisibleToCaller: isPermitted? true
+12-18 22:22:45.844  2428  2495 D EGL_emulation: eglMakeCurrent: 0xac916700: ver 3 0 (tinfo 0xb2af2500)
+12-18 22:22:45.872  1560  1579 I WindowManager: Screen frozen for +108ms due to Window{f24a7f0 u0 com.android.launcher3/com.android.launcher3.Launcher}
+12-18 22:22:47.881  1560  1579 I art     : Starting a blocking GC Explicit
+12-18 22:22:47.887  1560  1579 I art     : Explicit concurrent mark sweep GC freed 4926(319KB) AllocSpace objects, 2(40KB) LOS objects, 33% free, 5MB/7MB, paused 100us total 5.467ms
+12-18 22:22:51.056  3547  3547 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:51.057  3547  3547 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:51.063  3547  3547 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:51.071  3547  3547 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:51.071  3547  3547 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:51.071  3547  3547 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:51.075  3547  3547 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:22:51.076  1560  1704 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:22:51.076  3547  3547 D AndroidRuntime: Shutting down VM
+12-18 22:22:55.353  3556  3556 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:22:55.354  3556  3556 D AndroidRuntime: CheckJNI is OFF
+12-18 22:22:55.360  3556  3556 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:22:55.368  3556  3556 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:22:55.368  3556  3556 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:22:55.368  3556  3556 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:22:55.372  3556  3556 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:22:55.373  1560  1571 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:22:55.373  3556  3556 D AndroidRuntime: Shutting down VM
+12-18 22:23:00.041  1231  1294 D hwcomposer: hw_composer sent 96 syncs in 60s
+12-18 22:23:01.599  1231  1265 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:23:01.599  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:23:01.601  3566  3566 D         : HostConnection::get() New Host Connection established 0xb654d300, tid 3566
+12-18 22:23:01.733  3571  3571 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:01.734  3571  3571 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:01.740  3571  3571 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:01.747  3571  3571 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:01.747  3571  3571 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:01.748  3571  3571 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:01.752  3571  3571 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:01.754  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:23:01.754  3571  3571 D AndroidRuntime: Shutting down VM
+12-18 22:23:02.038  3580  3580 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:02.039  3580  3580 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:02.045  3580  3580 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:02.053  3580  3580 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:02.053  3580  3580 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:02.053  3580  3580 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:02.057  3580  3580 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:02.058  1560  2111 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:23:02.058  3580  3580 D AndroidRuntime: Shutting down VM
+12-18 22:23:08.284  1231  1263 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:23:08.284  1231  1995 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:23:08.286  3589  3589 D         : HostConnection::get() New Host Connection established 0xb658d300, tid 3589
+12-18 22:23:08.418  3594  3594 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:08.418  3594  3594 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:08.425  3594  3594 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:08.431  3594  3594 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:08.432  3594  3594 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:08.432  3594  3594 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:08.436  3594  3594 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:08.438  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:23:08.438  3594  3594 D AndroidRuntime: Shutting down VM
+12-18 22:23:08.721  3603  3603 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:08.722  3603  3603 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:08.729  3603  3603 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:08.736  3603  3603 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:08.736  3603  3603 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:08.737  3603  3603 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:08.740  3603  3603 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:08.741  1560  1572 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:23:08.742  3603  3603 D AndroidRuntime: Shutting down VM
+12-18 22:23:14.967  1231  1263 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:23:14.968  1231  1265 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:23:14.970  3613  3613 D         : HostConnection::get() New Host Connection established 0xb658d300, tid 3613
+12-18 22:23:15.102  3618  3618 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:15.103  3618  3618 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:15.109  3618  3618 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:15.116  3618  3618 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:15.116  3618  3618 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:15.117  3618  3618 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:15.120  3618  3618 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:15.123  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:23:15.123  3618  3618 D AndroidRuntime: Shutting down VM
+12-18 22:23:15.406  3627  3627 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:15.407  3627  3627 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:15.413  3627  3627 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:15.420  3627  3627 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:15.420  3627  3627 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:15.421  3627  3627 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:15.425  3627  3627 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:23:15.425  3627  3627 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=320962, downTime=320962, deviceId=-1, source=0x101 }
+12-18 22:23:15.426  3627  3627 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=320962, downTime=320962, deviceId=-1, source=0x101 }
+12-18 22:23:15.426  3627  3627 D AndroidRuntime: Shutting down VM
+12-18 22:23:17.709  3636  3636 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:17.709  3636  3636 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:17.716  3636  3636 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:17.723  3636  3636 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:17.723  3636  3636 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:17.724  3636  3636 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:17.727  3636  3636 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:17.728  1560  1706 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:23:17.729  3636  3636 D AndroidRuntime: Shutting down VM
+12-18 22:23:23.956  1231  1265 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:23:23.956  1231  1999 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:23:23.958  3645  3645 D         : HostConnection::get() New Host Connection established 0xb654d300, tid 3645
+12-18 22:23:24.090  3650  3650 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:24.091  3650  3650 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:24.097  3650  3650 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:24.105  3650  3650 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:24.105  3650  3650 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:24.105  3650  3650 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:24.109  3650  3650 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:24.111  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:23:24.111  3650  3650 D AndroidRuntime: Shutting down VM
+12-18 22:23:24.395  3659  3659 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:24.395  3659  3659 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:24.401  3659  3659 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:24.408  3659  3659 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:24.408  3659  3659 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:24.409  3659  3659 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:24.413  3659  3659 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:24.414  1560  1750 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:23:24.414  3659  3659 D AndroidRuntime: Shutting down VM
+12-18 22:23:30.640  1231  1265 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:23:30.641  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:23:30.643  3668  3668 D         : HostConnection::get() New Host Connection established 0xb658d300, tid 3668
+12-18 22:23:30.774  3674  3674 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:30.775  3674  3674 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:30.781  3674  3674 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:30.788  3674  3674 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:30.788  3674  3674 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:30.788  3674  3674 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:30.792  3674  3674 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:30.795  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:23:30.795  3674  3674 D AndroidRuntime: Shutting down VM
+12-18 22:23:31.120  3683  3683 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:31.120  3683  3683 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:31.127  3683  3683 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:31.134  3683  3683 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:31.134  3683  3683 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:31.135  3683  3683 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:31.138  3683  3683 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:31.139  1560  1682 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:23:31.139  3683  3683 D AndroidRuntime: Shutting down VM
+12-18 22:23:37.365  1231  1601 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:23:37.365  1231  1995 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:23:37.367  3692  3692 D         : HostConnection::get() New Host Connection established 0xb658d300, tid 3692
+12-18 22:23:37.499  3698  3698 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:37.499  3698  3698 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:37.505  3698  3698 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:37.513  3698  3698 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:37.513  3698  3698 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:37.513  3698  3698 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:37.517  3698  3698 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:37.519  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:23:37.519  3698  3698 D AndroidRuntime: Shutting down VM
+12-18 22:23:37.803  3707  3707 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:37.803  3707  3707 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:37.810  3707  3707 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:37.817  3707  3707 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:37.817  3707  3707 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:37.818  3707  3707 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:37.821  3707  3707 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:37.823  1560  2144 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:23:37.823  3707  3707 D AndroidRuntime: Shutting down VM
+12-18 22:23:44.100  3716  3716 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:44.101  3716  3716 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:44.107  3716  3716 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:44.114  3716  3716 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:44.114  3716  3716 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:44.115  3716  3716 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:44.118  3716  3716 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:44.120  1560  2112 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:23:44.120  3716  3716 D AndroidRuntime: Shutting down VM
+12-18 22:23:50.345  1231  1265 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:23:50.346  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:23:50.347  3725  3725 D         : HostConnection::get() New Host Connection established 0xb65cd300, tid 3725
+12-18 22:23:50.479  3730  3730 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:50.479  3730  3730 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:50.486  3730  3730 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:50.494  3730  3730 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:50.494  3730  3730 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:50.494  3730  3730 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:50.498  3730  3730 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:50.500  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:23:50.500  3730  3730 D AndroidRuntime: Shutting down VM
+12-18 22:23:50.826  3739  3739 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:50.826  3739  3739 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:50.833  3739  3739 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:50.840  3739  3739 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:50.840  3739  3739 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:50.841  3739  3739 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:50.845  3739  3739 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:50.846  1560  2114 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:23:50.846  3739  3739 D AndroidRuntime: Shutting down VM
+12-18 22:23:57.072  1231  1601 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:23:57.072  1231  1995 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:23:57.074  3748  3748 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 3748
+12-18 22:23:57.207  3753  3753 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:57.207  3753  3753 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:57.214  3753  3753 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:57.221  3753  3753 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:57.222  3753  3753 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:57.222  3753  3753 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:57.226  3753  3753 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:57.228  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:23:57.228  3753  3753 D AndroidRuntime: Shutting down VM
+12-18 22:23:57.513  3762  3762 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:23:57.514  3762  3762 D AndroidRuntime: CheckJNI is OFF
+12-18 22:23:57.520  3762  3762 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:23:57.527  3762  3762 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:23:57.527  3762  3762 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:23:57.528  3762  3762 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:23:57.532  3762  3762 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:23:57.533  1560  1572 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:23:57.533  3762  3762 D AndroidRuntime: Shutting down VM
+12-18 22:24:00.033  1231  1294 D hwcomposer: hw_composer sent 55 syncs in 60s
+12-18 22:24:03.758  1231  1263 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:24:03.759  1231  1265 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:24:03.761  3771  3771 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 3771
+12-18 22:24:03.893  3777  3777 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:03.894  3777  3777 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:03.900  3777  3777 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:03.907  3777  3777 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:03.907  3777  3777 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:03.907  3777  3777 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:03.911  3777  3777 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:03.913  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:24:03.914  3777  3777 D AndroidRuntime: Shutting down VM
+12-18 22:24:04.197  3786  3786 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:04.198  3786  3786 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:04.204  3786  3786 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:04.212  3786  3786 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:04.212  3786  3786 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:04.213  3786  3786 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:04.216  3786  3786 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:04.218  1560  3453 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:24:04.218  3786  3786 D AndroidRuntime: Shutting down VM
+12-18 22:24:10.443  1231  1995 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:24:10.444  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:24:10.445  3795  3795 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 3795
+12-18 22:24:10.576  3801  3801 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:10.577  3801  3801 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:10.583  3801  3801 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:10.591  3801  3801 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:10.591  3801  3801 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:10.591  3801  3801 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:10.595  3801  3801 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:10.597  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:24:10.598  3801  3801 D AndroidRuntime: Shutting down VM
+12-18 22:24:10.882  3810  3810 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:10.883  3810  3810 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:10.889  3810  3810 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:10.896  3810  3810 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:10.897  3810  3810 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:10.897  3810  3810 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:10.901  3810  3810 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:10.902  1560  1682 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:24:10.902  3810  3810 D AndroidRuntime: Shutting down VM
+12-18 22:24:17.180  3819  3819 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:17.181  3819  3819 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:17.187  3819  3819 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:17.195  3819  3819 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:17.195  3819  3819 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:17.195  3819  3819 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:17.199  3819  3819 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:17.200  1560  1704 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:24:17.200  3819  3819 D AndroidRuntime: Shutting down VM
+12-18 22:24:25.426  1231  1995 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:24:25.427  1231  1601 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:24:25.428  3828  3828 D         : HostConnection::get() New Host Connection established 0xb658d300, tid 3828
+12-18 22:24:25.562  3834  3834 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:25.562  3834  3834 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:25.569  3834  3834 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:25.576  3834  3834 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:25.576  3834  3834 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:25.577  3834  3834 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:25.581  3834  3834 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:25.583  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:24:25.584  3834  3834 D AndroidRuntime: Shutting down VM
+12-18 22:24:25.868  3843  3843 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:25.869  3843  3843 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:25.875  3843  3843 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:25.882  3843  3843 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:25.882  3843  3843 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:25.883  3843  3843 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:25.887  3843  3843 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:25.888  1560  1571 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:24:25.888  3843  3843 D AndroidRuntime: Shutting down VM
+12-18 22:24:30.167  3852  3852 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:30.168  3852  3852 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:30.175  3852  3852 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:30.183  3852  3852 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:30.183  3852  3852 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:30.184  3852  3852 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:30.187  3852  3852 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:30.189  1560  2143 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:24:30.189  3852  3852 D AndroidRuntime: Shutting down VM
+12-18 22:24:34.414  1231  1995 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:24:34.414  1231  1999 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:24:34.416  3861  3861 D         : HostConnection::get() New Host Connection established 0xb654d300, tid 3861
+12-18 22:24:34.548  3867  3867 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:34.549  3867  3867 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:34.555  3867  3867 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:34.563  3867  3867 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:34.563  3867  3867 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:34.564  3867  3867 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:34.568  3867  3867 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:34.569  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:24:34.570  3867  3867 D AndroidRuntime: Shutting down VM
+12-18 22:24:34.854  3876  3876 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:34.854  3876  3876 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:34.861  3876  3876 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:34.868  3876  3876 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:34.868  3876  3876 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:34.869  3876  3876 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:34.872  3876  3876 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:24:34.873  3876  3876 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=400409, downTime=400409, deviceId=-1, source=0x101 }
+12-18 22:24:34.874  3876  3876 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=400409, downTime=400409, deviceId=-1, source=0x101 }
+12-18 22:24:34.874  3876  3876 D AndroidRuntime: Shutting down VM
+12-18 22:24:37.152  3885  3885 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:37.152  3885  3885 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:37.159  3885  3885 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:37.166  3885  3885 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:37.166  3885  3885 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:37.166  3885  3885 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:37.170  3885  3885 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:37.172  1560  1750 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:24:37.172  3885  3885 D AndroidRuntime: Shutting down VM
+12-18 22:24:43.398  1231  1263 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:24:43.398  1231  1999 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:24:43.400  3894  3894 D         : HostConnection::get() New Host Connection established 0xb654d300, tid 3894
+12-18 22:24:43.532  3899  3899 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:43.533  3899  3899 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:43.539  3899  3899 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:43.546  3899  3899 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:43.546  3899  3899 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:43.547  3899  3899 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:43.551  3899  3899 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:43.553  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:24:43.553  3899  3899 D AndroidRuntime: Shutting down VM
+12-18 22:24:43.837  3908  3908 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:43.837  3908  3908 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:43.844  3908  3908 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:43.851  3908  3908 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:43.851  3908  3908 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:43.852  3908  3908 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:43.855  3908  3908 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:43.856  1560  2144 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:24:43.856  3908  3908 D AndroidRuntime: Shutting down VM
+12-18 22:24:52.081  1231  1265 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:24:52.082  1231  1995 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:24:52.083  3917  3917 D         : HostConnection::get() New Host Connection established 0xb654d300, tid 3917
+12-18 22:24:52.216  3922  3922 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:52.216  3922  3922 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:52.223  3922  3922 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:52.231  3922  3922 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:52.231  3922  3922 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:52.231  3922  3922 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:52.235  3922  3922 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:52.237  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:24:52.238  3922  3922 D AndroidRuntime: Shutting down VM
+12-18 22:24:52.520  3931  3931 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:52.521  3931  3931 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:52.527  3931  3931 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:52.534  3931  3931 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:52.534  3931  3931 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:52.534  3931  3931 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:52.538  3931  3931 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:24:52.539  3931  3931 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=418075, downTime=418075, deviceId=-1, source=0x101 }
+12-18 22:24:52.540  3931  3931 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=418075, downTime=418075, deviceId=-1, source=0x101 }
+12-18 22:24:52.540  3931  3931 D AndroidRuntime: Shutting down VM
+12-18 22:24:54.818  3940  3940 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:24:54.819  3940  3940 D AndroidRuntime: CheckJNI is OFF
+12-18 22:24:54.826  3940  3940 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:24:54.834  3940  3940 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:24:54.834  3940  3940 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:24:54.834  3940  3940 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:24:54.838  3940  3940 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:24:54.839  1560  1682 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:24:54.839  3940  3940 D AndroidRuntime: Shutting down VM
+12-18 22:25:00.038  1231  1294 D hwcomposer: hw_composer sent 102 syncs in 60s
+12-18 22:25:03.064  1231  1601 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:25:03.064  1231  1995 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:25:03.066  3949  3949 D         : HostConnection::get() New Host Connection established 0xb658d300, tid 3949
+12-18 22:25:03.199  3955  3955 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:03.200  3955  3955 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:03.206  3955  3955 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:03.213  3955  3955 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:03.213  3955  3955 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:03.214  3955  3955 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:03.218  3955  3955 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:03.220  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:25:03.220  3955  3955 D AndroidRuntime: Shutting down VM
+12-18 22:25:03.504  3964  3964 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:03.505  3964  3964 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:03.511  3964  3964 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:03.518  3964  3964 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:03.518  3964  3964 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:03.519  3964  3964 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:03.522  3964  3964 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:03.523  1560  2139 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:25:03.524  3964  3964 D AndroidRuntime: Shutting down VM
+12-18 22:25:09.801  3973  3973 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:09.802  3973  3973 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:09.808  3973  3973 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:09.817  3973  3973 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:09.817  3973  3973 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:09.817  3973  3973 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:09.821  3973  3973 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:09.822  1560  2114 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:25:09.822  3973  3973 D AndroidRuntime: Shutting down VM
+12-18 22:25:14.047  1231  1263 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:25:14.048  1231  1265 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:25:14.050  3983  3983 D         : HostConnection::get() New Host Connection established 0xb658d300, tid 3983
+12-18 22:25:14.182  3989  3989 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:14.183  3989  3989 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:14.189  3989  3989 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:14.196  3989  3989 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:14.196  3989  3989 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:14.196  3989  3989 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:14.200  3989  3989 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:14.202  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:25:14.203  3989  3989 D AndroidRuntime: Shutting down VM
+12-18 22:25:14.488  3998  3998 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:14.489  3998  3998 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:14.495  3998  3998 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:14.502  3998  3998 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:14.502  3998  3998 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:14.502  3998  3998 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:14.506  3998  3998 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:25:14.507  3998  3998 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=440043, downTime=440043, deviceId=-1, source=0x101 }
+12-18 22:25:14.508  3998  3998 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=440043, downTime=440043, deviceId=-1, source=0x101 }
+12-18 22:25:14.508  3998  3998 D AndroidRuntime: Shutting down VM
+12-18 22:25:16.785  4007  4007 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:16.786  4007  4007 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:16.792  4007  4007 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:16.799  4007  4007 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:16.799  4007  4007 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:16.800  4007  4007 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:16.804  4007  4007 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:16.805  1560  2119 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:25:16.805  4007  4007 D AndroidRuntime: Shutting down VM
+12-18 22:25:21.030  1231  1263 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:25:21.030  1231  1999 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:25:21.032  4016  4016 D         : HostConnection::get() New Host Connection established 0xb654d300, tid 4016
+12-18 22:25:21.164  4022  4022 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:21.165  4022  4022 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:21.171  4022  4022 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:21.178  4022  4022 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:21.178  4022  4022 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:21.179  4022  4022 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:21.183  4022  4022 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:21.185  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:25:21.185  4022  4022 D AndroidRuntime: Shutting down VM
+12-18 22:25:21.470  4031  4031 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:21.471  4031  4031 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:21.477  4031  4031 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:21.484  4031  4031 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:21.485  4031  4031 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:21.485  4031  4031 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:21.489  4031  4031 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:25:21.489  4031  4031 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=447026, downTime=447026, deviceId=-1, source=0x101 }
+12-18 22:25:21.490  4031  4031 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=447026, downTime=447026, deviceId=-1, source=0x101 }
+12-18 22:25:21.491  4031  4031 D AndroidRuntime: Shutting down VM
+12-18 22:25:23.772  4041  4041 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:23.773  4041  4041 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:23.779  4041  4041 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:23.787  4041  4041 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:23.787  4041  4041 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:23.787  4041  4041 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:23.791  4041  4041 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:23.792  1560  2115 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:25:23.792  4041  4041 D AndroidRuntime: Shutting down VM
+12-18 22:25:28.018  1231  1601 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:25:28.019  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:25:28.020  4050  4050 D         : HostConnection::get() New Host Connection established 0xb654d300, tid 4050
+12-18 22:25:28.152  4055  4055 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:28.153  4055  4055 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:28.160  4055  4055 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:28.168  4055  4055 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:28.168  4055  4055 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:28.168  4055  4055 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:28.172  4055  4055 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:28.174  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:25:28.174  4055  4055 D AndroidRuntime: Shutting down VM
+12-18 22:25:28.458  4064  4064 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:28.459  4064  4064 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:28.465  4064  4064 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:28.472  4064  4064 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:28.472  4064  4064 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:28.472  4064  4064 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:28.477  4064  4064 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:25:28.477  4064  4064 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=454013, downTime=454013, deviceId=-1, source=0x101 }
+12-18 22:25:28.478  4064  4064 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=454013, downTime=454013, deviceId=-1, source=0x101 }
+12-18 22:25:28.478  4064  4064 D AndroidRuntime: Shutting down VM
+12-18 22:25:30.756  4073  4073 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:30.756  4073  4073 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:30.763  4073  4073 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:30.770  4073  4073 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:30.770  4073  4073 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:30.771  4073  4073 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:30.775  4073  4073 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:30.776  1560  2111 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:25:30.776  4073  4073 D AndroidRuntime: Shutting down VM
+12-18 22:25:35.054  4082  4082 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:35.055  4082  4082 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:35.061  4082  4082 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:35.068  4082  4082 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:35.068  4082  4082 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:35.068  4082  4082 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:35.072  4082  4082 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:35.074  1560  1750 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:25:35.074  4082  4082 D AndroidRuntime: Shutting down VM
+12-18 22:25:43.300  1231  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:25:43.300  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:25:43.302  4091  4091 D         : HostConnection::get() New Host Connection established 0xb654d300, tid 4091
+12-18 22:25:43.434  4096  4096 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:43.434  4096  4096 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:43.441  4096  4096 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:43.448  4096  4096 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:43.448  4096  4096 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:43.449  4096  4096 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:43.452  4096  4096 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:43.454  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:25:43.455  4096  4096 D AndroidRuntime: Shutting down VM
+12-18 22:25:43.739  4105  4105 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:43.739  4105  4105 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:43.746  4105  4105 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:43.753  4105  4105 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:43.753  4105  4105 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:43.754  4105  4105 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:43.757  4105  4105 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:43.759  1560  1706 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:25:43.759  4105  4105 D AndroidRuntime: Shutting down VM
+12-18 22:25:48.984  1231  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:25:48.984  1231  1265 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:25:48.986  4114  4114 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 4114
+12-18 22:25:49.117  4119  4119 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:49.118  4119  4119 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:49.124  4119  4119 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:49.131  4119  4119 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:49.131  4119  4119 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:49.132  4119  4119 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:49.135  4119  4119 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:49.138  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:25:49.138  4119  4119 D AndroidRuntime: Shutting down VM
+12-18 22:25:49.421  4128  4128 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:49.421  4128  4128 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:49.428  4128  4128 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:49.435  4128  4128 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:49.435  4128  4128 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:49.435  4128  4128 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:49.439  4128  4128 D AndroidRuntime: Calling main entry com.android.commands.input.Input
+12-18 22:25:49.440  4128  4128 I Input   : injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=474976, downTime=474976, deviceId=-1, source=0x101 }
+12-18 22:25:49.441  4128  4128 I Input   : injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=474976, downTime=474976, deviceId=-1, source=0x101 }
+12-18 22:25:49.441  4128  4128 D AndroidRuntime: Shutting down VM
+12-18 22:25:51.719  4137  4137 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:51.720  4137  4137 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:51.726  4137  4137 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:51.734  4137  4137 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:51.734  4137  4137 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:51.734  4137  4137 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:51.738  4137  4137 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:51.739  1560  2143 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:25:51.739  4137  4137 D AndroidRuntime: Shutting down VM
+12-18 22:25:55.016  4146  4146 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:25:55.017  4146  4146 D AndroidRuntime: CheckJNI is OFF
+12-18 22:25:55.024  4146  4146 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:25:55.031  4146  4146 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:25:55.031  4146  4146 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:25:55.032  4146  4146 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:25:55.036  4146  4146 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:25:55.036  1560  1572 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:25:55.037  4146  4146 D AndroidRuntime: Shutting down VM
+12-18 22:26:00.038  1231  1294 D hwcomposer: hw_composer sent 199 syncs in 60s
+12-18 22:26:05.262  1231  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:26:05.262  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:26:05.264  4155  4155 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 4155
+12-18 22:26:05.396  4160  4160 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:26:05.396  4160  4160 D AndroidRuntime: CheckJNI is OFF
+12-18 22:26:05.403  4160  4160 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:26:05.410  4160  4160 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:26:05.410  4160  4160 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:26:05.411  4160  4160 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:26:05.414  4160  4160 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:26:05.416  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:26:05.417  4160  4160 D AndroidRuntime: Shutting down VM
+12-18 22:26:05.701  4169  4169 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:26:05.701  4169  4169 D AndroidRuntime: CheckJNI is OFF
+12-18 22:26:05.708  4169  4169 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:26:05.715  4169  4169 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:26:05.715  4169  4169 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:26:05.716  4169  4169 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:26:05.720  4169  4169 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:26:05.721  1560  3453 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:26:05.721  4169  4169 D AndroidRuntime: Shutting down VM
+12-18 22:26:11.946  1231  1999 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:26:11.946  1231  1265 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:26:11.948  4178  4178 D         : HostConnection::get() New Host Connection established 0xb660d300, tid 4178
+12-18 22:26:12.079  4183  4183 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:26:12.080  4183  4183 D AndroidRuntime: CheckJNI is OFF
+12-18 22:26:12.086  4183  4183 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:26:12.093  4183  4183 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:26:12.093  4183  4183 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:26:12.094  4183  4183 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:26:12.098  4183  4183 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:26:12.099  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:26:12.100  4183  4183 D AndroidRuntime: Shutting down VM
+12-18 22:26:12.425  4192  4192 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:26:12.425  4192  4192 D AndroidRuntime: CheckJNI is OFF
+12-18 22:26:12.432  4192  4192 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:26:12.439  4192  4192 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:26:12.439  4192  4192 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:26:12.440  4192  4192 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:26:12.444  4192  4192 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:26:12.445  1560  1751 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:26:12.445  4192  4192 D AndroidRuntime: Shutting down VM
+12-18 22:26:18.722  4201  4201 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:26:18.722  4201  4201 D AndroidRuntime: CheckJNI is OFF
+12-18 22:26:18.729  4201  4201 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:26:18.736  4201  4201 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:26:18.736  4201  4201 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:26:18.736  4201  4201 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:26:18.740  4201  4201 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:26:18.741  1560  3453 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:26:18.741  4201  4201 D AndroidRuntime: Shutting down VM
+12-18 22:26:28.967  1231  1601 E SurfaceFlinger: ro.sf.lcd_density must be defined as a build property
+12-18 22:26:28.968  1231  1263 D gralloc_ranchu: gralloc_alloc: Creating ashmem region of size 2457600
+12-18 22:26:28.970  4210  4210 D         : HostConnection::get() New Host Connection established 0xb654d300, tid 4210
+12-18 22:26:29.101  4215  4215 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:26:29.102  4215  4215 D AndroidRuntime: CheckJNI is OFF
+12-18 22:26:29.108  4215  4215 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:26:29.115  4215  4215 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:26:29.115  4215  4215 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:26:29.116  4215  4215 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:26:29.120  4215  4215 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:26:29.122  2127  2127 D MediaScannerReceiver: action: android.intent.action.MEDIA_SCANNER_SCAN_FILE path: /data/local/tmp/s.png
+12-18 22:26:29.122  4215  4215 D AndroidRuntime: Shutting down VM
+12-18 22:26:29.407  4224  4224 D AndroidRuntime: >>>>>> START com.android.internal.os.RuntimeInit uid 0 <<<<<<
+12-18 22:26:29.408  4224  4224 D AndroidRuntime: CheckJNI is OFF
+12-18 22:26:29.414  4224  4224 D ICU     : No timezone override file found: /data/misc/zoneinfo/current/icu/icu_tzdata.dat
+12-18 22:26:29.422  4224  4224 E memtrack: Couldn't load memtrack module (No such file or directory)
+12-18 22:26:29.422  4224  4224 E android.os.Debug: failed to load memtrack module: -2
+12-18 22:26:29.422  4224  4224 I Radio-JNI: register_android_hardware_Radio DONE
+12-18 22:26:29.426  4224  4224 D AndroidRuntime: Calling main entry com.android.commands.am.Am
+12-18 22:26:29.428  1560  1704 I ActivityManager: START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+12-18 22:26:29.428  4224  4224 D AndroidRuntime: Shutting down VM

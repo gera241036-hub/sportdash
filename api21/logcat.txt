@@ -1,0 +1,1002 @@
+--------- beginning of main
+D/AndroidRuntime( 2532): Shutting down VM
+D/AndroidRuntime( 2546): 
+D/AndroidRuntime( 2546): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2546): CheckJNI is ON
+E/memtrack( 2546): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2546): failed to load memtrack module: -2
+D/AndroidRuntime( 2546): Calling main entry com.android.commands.am.Am
+--------- beginning of system
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main} from uid 0 on display 0
+D/AndroidRuntime( 2546): Shutting down VM
+D/AlarmManagerService( 1483): Kernel timezone updated to 0 minutes west of GMT
+D/AlarmManagerService( 1483): Setting time of day to sec=1797632289
+V/AlarmClock( 2136): AlarmInitReceiver android.intent.action.TIME_SET
+V/AlarmClock( 2136): AlarmInitReceiver finished
+D/InitAlarmsService( 2268): Clearing and rescheduling alarms.
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2560): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2560
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2565): 
+D/AndroidRuntime( 2565): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2565): CheckJNI is ON
+E/memtrack( 2565): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2565): failed to load memtrack module: -2
+D/AndroidRuntime( 2565): Calling main entry com.android.commands.input.Input
+I/Input   ( 2565): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=36443, downTime=36443, deviceId=-1, source=0x101 }
+I/Input   ( 2565): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=36443, downTime=36443, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2565): Shutting down VM
+D/AndroidRuntime( 2577): 
+D/AndroidRuntime( 2577): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2577): CheckJNI is ON
+E/memtrack( 2577): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2577): failed to load memtrack module: -2
+D/AndroidRuntime( 2577): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2577): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2590): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2590
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2595): 
+D/AndroidRuntime( 2595): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2595): CheckJNI is ON
+E/memtrack( 2595): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2595): failed to load memtrack module: -2
+D/AndroidRuntime( 2595): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2595): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2607): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2607
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2612): 
+D/AndroidRuntime( 2612): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2612): CheckJNI is ON
+E/memtrack( 2612): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2612): failed to load memtrack module: -2
+D/AndroidRuntime( 2612): Calling main entry com.android.commands.input.Input
+I/Input   ( 2612): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=55524, downTime=55524, deviceId=-1, source=0x101 }
+I/Input   ( 2612): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=55524, downTime=55524, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2612): Shutting down VM
+D/AndroidRuntime( 2624): 
+D/AndroidRuntime( 2624): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2624): CheckJNI is ON
+E/memtrack( 2624): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2624): failed to load memtrack module: -2
+D/AndroidRuntime( 2624): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2624): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2636): HostConnection::get() New Host Connection established 0xb674e3d0, tid 2636
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2641): 
+D/AndroidRuntime( 2641): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2641): CheckJNI is ON
+E/memtrack( 2641): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2641): failed to load memtrack module: -2
+D/AndroidRuntime( 2641): Calling main entry com.android.commands.input.Input
+I/Input   ( 2641): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=64201, downTime=64201, deviceId=-1, source=0x101 }
+I/Input   ( 2641): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=64201, downTime=64201, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2641): Shutting down VM
+I/MediaFocusControl( 1483):  AudioFocus  abandonAudioFocus() from android.media.AudioManager@13cec7eecom.android.music.MediaPlaybackService$3@9d48f
+D/AndroidRuntime( 2653): 
+D/AndroidRuntime( 2653): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2653): CheckJNI is ON
+E/memtrack( 2653): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2653): failed to load memtrack module: -2
+D/AndroidRuntime( 2653): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2653): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2665): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2665
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2670): 
+D/AndroidRuntime( 2670): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2670): CheckJNI is ON
+E/memtrack( 2670): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2670): failed to load memtrack module: -2
+D/AndroidRuntime( 2670): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2670): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2682): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2682
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2687): 
+D/AndroidRuntime( 2687): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2687): CheckJNI is ON
+E/memtrack( 2687): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2687): failed to load memtrack module: -2
+D/AndroidRuntime( 2687): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2687): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2699): HostConnection::get() New Host Connection established 0xb674e3d0, tid 2699
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2704): 
+D/AndroidRuntime( 2704): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2704): CheckJNI is ON
+E/memtrack( 2704): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2704): failed to load memtrack module: -2
+D/AndroidRuntime( 2704): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2704): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2716): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2716
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2721): 
+D/AndroidRuntime( 2721): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2721): CheckJNI is ON
+E/memtrack( 2721): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2721): failed to load memtrack module: -2
+D/AndroidRuntime( 2721): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2721): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2733): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2733
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2738): 
+D/AndroidRuntime( 2738): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2738): CheckJNI is ON
+E/memtrack( 2738): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2738): failed to load memtrack module: -2
+D/AndroidRuntime( 2738): Calling main entry com.android.commands.input.Input
+I/Input   ( 2738): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=98508, downTime=98508, deviceId=-1, source=0x101 }
+I/Input   ( 2738): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=98508, downTime=98508, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2738): Shutting down VM
+D/AndroidRuntime( 2750): 
+D/AndroidRuntime( 2750): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2750): CheckJNI is ON
+E/memtrack( 2750): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2750): failed to load memtrack module: -2
+D/AndroidRuntime( 2750): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2750): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2762): HostConnection::get() New Host Connection established 0xb674e3d0, tid 2762
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2767): 
+D/AndroidRuntime( 2767): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2767): CheckJNI is ON
+E/memtrack( 2767): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2767): failed to load memtrack module: -2
+D/AndroidRuntime( 2767): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2767): Shutting down VM
+D/AndroidRuntime( 2779): 
+D/AndroidRuntime( 2779): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2779): CheckJNI is ON
+E/memtrack( 2779): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2779): failed to load memtrack module: -2
+D/AndroidRuntime( 2779): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2779): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2791): HostConnection::get() New Host Connection established 0xb674e3d0, tid 2791
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2796): 
+D/AndroidRuntime( 2796): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2796): CheckJNI is ON
+E/memtrack( 2796): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2796): failed to load memtrack module: -2
+D/AndroidRuntime( 2796): Calling main entry com.android.commands.input.Input
+I/Input   ( 2796): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=117865, downTime=117865, deviceId=-1, source=0x101 }
+I/Input   ( 2796): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=117865, downTime=117865, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2796): Shutting down VM
+D/AndroidRuntime( 2808): 
+D/AndroidRuntime( 2808): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2808): CheckJNI is ON
+E/memtrack( 2808): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2808): failed to load memtrack module: -2
+D/AndroidRuntime( 2808): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2808): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2820): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2820
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2825): 
+D/AndroidRuntime( 2825): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2825): CheckJNI is ON
+E/memtrack( 2825): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2825): failed to load memtrack module: -2
+D/AndroidRuntime( 2825): Calling main entry com.android.commands.input.Input
+I/Input   ( 2825): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=125547, downTime=125547, deviceId=-1, source=0x101 }
+I/Input   ( 2825): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=125547, downTime=125547, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2825): Shutting down VM
+D/AndroidRuntime( 2837): 
+D/AndroidRuntime( 2837): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2837): CheckJNI is ON
+E/memtrack( 2837): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2837): failed to load memtrack module: -2
+D/AndroidRuntime( 2837): Calling main entry com.android.commands.input.Input
+I/Input   ( 2837): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=127821, downTime=127821, deviceId=-1, source=0x101 }
+I/Input   ( 2837): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=127821, downTime=127821, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2837): Shutting down VM
+D/AndroidRuntime( 2849): 
+D/AndroidRuntime( 2849): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2849): CheckJNI is ON
+E/memtrack( 2849): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2849): failed to load memtrack module: -2
+D/AndroidRuntime( 2849): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2849): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2861): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2861
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2866): 
+D/AndroidRuntime( 2866): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2866): CheckJNI is ON
+E/memtrack( 2866): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2866): failed to load memtrack module: -2
+D/AndroidRuntime( 2866): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2866): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2878): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2878
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2883): 
+D/AndroidRuntime( 2883): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2883): CheckJNI is ON
+E/memtrack( 2883): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2883): failed to load memtrack module: -2
+D/AndroidRuntime( 2883): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2883): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2895): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2895
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2900): 
+D/AndroidRuntime( 2900): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2900): CheckJNI is ON
+E/memtrack( 2900): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2900): failed to load memtrack module: -2
+D/AndroidRuntime( 2900): Calling main entry com.android.commands.input.Input
+I/Input   ( 2900): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=149315, downTime=149315, deviceId=-1, source=0x101 }
+I/Input   ( 2900): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=149315, downTime=149315, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2900): Shutting down VM
+D/AndroidRuntime( 2912): 
+D/AndroidRuntime( 2912): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2912): CheckJNI is ON
+E/memtrack( 2912): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2912): failed to load memtrack module: -2
+D/AndroidRuntime( 2912): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2912): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2924): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2924
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2929): 
+D/AndroidRuntime( 2929): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2929): CheckJNI is ON
+E/memtrack( 2929): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2929): failed to load memtrack module: -2
+D/AndroidRuntime( 2929): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2929): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2941): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2941
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2946): 
+D/AndroidRuntime( 2946): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2946): CheckJNI is ON
+E/memtrack( 2946): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2946): failed to load memtrack module: -2
+D/AndroidRuntime( 2946): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2946): Shutting down VM
+D/AndroidRuntime( 2958): 
+D/AndroidRuntime( 2958): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2958): CheckJNI is ON
+E/memtrack( 2958): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2958): failed to load memtrack module: -2
+D/AndroidRuntime( 2958): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2958): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2970): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2970
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2975): 
+D/AndroidRuntime( 2975): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2975): CheckJNI is ON
+E/memtrack( 2975): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2975): failed to load memtrack module: -2
+D/AndroidRuntime( 2975): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2975): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2987): HostConnection::get() New Host Connection established 0xb664e3d0, tid 2987
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 2992): 
+D/AndroidRuntime( 2992): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2992): CheckJNI is ON
+E/memtrack( 2992): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2992): failed to load memtrack module: -2
+D/AndroidRuntime( 2992): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 2992): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3004): HostConnection::get() New Host Connection established 0xb674e3d0, tid 3004
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3009): 
+D/AndroidRuntime( 3009): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3009): CheckJNI is ON
+E/memtrack( 3009): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3009): failed to load memtrack module: -2
+D/AndroidRuntime( 3009): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3009): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3021): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3021
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3026): 
+D/AndroidRuntime( 3026): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3026): CheckJNI is ON
+E/memtrack( 3026): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3026): failed to load memtrack module: -2
+D/AndroidRuntime( 3026): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3026): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3038): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3038
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3043): 
+D/AndroidRuntime( 3043): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3043): CheckJNI is ON
+E/memtrack( 3043): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3043): failed to load memtrack module: -2
+D/AndroidRuntime( 3043): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3043): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3055): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3055
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3060): 
+D/AndroidRuntime( 3060): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3060): CheckJNI is ON
+E/memtrack( 3060): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3060): failed to load memtrack module: -2
+D/AndroidRuntime( 3060): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3060): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3072): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3072
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3077): 
+D/AndroidRuntime( 3077): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3077): CheckJNI is ON
+E/memtrack( 3077): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3077): failed to load memtrack module: -2
+D/AndroidRuntime( 3077): Calling main entry com.android.commands.input.Input
+I/Input   ( 3077): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=209563, downTime=209563, deviceId=-1, source=0x101 }
+I/Input   ( 3077): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=209563, downTime=209563, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3077): Shutting down VM
+D/AndroidRuntime( 3089): 
+D/AndroidRuntime( 3089): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3089): CheckJNI is ON
+E/memtrack( 3089): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3089): failed to load memtrack module: -2
+D/AndroidRuntime( 3089): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3089): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3101): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3101
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3106): 
+D/AndroidRuntime( 3106): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3106): CheckJNI is ON
+E/memtrack( 3106): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3106): failed to load memtrack module: -2
+D/AndroidRuntime( 3106): Calling main entry com.android.commands.input.Input
+I/Input   ( 3106): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=218244, downTime=218244, deviceId=-1, source=0x101 }
+I/Input   ( 3106): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=218244, downTime=218244, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3106): Shutting down VM
+D/AndroidRuntime( 3118): 
+D/AndroidRuntime( 3118): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3118): CheckJNI is ON
+E/memtrack( 3118): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3118): failed to load memtrack module: -2
+D/AndroidRuntime( 3118): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3118): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3130): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3130
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3135): 
+D/AndroidRuntime( 3135): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3135): CheckJNI is ON
+E/memtrack( 3135): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3135): failed to load memtrack module: -2
+D/AndroidRuntime( 3135): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3135): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3147): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3147
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3152): 
+D/AndroidRuntime( 3152): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3152): CheckJNI is ON
+E/memtrack( 3152): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3152): failed to load memtrack module: -2
+D/AndroidRuntime( 3152): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3152): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3164): HostConnection::get() New Host Connection established 0xb674e3d0, tid 3164
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3169): 
+D/AndroidRuntime( 3169): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3169): CheckJNI is ON
+E/memtrack( 3169): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3169): failed to load memtrack module: -2
+D/AndroidRuntime( 3169): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3169): Shutting down VM
+D/AndroidRuntime( 3181): 
+D/AndroidRuntime( 3181): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3181): CheckJNI is ON
+E/memtrack( 3181): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3181): failed to load memtrack module: -2
+D/AndroidRuntime( 3181): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3181): Shutting down VM
+D/AndroidRuntime( 3193): 
+D/AndroidRuntime( 3193): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3193): CheckJNI is ON
+E/memtrack( 3193): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3193): failed to load memtrack module: -2
+D/AndroidRuntime( 3193): Calling main entry com.android.commands.wm.Wm
+I/WindowManager( 1483): Using new display size: 1920x720
+V/ActivityManager( 1483): Display changed displayId=0
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+I/ActivityManager( 1483): Config changes=d00 {1.0 310mcc260mnc en_US ldltr sw720dp w1920dp h695dp 160dpi xlrg long land finger -keyb/v/h tball/v s.8}
+D/AndroidRuntime( 3193): Shutting down VM
+I/InputReader( 1483): Reconfiguring input devices.  changes=0x00000004
+I/InputReader( 1483): Device reconfigured: id=0, name='qwerty2', size 1920x1125, orientation 0, mode 1, display id 0
+I/InputReader( 1483): Reconfiguring input devices.  changes=0x00000004
+D/EGL_emulation( 1751): eglMakeCurrent: 0xae930100: ver 3 0
+V/ActivityManager( 1483): Display changed displayId=0
+D/EGL_emulation( 2063): eglMakeCurrent: 0xae610160: ver 3 0
+W/ResourceType( 2063): No known package when getting name for resource number 0x9c020003
+W/View    ( 2063): requestLayout() improperly called by com.android.launcher2.BubbleTextView{187f0796 VFED..CL ......ID 0,336-96,432 #9c020003} during layout: running second layout pass
+I/WindowManager( 1483): Screen frozen for +181ms due to Window{161abea7 u0 com.android.launcher/com.android.launcher2.Launcher}
+D/AndroidRuntime( 3208): 
+D/AndroidRuntime( 3208): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3208): CheckJNI is ON
+E/memtrack( 3208): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3208): failed to load memtrack module: -2
+D/AndroidRuntime( 3208): Calling main entry com.android.commands.wm.Wm
+I/WindowManager( 1483): Using new display density: 240
+V/ActivityManager( 1483): Display changed displayId=0
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3208): Shutting down VM
+I/ActivityManager( 1483): Config changes=1d00 {1.0 310mcc260mnc en_US ldltr sw480dp w1280dp h463dp 240dpi lrg long land finger -keyb/v/h tball/v s.9}
+I/ActivityThread( 1999): Switching default density from 160 to 240
+I/ActivityThread( 2287): Switching default density from 160 to 240
+I/ActivityThread( 2492): Switching default density from 160 to 240
+I/ActivityThread( 2136): Switching default density from 160 to 240
+I/ActivityThread( 2268): Switching default density from 160 to 240
+I/ActivityThread( 2332): Switching default density from 160 to 240
+I/ActivityThread( 2512): Switching default density from 160 to 240
+I/ActivityThread( 1979): Switching default density from 160 to 240
+I/ActivityThread( 2120): Switching default density from 160 to 240
+I/ActivityThread( 2171): Switching default density from 160 to 240
+I/ActivityThread( 2152): Switching default density from 160 to 240
+I/ActivityThread( 1857): Switching default density from 160 to 240
+I/ActivityThread( 1952): Switching default density from 160 to 240
+I/ActivityThread( 2312): Switching default density from 160 to 240
+I/ActivityThread( 2104): Switching default density from 160 to 240
+I/ActivityThread( 2231): Switching default density from 160 to 240
+I/ActivityThread( 1912): Switching default density from 160 to 240
+I/ActivityThread( 2215): Switching default density from 160 to 240
+I/ActivityThread( 1751): Switching default density from 160 to 240
+I/ActivityThread( 1936): Switching default density from 160 to 240
+I/ActivityThread( 1483): Switching default density from 160 to 240
+I/ActivityThread( 2063): Switching default density from 160 to 240
+I/art     ( 2063): Explicit concurrent mark sweep GC freed 2558(151KB) AllocSpace objects, 0(0B) LOS objects, 32% free, 8MB/12MB, paused 360us total 10.051ms
+I/art     ( 2063): Explicit concurrent mark sweep GC freed 1515(84KB) AllocSpace objects, 0(0B) LOS objects, 32% free, 8MB/12MB, paused 230us total 4.377ms
+I/art     ( 2063): Explicit concurrent mark sweep GC freed 3(96B) AllocSpace objects, 0(0B) LOS objects, 32% free, 8MB/12MB, paused 348us total 4.816ms
+E/StrictMode( 2063): class com.android.launcher2.Launcher; instances=2; limit=1
+E/StrictMode( 2063): android.os.StrictMode$InstanceCountViolation: class com.android.launcher2.Launcher; instances=2; limit=1
+E/StrictMode( 2063): 	at android.os.StrictMode.setClassInstanceLimit(StrictMode.java:1)
+E/AppsCustomizePagedView( 2063): Widget ComponentInfo{com.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider} can not fit on this device (503, 311)
+E/AppsCustomizePagedView( 2063): Widget ComponentInfo{com.android.protips/com.android.protips.ProtipWidget} can not fit on this device (441, 108)
+W/Launcher.Workspace( 2063): Failed to add to item at (0,-1) to CellLayout
+D/EGL_emulation( 2063): eglMakeCurrent: 0xae610160: ver 3 0
+W/ResourceType( 2063): No known package when getting name for resource number 0x9c020003
+W/View    ( 2063): requestLayout() improperly called by com.android.launcher2.BubbleTextView{562564e VFED..CL ......ID 0,333-159,444 #9c020003} during layout: running second layout pass
+I/WindowManager( 1483): Screen frozen for +179ms due to Window{2a99c331 u0 com.android.launcher/com.android.launcher2.Launcher}
+W/OpenGLRenderer( 2063): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+W/OpenGLRenderer( 2063): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+I/art     ( 1483): Explicit concurrent mark sweep GC freed 12291(760KB) AllocSpace objects, 4(61KB) LOS objects, 33% free, 6MB/10MB, paused 285us total 9.877ms
+D/AndroidRuntime( 3225): 
+D/AndroidRuntime( 3225): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3225): CheckJNI is ON
+E/memtrack( 3225): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3225): failed to load memtrack module: -2
+D/AndroidRuntime( 3225): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3225): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3237): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3237
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3242): 
+D/AndroidRuntime( 3242): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3242): CheckJNI is ON
+E/memtrack( 3242): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3242): failed to load memtrack module: -2
+D/AndroidRuntime( 3242): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3242): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3254): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3254
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3259): 
+D/AndroidRuntime( 3259): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3259): CheckJNI is ON
+E/memtrack( 3259): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3259): failed to load memtrack module: -2
+D/AndroidRuntime( 3259): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3259): Shutting down VM
+D/AndroidRuntime( 3271): 
+D/AndroidRuntime( 3271): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3271): CheckJNI is ON
+E/memtrack( 3271): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3271): failed to load memtrack module: -2
+D/AndroidRuntime( 3271): Calling main entry com.android.commands.wm.Wm
+I/WindowManager( 1483): Using new display size: 1024x600
+V/ActivityManager( 1483): Display changed displayId=0
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3271): Shutting down VM
+I/ActivityManager( 1483): Config changes=d00 {1.0 310mcc260mnc en_US ldltr sw400dp w682dp h374dp 240dpi nrml long land finger -keyb/v/h tball/v s.10}
+I/InputReader( 1483): Reconfiguring input devices.  changes=0x00000004
+I/InputReader( 1483): Device reconfigured: id=0, name='qwerty2', size 1024x600, orientation 0, mode 1, display id 0
+I/art     ( 2063): Explicit concurrent mark sweep GC freed 868(45KB) AllocSpace objects, 2(666KB) LOS objects, 27% free, 10MB/14MB, paused 296us total 6.432ms
+I/art     ( 2063): Explicit concurrent mark sweep GC freed 7497(573KB) AllocSpace objects, 12(195KB) LOS objects, 29% free, 9MB/13MB, paused 288us total 4.674ms
+I/art     ( 2063): Explicit concurrent mark sweep GC freed 3(96B) AllocSpace objects, 0(0B) LOS objects, 29% free, 9MB/13MB, paused 292us total 4.887ms
+D/EGL_emulation( 1751): eglMakeCurrent: 0xae930100: ver 3 0
+E/AppsCustomizePagedView( 2063): Widget ComponentInfo{com.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider} can not fit on this device (503, 311)
+E/AppsCustomizePagedView( 2063): Widget ComponentInfo{com.android.protips/com.android.protips.ProtipWidget} can not fit on this device (441, 108)
+W/Launcher.Workspace( 2063): Failed to add to item at (0,-1) to CellLayout
+D/EGL_emulation( 2063): eglMakeCurrent: 0xae610160: ver 3 0
+W/ResourceType( 2063): No known package when getting name for resource number 0x9c020003
+W/View    ( 2063): requestLayout() improperly called by com.android.launcher2.BubbleTextView{25734801 VFED..CL ......ID 0,333-159,444 #9c020003} during layout: running second layout pass
+I/WindowManager( 1483): Screen frozen for +179ms due to Window{3f06a0ab u0 com.android.launcher/com.android.launcher2.Launcher}
+D/AndroidRuntime( 3286): 
+D/AndroidRuntime( 3286): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3286): CheckJNI is ON
+E/memtrack( 3286): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3286): failed to load memtrack module: -2
+D/AndroidRuntime( 3286): Calling main entry com.android.commands.wm.Wm
+I/WindowManager( 1483): Using new display density: 160
+V/ActivityManager( 1483): Display changed displayId=0
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3286): Shutting down VM
+I/ActivityManager( 1483): Config changes=1d00 {1.0 310mcc260mnc en_US ldltr sw600dp w1024dp h562dp 160dpi lrg long land finger -keyb/v/h tball/v s.11}
+I/ActivityThread( 2287): Switching default density from 240 to 160
+I/ActivityThread( 2492): Switching default density from 240 to 160
+I/ActivityThread( 2136): Switching default density from 240 to 160
+I/ActivityThread( 1979): Switching default density from 240 to 160
+I/ActivityThread( 1999): Switching default density from 240 to 160
+I/ActivityThread( 1857): Switching default density from 240 to 160
+I/ActivityThread( 2268): Switching default density from 240 to 160
+I/ActivityThread( 2152): Switching default density from 240 to 160
+I/ActivityThread( 2512): Switching default density from 240 to 160
+I/ActivityThread( 2312): Switching default density from 240 to 160
+I/ActivityThread( 2231): Switching default density from 240 to 160
+I/ActivityThread( 1483): Switching default density from 240 to 160
+I/ActivityThread( 2215): Switching default density from 240 to 160
+I/ActivityThread( 2104): Switching default density from 240 to 160
+I/ActivityThread( 1751): Switching default density from 240 to 160
+I/ActivityThread( 1936): Switching default density from 240 to 160
+I/ActivityThread( 2063): Switching default density from 240 to 160
+I/ActivityThread( 2332): Switching default density from 240 to 160
+I/ActivityThread( 2171): Switching default density from 240 to 160
+I/ActivityThread( 2120): Switching default density from 240 to 160
+I/ActivityThread( 1952): Switching default density from 240 to 160
+I/ActivityThread( 1912): Switching default density from 240 to 160
+I/art     ( 2063): Explicit concurrent mark sweep GC freed 886(45KB) AllocSpace objects, 0(0B) LOS objects, 35% free, 7MB/11MB, paused 233us total 6.003ms
+I/art     ( 2063): Explicit concurrent mark sweep GC freed 1439(81KB) AllocSpace objects, 0(0B) LOS objects, 35% free, 7MB/11MB, paused 403us total 4.593ms
+I/art     ( 2063): Explicit concurrent mark sweep GC freed 3(96B) AllocSpace objects, 0(0B) LOS objects, 35% free, 7MB/11MB, paused 232us total 3.184ms
+E/StrictMode( 2063): class com.android.launcher2.Launcher; instances=2; limit=1
+E/StrictMode( 2063): android.os.StrictMode$InstanceCountViolation: class com.android.launcher2.Launcher; instances=2; limit=1
+E/StrictMode( 2063): 	at android.os.StrictMode.setClassInstanceLimit(StrictMode.java:1)
+D/EGL_emulation( 2063): eglMakeCurrent: 0xae610160: ver 3 0
+W/ResourceType( 2063): No known package when getting name for resource number 0x9c020003
+W/View    ( 2063): requestLayout() improperly called by com.android.launcher2.BubbleTextView{31dfad55 VFED..CL ......ID 0,264-88,352 #9c020003} during layout: running second layout pass
+I/WindowManager( 1483): Screen frozen for +167ms due to Window{2a57cd95 u0 com.android.launcher/com.android.launcher2.Launcher}
+W/OpenGLRenderer( 2063): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+W/OpenGLRenderer( 2063): Incorrectly called buildLayer on View: ShortcutAndWidgetContainer, destroying layer...
+I/art     ( 1483): Explicit concurrent mark sweep GC freed 4568(242KB) AllocSpace objects, 1(16KB) LOS objects, 33% free, 6MB/10MB, paused 327us total 9.610ms
+D/AndroidRuntime( 3303): 
+D/AndroidRuntime( 3303): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3303): CheckJNI is ON
+E/memtrack( 3303): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3303): failed to load memtrack module: -2
+D/AndroidRuntime( 3303): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3303): Shutting down VM
+D/AndroidRuntime( 3315): 
+D/AndroidRuntime( 3315): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3315): CheckJNI is ON
+E/memtrack( 3315): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3315): failed to load memtrack module: -2
+D/AndroidRuntime( 3315): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3315): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3327): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3327
+D/        ( 1142): HostConnection::get() New Host Connection established 0xb6d531f0, tid 3302
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3332): 
+D/AndroidRuntime( 3332): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3332): CheckJNI is ON
+E/memtrack( 3332): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3332): failed to load memtrack module: -2
+D/AndroidRuntime( 3332): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3332): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3344): HostConnection::get() New Host Connection established 0xb674e3d0, tid 3344
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3349): 
+D/AndroidRuntime( 3349): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3349): CheckJNI is ON
+E/memtrack( 3349): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3349): failed to load memtrack module: -2
+D/AndroidRuntime( 3349): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3349): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3361): HostConnection::get() New Host Connection established 0xb674e3d0, tid 3361
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3366): 
+D/AndroidRuntime( 3366): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3366): CheckJNI is ON
+E/memtrack( 3366): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3366): failed to load memtrack module: -2
+D/AndroidRuntime( 3366): Calling main entry com.android.commands.input.Input
+I/Input   ( 3366): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=301061, downTime=301061, deviceId=-1, source=0x101 }
+I/Input   ( 3366): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=301061, downTime=301061, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3366): Shutting down VM
+D/AndroidRuntime( 3378): 
+D/AndroidRuntime( 3378): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3378): CheckJNI is ON
+E/memtrack( 3378): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3378): failed to load memtrack module: -2
+D/AndroidRuntime( 3378): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3378): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3390): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3390
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3395): 
+D/AndroidRuntime( 3395): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3395): CheckJNI is ON
+E/memtrack( 3395): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3395): failed to load memtrack module: -2
+D/AndroidRuntime( 3395): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3395): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3407): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3407
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3412): 
+D/AndroidRuntime( 3412): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3412): CheckJNI is ON
+E/memtrack( 3412): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3412): failed to load memtrack module: -2
+D/AndroidRuntime( 3412): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3412): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3424): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3424
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3429): 
+D/AndroidRuntime( 3429): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3429): CheckJNI is ON
+E/memtrack( 3429): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3429): failed to load memtrack module: -2
+D/AndroidRuntime( 3429): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3429): Shutting down VM
+D/AndroidRuntime( 3441): 
+D/AndroidRuntime( 3441): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3441): CheckJNI is ON
+E/memtrack( 3441): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3441): failed to load memtrack module: -2
+D/AndroidRuntime( 3441): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3441): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3453): HostConnection::get() New Host Connection established 0xb674e3d0, tid 3453
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3458): 
+D/AndroidRuntime( 3458): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3458): CheckJNI is ON
+E/memtrack( 3458): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3458): failed to load memtrack module: -2
+D/AndroidRuntime( 3458): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3458): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3470): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3470
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3475): 
+D/AndroidRuntime( 3475): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3475): CheckJNI is ON
+E/memtrack( 3475): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3475): failed to load memtrack module: -2
+D/AndroidRuntime( 3475): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3475): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3487): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3487
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3492): 
+D/AndroidRuntime( 3492): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3492): CheckJNI is ON
+E/memtrack( 3492): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3492): failed to load memtrack module: -2
+D/AndroidRuntime( 3492): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3492): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3504): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3504
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3509): 
+D/AndroidRuntime( 3509): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3509): CheckJNI is ON
+E/memtrack( 3509): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3509): failed to load memtrack module: -2
+D/AndroidRuntime( 3509): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3509): Shutting down VM
+D/AndroidRuntime( 3521): 
+D/AndroidRuntime( 3521): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3521): CheckJNI is ON
+E/memtrack( 3521): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3521): failed to load memtrack module: -2
+D/AndroidRuntime( 3521): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3521): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3533): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3533
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3538): 
+D/AndroidRuntime( 3538): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3538): CheckJNI is ON
+E/memtrack( 3538): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3538): failed to load memtrack module: -2
+D/AndroidRuntime( 3538): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3538): Shutting down VM
+D/AndroidRuntime( 3550): 
+D/AndroidRuntime( 3550): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3550): CheckJNI is ON
+E/memtrack( 3550): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3550): failed to load memtrack module: -2
+D/AndroidRuntime( 3550): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3550): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3562): HostConnection::get() New Host Connection established 0xb674e3d0, tid 3562
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3567): 
+D/AndroidRuntime( 3567): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3567): CheckJNI is ON
+E/memtrack( 3567): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3567): failed to load memtrack module: -2
+D/AndroidRuntime( 3567): Calling main entry com.android.commands.input.Input
+I/Input   ( 3567): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=377786, downTime=377786, deviceId=-1, source=0x101 }
+I/Input   ( 3567): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=377786, downTime=377786, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3567): Shutting down VM
+D/AndroidRuntime( 3579): 
+D/AndroidRuntime( 3579): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3579): CheckJNI is ON
+E/memtrack( 3579): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3579): failed to load memtrack module: -2
+D/AndroidRuntime( 3579): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3579): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3591): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3591
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3596): 
+D/AndroidRuntime( 3596): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3596): CheckJNI is ON
+E/memtrack( 3596): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3596): failed to load memtrack module: -2
+D/AndroidRuntime( 3596): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3596): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3608): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3608
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3613): 
+D/AndroidRuntime( 3613): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3613): CheckJNI is ON
+E/memtrack( 3613): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3613): failed to load memtrack module: -2
+D/AndroidRuntime( 3613): Calling main entry com.android.commands.input.Input
+I/Input   ( 3613): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=394868, downTime=394868, deviceId=-1, source=0x101 }
+I/Input   ( 3613): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=394868, downTime=394868, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3613): Shutting down VM
+D/AndroidRuntime( 3625): 
+D/AndroidRuntime( 3625): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3625): CheckJNI is ON
+E/memtrack( 3625): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3625): failed to load memtrack module: -2
+D/AndroidRuntime( 3625): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3625): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3637): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3637
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3642): 
+D/AndroidRuntime( 3642): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3642): CheckJNI is ON
+E/memtrack( 3642): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3642): failed to load memtrack module: -2
+D/AndroidRuntime( 3642): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3642): Shutting down VM
+D/AndroidRuntime( 3654): 
+D/AndroidRuntime( 3654): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3654): CheckJNI is ON
+E/memtrack( 3654): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3654): failed to load memtrack module: -2
+D/AndroidRuntime( 3654): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3654): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3666): HostConnection::get() New Host Connection established 0xb674e3d0, tid 3666
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3671): 
+D/AndroidRuntime( 3671): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3671): CheckJNI is ON
+E/memtrack( 3671): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3671): failed to load memtrack module: -2
+D/AndroidRuntime( 3671): Calling main entry com.android.commands.input.Input
+I/Input   ( 3671): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=416226, downTime=416226, deviceId=-1, source=0x101 }
+I/Input   ( 3671): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=416226, downTime=416226, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3671): Shutting down VM
+D/AndroidRuntime( 3683): 
+D/AndroidRuntime( 3683): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3683): CheckJNI is ON
+E/memtrack( 3683): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3683): failed to load memtrack module: -2
+D/AndroidRuntime( 3683): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3683): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3695): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3695
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3700): 
+D/AndroidRuntime( 3700): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3700): CheckJNI is ON
+E/memtrack( 3700): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3700): failed to load memtrack module: -2
+D/AndroidRuntime( 3700): Calling main entry com.android.commands.input.Input
+I/Input   ( 3700): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=422898, downTime=422898, deviceId=-1, source=0x101 }
+I/Input   ( 3700): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=422898, downTime=422898, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3700): Shutting down VM
+D/AndroidRuntime( 3712): 
+D/AndroidRuntime( 3712): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3712): CheckJNI is ON
+E/memtrack( 3712): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3712): failed to load memtrack module: -2
+D/AndroidRuntime( 3712): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3712): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3724): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3724
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3729): 
+D/AndroidRuntime( 3729): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3729): CheckJNI is ON
+E/memtrack( 3729): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3729): failed to load memtrack module: -2
+D/AndroidRuntime( 3729): Calling main entry com.android.commands.input.Input
+I/Input   ( 3729): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=429594, downTime=429594, deviceId=-1, source=0x101 }
+I/Input   ( 3729): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=429594, downTime=429594, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3729): Shutting down VM
+D/AndroidRuntime( 3741): 
+D/AndroidRuntime( 3741): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3741): CheckJNI is ON
+E/memtrack( 3741): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3741): failed to load memtrack module: -2
+D/AndroidRuntime( 3741): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3741): Shutting down VM
+D/AndroidRuntime( 3753): 
+D/AndroidRuntime( 3753): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3753): CheckJNI is ON
+E/memtrack( 3753): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3753): failed to load memtrack module: -2
+D/AndroidRuntime( 3753): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3753): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3765): HostConnection::get() New Host Connection established 0xb674e3d0, tid 3765
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3770): 
+D/AndroidRuntime( 3770): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3770): CheckJNI is ON
+E/memtrack( 3770): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3770): failed to load memtrack module: -2
+D/AndroidRuntime( 3770): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3770): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3782): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3782
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3787): 
+D/AndroidRuntime( 3787): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3787): CheckJNI is ON
+E/memtrack( 3787): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3787): failed to load memtrack module: -2
+D/AndroidRuntime( 3787): Calling main entry com.android.commands.input.Input
+I/Input   ( 3787): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=449945, downTime=449945, deviceId=-1, source=0x101 }
+I/Input   ( 3787): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=449945, downTime=449945, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3787): Shutting down VM
+D/AndroidRuntime( 3799): 
+D/AndroidRuntime( 3799): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3799): CheckJNI is ON
+E/memtrack( 3799): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3799): failed to load memtrack module: -2
+D/AndroidRuntime( 3799): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3799): Shutting down VM
+D/AndroidRuntime( 3811): 
+D/AndroidRuntime( 3811): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3811): CheckJNI is ON
+E/memtrack( 3811): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3811): failed to load memtrack module: -2
+D/AndroidRuntime( 3811): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3811): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3823): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3823
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3828): 
+D/AndroidRuntime( 3828): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3828): CheckJNI is ON
+E/memtrack( 3828): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3828): failed to load memtrack module: -2
+D/AndroidRuntime( 3828): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3828): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3840): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3840
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3845): 
+D/AndroidRuntime( 3845): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3845): CheckJNI is ON
+E/memtrack( 3845): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3845): failed to load memtrack module: -2
+D/AndroidRuntime( 3845): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3845): Shutting down VM
+D/AndroidRuntime( 3857): 
+D/AndroidRuntime( 3857): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3857): CheckJNI is ON
+E/memtrack( 3857): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3857): failed to load memtrack module: -2
+D/AndroidRuntime( 3857): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3857): Shutting down VM
+D/gralloc_ranchu( 1142): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3869): HostConnection::get() New Host Connection established 0xb664e3d0, tid 3869
+E/EGL_emulation( 1142): tid 1142: eglCreateSyncKHR(1865): error 0x3004 (EGL_BAD_ATTRIBUTE)
+D/AndroidRuntime( 3874): 
+D/AndroidRuntime( 3874): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3874): CheckJNI is ON
+E/memtrack( 3874): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3874): failed to load memtrack module: -2
+D/AndroidRuntime( 3874): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1483): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from uid 0 on display 0
+D/AndroidRuntime( 3874): Shutting down VM
