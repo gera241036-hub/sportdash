@@ -22,8 +22,8 @@ android {
         minSdk play ? 24 : 16
         // 28 a propósito: mantiene el comportamiento probado en pantallas viejas y nuevas (Play exige 36).
         targetSdk play ? 36 : 28
-        versionCode play ? 2 : 3
-        versionName play ? '1.0.1' : '1.1.0'
+        versionCode play ? 2 : 4
+        versionName play ? '1.0.1' : '1.1.1'
         manifestPlaceholders = [appLabel: 'Sport Dash']
     }
 
