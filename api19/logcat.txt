@@ -1,0 +1,1690 @@
+--------- beginning of /dev/log/main
+D/AndroidRuntime( 2238): 
+D/AndroidRuntime( 2238): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2238): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2238): CheckJNI is ON
+D/dalvikvm( 2238): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2238): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2238): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2238): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2238): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2238): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2238): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2238): failed to load memtrack module: -2
+D/AndroidRuntime( 2238): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2238): Shutting down VM
+D/dalvikvm( 2238): GC_CONCURRENT freed 95K, 15% free 576K/676K, paused 0ms+1ms, total 1ms
+--------- beginning of /dev/log/system
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main} from pid 2238
+D/AlarmManagerService( 1555): Kernel timezone updated to 0 minutes west of GMT
+V/AlarmClock( 1987): AlarmInitReceiver android.intent.action.TIME_SET
+I/AlarmClock( 1987): Displaying next alarm time: ''
+V/AlarmClock( 1987): AlarmInitReceiver finished
+D/        ( 1736): Setting time of day to sec=1797869639
+D/InitAlarmsService( 1952): Clearing and rescheduling alarms.
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2251): HostConnection::get() New Host Connection established 0xb804a130, tid 2251
+D/AndroidRuntime( 2257): 
+D/AndroidRuntime( 2257): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2257): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2257): CheckJNI is ON
+D/dalvikvm( 2257): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2257): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2257): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2257): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2257): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2257): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2257): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2257): failed to load memtrack module: -2
+D/AndroidRuntime( 2257): Calling main entry com.android.commands.input.Input
+I/Input   ( 2257): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=36159, downTime=36159, deviceId=-1, source=0x101 }
+I/Input   ( 2257): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=36159, downTime=36159, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2257): Shutting down VM
+D/dalvikvm( 2257): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2268): 
+D/AndroidRuntime( 2268): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2268): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2268): CheckJNI is ON
+D/dalvikvm( 2268): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2268): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2268): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2268): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2268): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2268): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2268): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2268): failed to load memtrack module: -2
+D/AndroidRuntime( 2268): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2268): Shutting down VM
+D/dalvikvm( 2268): GC_CONCURRENT freed 95K, 15% free 576K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2268
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 1143): HostConnection::get() New Host Connection established 0xb7bde270, tid 2255
+D/        ( 2280): HostConnection::get() New Host Connection established 0xb937e130, tid 2280
+D/AndroidRuntime( 2285): 
+D/AndroidRuntime( 2285): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2285): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2285): CheckJNI is ON
+D/dalvikvm( 2285): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2285): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2285): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2285): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2285): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2285): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2285): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2285): failed to load memtrack module: -2
+D/AndroidRuntime( 2285): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2285): Shutting down VM
+D/dalvikvm( 2285): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2285
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2296): HostConnection::get() New Host Connection established 0xb8517130, tid 2296
+D/AndroidRuntime( 2301): 
+D/AndroidRuntime( 2301): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2301): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2301): CheckJNI is ON
+D/dalvikvm( 2301): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2301): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2301): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2301): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2301): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2301): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2301): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2301): failed to load memtrack module: -2
+D/AndroidRuntime( 2301): Calling main entry com.android.commands.input.Input
+I/Input   ( 2301): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=55149, downTime=55149, deviceId=-1, source=0x101 }
+I/Input   ( 2301): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=55149, downTime=55149, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2301): Shutting down VM
+D/dalvikvm( 2301): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 1ms
+D/AndroidRuntime( 2312): 
+D/AndroidRuntime( 2312): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2312): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2312): CheckJNI is ON
+D/dalvikvm( 2312): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2312): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2312): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2312): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2312): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2312): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2312): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2312): failed to load memtrack module: -2
+D/AndroidRuntime( 2312): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2312): Shutting down VM
+D/dalvikvm( 2312): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2312
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2323): HostConnection::get() New Host Connection established 0xb780f130, tid 2323
+D/AndroidRuntime( 2328): 
+D/AndroidRuntime( 2328): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2328): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2328): CheckJNI is ON
+D/dalvikvm( 2328): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2328): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2328): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2328): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2328): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2328): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2328): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2328): failed to load memtrack module: -2
+D/AndroidRuntime( 2328): Calling main entry com.android.commands.input.Input
+I/Input   ( 2328): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=63770, downTime=63770, deviceId=-1, source=0x101 }
+I/Input   ( 2328): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=63770, downTime=63770, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2328): Shutting down VM
+D/dalvikvm( 2328): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+I/MediaFocusControl( 1555):  AudioFocus  abandonAudioFocus() from android.media.AudioManager@95027680com.android.music.MediaPlaybackService$3@95026580
+D/dalvikvm( 1555): GC_CONCURRENT freed 694K, 52% free 5572K/11588K, paused 0ms+0ms, total 5ms
+D/ConnectivityService( 1555): Sampling interval elapsed, updating statistics ..
+D/ConnectivityService( 1555): Done.
+D/ConnectivityService( 1555): Setting timer for 720seconds
+D/AndroidRuntime( 2339): 
+D/AndroidRuntime( 2339): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2339): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2339): CheckJNI is ON
+D/dalvikvm( 2339): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2339): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2339): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2339): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2339): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2339): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2339): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2339): failed to load memtrack module: -2
+D/AndroidRuntime( 2339): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2339): Shutting down VM
+D/dalvikvm( 2339): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2339
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2350): HostConnection::get() New Host Connection established 0xb83ef130, tid 2350
+D/AndroidRuntime( 2355): 
+D/AndroidRuntime( 2355): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2355): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2355): CheckJNI is ON
+D/dalvikvm( 2355): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2355): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2355): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2355): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2355): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2355): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2355): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2355): failed to load memtrack module: -2
+D/AndroidRuntime( 2355): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2355): Shutting down VM
+D/dalvikvm( 2355): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2355
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2366): HostConnection::get() New Host Connection established 0xb882b130, tid 2366
+D/AndroidRuntime( 2371): 
+D/AndroidRuntime( 2371): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2371): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2371): CheckJNI is ON
+D/dalvikvm( 2371): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2371): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2371): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2371): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2371): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2371): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2371): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2371): failed to load memtrack module: -2
+D/AndroidRuntime( 2371): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2371): Shutting down VM
+D/dalvikvm( 2371): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2371
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2382): HostConnection::get() New Host Connection established 0xb885c130, tid 2382
+D/AndroidRuntime( 2387): 
+D/AndroidRuntime( 2387): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2387): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2387): CheckJNI is ON
+D/dalvikvm( 2387): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2387): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2387): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2387): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2387): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2387): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2387): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2387): failed to load memtrack module: -2
+D/AndroidRuntime( 2387): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2387): Shutting down VM
+D/dalvikvm( 2387): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2387
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2398): HostConnection::get() New Host Connection established 0xb87cf130, tid 2398
+D/AndroidRuntime( 2403): 
+D/AndroidRuntime( 2403): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2403): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2403): CheckJNI is ON
+D/dalvikvm( 2403): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2403): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2403): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2403): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2403): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2403): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2403): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2403): failed to load memtrack module: -2
+D/AndroidRuntime( 2403): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2403): Shutting down VM
+D/dalvikvm( 2403): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2403
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2413): HostConnection::get() New Host Connection established 0xb7907130, tid 2413
+D/AndroidRuntime( 2418): 
+D/AndroidRuntime( 2418): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2418): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2418): CheckJNI is ON
+D/dalvikvm( 2418): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2418): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2418): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2418): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2418): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2418): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2418): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2418): failed to load memtrack module: -2
+D/AndroidRuntime( 2418): Calling main entry com.android.commands.input.Input
+I/Input   ( 2418): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=97849, downTime=97849, deviceId=-1, source=0x101 }
+I/Input   ( 2418): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=97849, downTime=97849, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2418): Shutting down VM
+D/dalvikvm( 2418): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2429): 
+D/AndroidRuntime( 2429): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2429): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2429): CheckJNI is ON
+D/dalvikvm( 2429): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2429): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2429): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2429): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2429): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2429): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2429): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2429): failed to load memtrack module: -2
+D/AndroidRuntime( 2429): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2429): Shutting down VM
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2429
+D/dalvikvm( 2429): GC_CONCURRENT freed 95K, 15% free 576K/676K, paused 0ms+0ms, total 1ms
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2440): HostConnection::get() New Host Connection established 0xb9258130, tid 2440
+D/AndroidRuntime( 2445): 
+D/AndroidRuntime( 2445): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2445): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2445): CheckJNI is ON
+D/dalvikvm( 2445): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2445): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2445): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2445): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2445): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2445): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2445): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2445): failed to load memtrack module: -2
+D/AndroidRuntime( 2445): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2445): Shutting down VM
+D/dalvikvm( 2445): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+1ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2445
+D/AndroidRuntime( 2456): 
+D/AndroidRuntime( 2456): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2456): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2456): CheckJNI is ON
+D/dalvikvm( 2456): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2456): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2456): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2456): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2456): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2456): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2456): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2456): failed to load memtrack module: -2
+D/AndroidRuntime( 2456): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2456): Shutting down VM
+D/dalvikvm( 2456): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2456
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2467): HostConnection::get() New Host Connection established 0xb9470130, tid 2467
+D/AndroidRuntime( 2472): 
+D/AndroidRuntime( 2472): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2472): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2472): CheckJNI is ON
+D/dalvikvm( 2472): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2472): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2472): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2472): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2472): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2472): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2472): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2472): failed to load memtrack module: -2
+D/AndroidRuntime( 2472): Calling main entry com.android.commands.input.Input
+I/Input   ( 2472): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=117078, downTime=117078, deviceId=-1, source=0x101 }
+I/Input   ( 2472): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=117078, downTime=117078, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2472): Shutting down VM
+D/dalvikvm( 2472): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2483): 
+D/AndroidRuntime( 2483): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2483): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2483): CheckJNI is ON
+D/dalvikvm( 2483): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2483): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2483): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2483): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2483): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2483): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2483): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2483): failed to load memtrack module: -2
+D/AndroidRuntime( 2483): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2483): Shutting down VM
+D/dalvikvm( 2483): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2483
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2494): HostConnection::get() New Host Connection established 0xb8cc6130, tid 2494
+D/AndroidRuntime( 2499): 
+D/AndroidRuntime( 2499): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2499): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2499): CheckJNI is ON
+D/dalvikvm( 2499): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2499): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2499): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2499): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2499): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2499): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2499): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2499): failed to load memtrack module: -2
+D/AndroidRuntime( 2499): Calling main entry com.android.commands.input.Input
+I/Input   ( 2499): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=124699, downTime=124699, deviceId=-1, source=0x101 }
+I/Input   ( 2499): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=124699, downTime=124699, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2499): Shutting down VM
+D/dalvikvm( 2499): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2510): 
+D/AndroidRuntime( 2510): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2510): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2510): CheckJNI is ON
+D/dalvikvm( 2510): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2510): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2510): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2510): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2510): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2510): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2510): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2510): failed to load memtrack module: -2
+D/AndroidRuntime( 2510): Calling main entry com.android.commands.input.Input
+I/Input   ( 2510): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=126958, downTime=126958, deviceId=-1, source=0x101 }
+I/Input   ( 2510): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=126958, downTime=126958, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2510): Shutting down VM
+D/dalvikvm( 2510): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2521): 
+D/AndroidRuntime( 2521): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2521): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2521): CheckJNI is ON
+D/dalvikvm( 2521): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2521): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2521): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2521): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2521): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2521): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2521): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2521): failed to load memtrack module: -2
+D/AndroidRuntime( 2521): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2521): Shutting down VM
+D/dalvikvm( 2521): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2521
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2532): HostConnection::get() New Host Connection established 0xb8439130, tid 2532
+D/AndroidRuntime( 2537): 
+D/AndroidRuntime( 2537): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2537): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2537): CheckJNI is ON
+D/dalvikvm( 2537): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2537): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2537): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2537): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2537): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2537): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2537): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2537): failed to load memtrack module: -2
+D/AndroidRuntime( 2537): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2537): Shutting down VM
+D/dalvikvm( 2537): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2537
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2548): HostConnection::get() New Host Connection established 0xb94ac130, tid 2548
+D/AndroidRuntime( 2553): 
+D/AndroidRuntime( 2553): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2553): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2553): CheckJNI is ON
+D/dalvikvm( 2553): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2553): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2553): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2553): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2553): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2553): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2553): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2553): failed to load memtrack module: -2
+D/AndroidRuntime( 2553): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2553): Shutting down VM
+D/dalvikvm( 2553): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2553
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2564): HostConnection::get() New Host Connection established 0xb7ea4130, tid 2564
+D/AndroidRuntime( 2569): 
+D/AndroidRuntime( 2569): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2569): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2569): CheckJNI is ON
+D/dalvikvm( 2569): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2569): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2569): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2569): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2569): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2569): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2569): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2569): failed to load memtrack module: -2
+D/AndroidRuntime( 2569): Calling main entry com.android.commands.input.Input
+I/Input   ( 2569): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=148313, downTime=148313, deviceId=-1, source=0x101 }
+I/Input   ( 2569): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=148313, downTime=148313, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2569): Shutting down VM
+D/dalvikvm( 2569): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+1ms, total 1ms
+D/AndroidRuntime( 2580): 
+D/AndroidRuntime( 2580): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2580): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2580): CheckJNI is ON
+D/dalvikvm( 2580): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2580): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2580): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2580): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2580): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2580): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2580): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2580): failed to load memtrack module: -2
+D/AndroidRuntime( 2580): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2580): Shutting down VM
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2580
+D/dalvikvm( 2580): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 1ms+0ms, total 1ms
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2591): HostConnection::get() New Host Connection established 0xb7e18130, tid 2591
+D/AndroidRuntime( 2596): 
+D/AndroidRuntime( 2596): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2596): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2596): CheckJNI is ON
+D/dalvikvm( 2596): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2596): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2596): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2596): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2596): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2596): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2596): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2596): failed to load memtrack module: -2
+D/AndroidRuntime( 2596): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2596): Shutting down VM
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2596
+D/dalvikvm( 2596): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2607): HostConnection::get() New Host Connection established 0xb9529130, tid 2607
+D/AndroidRuntime( 2612): 
+D/AndroidRuntime( 2612): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2612): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2612): CheckJNI is ON
+D/dalvikvm( 2612): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2612): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2612): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2612): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2612): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2612): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2612): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2612): failed to load memtrack module: -2
+D/AndroidRuntime( 2612): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2612): Shutting down VM
+D/dalvikvm( 2612): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2612
+D/AndroidRuntime( 2623): 
+D/AndroidRuntime( 2623): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2623): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2623): CheckJNI is ON
+D/dalvikvm( 2623): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2623): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2623): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2623): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2623): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2623): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2623): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2623): failed to load memtrack module: -2
+D/AndroidRuntime( 2623): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2623): Shutting down VM
+D/dalvikvm( 2623): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2623
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2634): HostConnection::get() New Host Connection established 0xb7869130, tid 2634
+D/AndroidRuntime( 2639): 
+D/AndroidRuntime( 2639): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2639): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2639): CheckJNI is ON
+D/dalvikvm( 2639): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2639): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2639): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2639): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2639): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2639): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2639): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2639): failed to load memtrack module: -2
+D/AndroidRuntime( 2639): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2639): Shutting down VM
+D/dalvikvm( 2639): GC_CONCURRENT freed 95K, 15% free 576K/676K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2639
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2650): HostConnection::get() New Host Connection established 0xb88ee130, tid 2650
+D/AndroidRuntime( 2655): 
+D/AndroidRuntime( 2655): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2655): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2655): CheckJNI is ON
+D/dalvikvm( 2655): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2655): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2655): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2655): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2655): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2655): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2655): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2655): failed to load memtrack module: -2
+D/AndroidRuntime( 2655): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2655): Shutting down VM
+D/dalvikvm( 2655): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2655
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2666): HostConnection::get() New Host Connection established 0xb958e130, tid 2666
+D/AndroidRuntime( 2671): 
+D/AndroidRuntime( 2671): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2671): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2671): CheckJNI is ON
+D/dalvikvm( 2671): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2671): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2671): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2671): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2671): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2671): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2671): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2671): failed to load memtrack module: -2
+D/AndroidRuntime( 2671): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2671): Shutting down VM
+D/dalvikvm( 2671): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2671
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2682): HostConnection::get() New Host Connection established 0xb7996130, tid 2682
+D/AndroidRuntime( 2687): 
+D/AndroidRuntime( 2687): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2687): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2687): CheckJNI is ON
+D/dalvikvm( 2687): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2687): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2687): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2687): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2687): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2687): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2687): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2687): failed to load memtrack module: -2
+D/AndroidRuntime( 2687): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2687): Shutting down VM
+D/dalvikvm( 2687): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2687
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2698): HostConnection::get() New Host Connection established 0xb8b34130, tid 2698
+D/AndroidRuntime( 2703): 
+D/AndroidRuntime( 2703): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2703): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2703): CheckJNI is ON
+D/dalvikvm( 2703): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2703): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2703): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2703): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2703): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2703): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2703): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2703): failed to load memtrack module: -2
+D/AndroidRuntime( 2703): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2703): Shutting down VM
+D/dalvikvm( 2703): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2703
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2714): HostConnection::get() New Host Connection established 0xb9160130, tid 2714
+D/AndroidRuntime( 2719): 
+D/AndroidRuntime( 2719): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2719): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2719): CheckJNI is ON
+D/dalvikvm( 2719): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2719): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2719): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2719): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2719): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2719): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2719): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2719): failed to load memtrack module: -2
+D/AndroidRuntime( 2719): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2719): Shutting down VM
+D/dalvikvm( 2719): GC_CONCURRENT freed 95K, 15% free 576K/676K, paused 0ms+1ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2719
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2730): HostConnection::get() New Host Connection established 0xb78a3130, tid 2730
+D/AndroidRuntime( 2735): 
+D/AndroidRuntime( 2735): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2735): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2735): CheckJNI is ON
+D/dalvikvm( 2735): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2735): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2735): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2735): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2735): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2735): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2735): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2735): failed to load memtrack module: -2
+D/AndroidRuntime( 2735): Calling main entry com.android.commands.input.Input
+I/Input   ( 2735): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=208111, downTime=208111, deviceId=-1, source=0x101 }
+I/Input   ( 2735): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=208111, downTime=208111, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2735): Shutting down VM
+D/dalvikvm( 2735): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2746): 
+D/AndroidRuntime( 2746): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2746): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2746): CheckJNI is ON
+D/dalvikvm( 2746): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2746): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2746): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2746): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2746): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2746): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2746): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2746): failed to load memtrack module: -2
+D/AndroidRuntime( 2746): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2746): Shutting down VM
+D/dalvikvm( 2746): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2746
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2757): HostConnection::get() New Host Connection established 0xb7889130, tid 2757
+D/AndroidRuntime( 2762): 
+D/AndroidRuntime( 2762): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2762): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2762): CheckJNI is ON
+D/dalvikvm( 2762): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2762): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2762): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2762): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2762): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2762): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2762): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2762): failed to load memtrack module: -2
+D/AndroidRuntime( 2762): Calling main entry com.android.commands.input.Input
+I/Input   ( 2762): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=216737, downTime=216737, deviceId=-1, source=0x101 }
+I/Input   ( 2762): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=216737, downTime=216737, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2762): Shutting down VM
+D/dalvikvm( 2762): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 1ms
+D/AndroidRuntime( 2773): 
+D/AndroidRuntime( 2773): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2773): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2773): CheckJNI is ON
+D/dalvikvm( 2773): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2773): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2773): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2773): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2773): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2773): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2773): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2773): failed to load memtrack module: -2
+D/AndroidRuntime( 2773): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2773): Shutting down VM
+D/dalvikvm( 2773): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2773
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2784): HostConnection::get() New Host Connection established 0xb7a6a130, tid 2784
+D/AndroidRuntime( 2789): 
+D/AndroidRuntime( 2789): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2789): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2789): CheckJNI is ON
+D/dalvikvm( 2789): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2789): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2789): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2789): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2789): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2789): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2789): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2789): failed to load memtrack module: -2
+D/AndroidRuntime( 2789): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2789): Shutting down VM
+D/dalvikvm( 2789): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2789
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2800): HostConnection::get() New Host Connection established 0xb8378130, tid 2800
+D/AndroidRuntime( 2805): 
+D/AndroidRuntime( 2805): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2805): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2805): CheckJNI is ON
+D/dalvikvm( 2805): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2805): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2805): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2805): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2805): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2805): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2805): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2805): failed to load memtrack module: -2
+D/AndroidRuntime( 2805): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2805): Shutting down VM
+D/dalvikvm( 2805): GC_CONCURRENT freed 96K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2805
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2817): HostConnection::get() New Host Connection established 0xb8014130, tid 2817
+D/AndroidRuntime( 2822): 
+D/AndroidRuntime( 2822): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2822): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2822): CheckJNI is ON
+D/dalvikvm( 2822): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2822): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2822): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2822): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2822): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2822): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2822): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2822): failed to load memtrack module: -2
+D/AndroidRuntime( 2822): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2822): Shutting down VM
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2822
+D/dalvikvm( 2822): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 1ms+0ms, total 1ms
+D/AndroidRuntime( 2833): 
+D/AndroidRuntime( 2833): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2833): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2833): CheckJNI is ON
+D/dalvikvm( 2833): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2833): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2833): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2833): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2833): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2833): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2833): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2833): failed to load memtrack module: -2
+D/AndroidRuntime( 2833): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2833): Shutting down VM
+D/dalvikvm( 2833): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+D/dalvikvm( 2833): Compiler shutdown in progress - discarding request
+D/dalvikvm( 2833): Compiler shutdown in progress - discarding request
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2833
+D/AndroidRuntime( 2844): 
+D/AndroidRuntime( 2844): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2844): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2844): CheckJNI is ON
+D/dalvikvm( 2844): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2844): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2844): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2844): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2844): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2844): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2844): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2844): failed to load memtrack module: -2
+D/AndroidRuntime( 2844): Calling main entry com.android.commands.wm.Wm
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+I/WindowManager( 1555): Using new display size: 1920x720
+D/AndroidRuntime( 2844): Shutting down VM
+D/dalvikvm( 2844): GC_CONCURRENT freed 91K, 15% free 551K/644K, paused 0ms+0ms, total 0ms
+D/PhoneStatusBar( 1632): mSettingsPanelGravity = 8388661
+I/InputReader( 1555): Reconfiguring input devices.  changes=0x00000004
+I/InputReader( 1555): Device reconfigured: id=0, name='qwerty2', size 1920x1125, orientation 0, mode 1, display id 0
+I/InputReader( 1555): Reconfiguring input devices.  changes=0x00000004
+I/ActivityManager( 1555): Config changes=d00 {1.0 310mcc260mnc en_US ldltr sw720dp w1920dp h695dp 160dpi xlrg long land finger -keyb/v/h tball/v s.8}
+D/dalvikvm( 1632): GC_FOR_ALLOC freed 12729K, 7% free 3557K/3824K, paused 3ms, total 3ms
+I/dalvikvm-heap( 1632): Grow heap (frag case) to 12.900MB for 9830412-byte allocation
+D/dalvikvm( 1632): GC_CONCURRENT freed 6K, 3% free 13151K/13428K, paused 1ms+1ms, total 3ms
+D/EGL_emulation( 1856): eglMakeCurrent: 0xb8cbf2b0: ver 3 0
+D/dalvikvm( 1856): GC_CONCURRENT freed 3294K, 48% free 5577K/10712K, paused 1ms+0ms, total 4ms
+D/dalvikvm( 1856): GC_FOR_ALLOC freed 88K, 49% free 5521K/10712K, paused 2ms, total 2ms
+I/dalvikvm-heap( 1856): Grow heap (frag case) to 10.538MB for 5337612-byte allocation
+D/dalvikvm( 1856): GC_FOR_ALLOC freed <1K, 33% free 10734K/15928K, paused 3ms, total 3ms
+D/dalvikvm( 1856): GC_CONCURRENT freed <1K, 33% free 10734K/15928K, paused 0ms+0ms, total 1ms
+D/dalvikvm( 1632): GC_FOR_ALLOC freed <1K, 3% free 13151K/13428K, paused 1ms, total 1ms
+I/dalvikvm-heap( 1632): Grow heap (frag case) to 20.394MB for 7864332-byte allocation
+D/dalvikvm( 1632): GC_CONCURRENT freed 0K, 2% free 20831K/21112K, paused 1ms+1ms, total 3ms
+D/dalvikvm( 1632): WAIT_FOR_CONCURRENT_GC blocked 1ms
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 7864320
+D/EGL_emulation( 1632): eglMakeCurrent: 0xb8cb85b0: ver 3 0
+I/WindowManager( 1555): Screen frozen for +168ms due to Window{9520fa38 u0 StatusBar}
+D/AndroidRuntime( 2858): 
+D/AndroidRuntime( 2858): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2858): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2858): CheckJNI is ON
+D/dalvikvm( 2858): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2858): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2858): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2858): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2858): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2858): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2858): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2858): failed to load memtrack module: -2
+D/AndroidRuntime( 2858): Calling main entry com.android.commands.wm.Wm
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+I/WindowManager( 1555): Using new display density: 240
+D/AndroidRuntime( 2858): Shutting down VM
+D/dalvikvm( 1856): GC_EXPLICIT freed 5391K, 49% free 5524K/10712K, paused 0ms+0ms, total 2ms
+D/PhoneStatusBar( 1632): mSettingsPanelGravity = 55
+E/StrictMode( 1856): class com.android.launcher2.Launcher; instances=2; limit=1
+E/StrictMode( 1856): android.os.StrictMode$InstanceCountViolation: class com.android.launcher2.Launcher; instances=2; limit=1
+E/StrictMode( 1856): 	at android.os.StrictMode.setClassInstanceLimit(StrictMode.java:1)
+D/dalvikvm( 2858): GC_CONCURRENT freed 91K, 15% free 551K/644K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): Config changes=1d00 {1.0 310mcc260mnc en_US ldltr sw480dp w1280dp h463dp 240dpi lrg long land finger -keyb/v/h tball/v s.9}
+I/ActivityThread( 2191): Switching default density from 160 to 240
+I/ActivityThread( 1750): Switching default density from 160 to 240
+I/ActivityThread( 1880): Switching default density from 160 to 240
+I/ActivityThread( 1720): Switching default density from 160 to 240
+I/ActivityThread( 1922): Switching default density from 160 to 240
+I/ActivityThread( 2057): Switching default density from 160 to 240
+I/ActivityThread( 2026): Switching default density from 160 to 240
+I/ActivityThread( 1784): Switching default density from 160 to 240
+I/ActivityThread( 1838): Switching default density from 160 to 240
+I/ActivityThread( 1987): Switching default density from 160 to 240
+I/ActivityThread( 1974): Switching default density from 160 to 240
+I/ActivityThread( 1952): Switching default density from 160 to 240
+I/ActivityThread( 2207): Switching default density from 160 to 240
+I/ActivityThread( 1894): Switching default density from 160 to 240
+I/ActivityThread( 1769): Switching default density from 160 to 240
+I/ActivityThread( 1856): Switching default density from 160 to 240
+I/ActivityThread( 1736): Switching default density from 160 to 240
+I/ActivityThread( 1632): Switching default density from 160 to 240
+I/ActivityThread( 1555): Switching default density from 160 to 240
+D/dalvikvm( 1856): GC_FOR_ALLOC freed 766K, 52% free 5142K/10712K, paused 2ms, total 2ms
+I/dalvikvm-heap( 1856): Grow heap (frag case) to 6.452MB for 1440012-byte allocation
+D/dalvikvm( 1856): GC_CONCURRENT freed 10K, 39% free 6538K/10712K, paused 0ms+0ms, total 1ms
+D/dalvikvm( 1632): GC_FOR_ALLOC freed 17399K, 83% free 3730K/21220K, paused 1ms, total 1ms
+I/dalvikvm-heap( 1632): Grow heap (frag case) to 6.625MB for 3072012-byte allocation
+D/dalvikvm( 1632): GC_CONCURRENT freed 3K, 69% free 6726K/21220K, paused 0ms+0ms, total 4ms
+D/dalvikvm( 1632): GC_FOR_ALLOC freed <1K, 69% free 6727K/21220K, paused 1ms, total 1ms
+E/AppsCustomizePagedView( 1856): Widget ComponentInfo{com.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider} can not fit on this device (503, 311)
+E/AppsCustomizePagedView( 1856): Widget ComponentInfo{com.android.protips/com.android.protips.ProtipWidget} can not fit on this device (441, 108)
+E/AppsCustomizePagedView( 1856): Widget ComponentInfo{com.android.settings/com.android.settings.widget.SettingsAppWidgetProvider} can not fit on this device (488, 75)
+W/Launcher.Workspace( 1856): Failed to add to item at (0,-1) to CellLayout
+D/dalvikvm( 1856): GC_FOR_ALLOC freed 107K, 30% free 7595K/10712K, paused 1ms, total 2ms
+I/dalvikvm-heap( 1632): Grow heap (frag case) to 20.683MB for 14745612-byte allocation
+D/dalvikvm( 1632): GC_CONCURRENT freed <1K, 41% free 21126K/35624K, paused 2ms+0ms, total 3ms
+D/dalvikvm( 1632): WAIT_FOR_CONCURRENT_GC blocked 2ms
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 14745600
+D/EGL_emulation( 1856): eglMakeCurrent: 0xb8cbf2b0: ver 3 0
+D/dalvikvm( 1856): GC_FOR_ALLOC freed 731K, 30% free 7513K/10712K, paused 1ms, total 2ms
+I/dalvikvm-heap( 1856): Grow heap (frag case) to 12.484MB for 5337612-byte allocation
+D/dalvikvm( 1856): GC_FOR_ALLOC freed 3K, 21% free 12722K/15928K, paused 2ms, total 2ms
+D/dalvikvm( 1856): GC_CONCURRENT freed <1K, 21% free 12721K/15928K, paused 0ms+0ms, total 2ms
+D/dalvikvm( 1856): GC_FOR_ALLOC freed <1K, 20% free 12817K/15928K, paused 2ms, total 2ms
+I/dalvikvm-heap( 1856): Grow heap (frag case) to 17.664MB for 5337612-byte allocation
+D/dalvikvm( 1856): GC_CONCURRENT freed <1K, 15% free 18029K/21144K, paused 2ms+0ms, total 3ms
+D/dalvikvm( 1856): WAIT_FOR_CONCURRENT_GC blocked 1ms
+I/WindowManager( 1555): Screen frozen for +306ms due to Window{95199920 u0 com.android.launcher/com.android.launcher2.Launcher}
+D/dalvikvm( 1555): GC_EXPLICIT freed 286K, 52% free 5580K/11588K, paused 0ms+0ms, total 5ms
+D/AndroidRuntime( 2874): 
+D/AndroidRuntime( 2874): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2874): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2874): CheckJNI is ON
+D/dalvikvm( 2874): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2874): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2874): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2874): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2874): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2874): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2874): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2874): failed to load memtrack module: -2
+D/AndroidRuntime( 2874): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2874): Shutting down VM
+D/dalvikvm( 2874): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2874
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2885): HostConnection::get() New Host Connection established 0xb9286130, tid 2885
+D/AndroidRuntime( 2890): 
+D/AndroidRuntime( 2890): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2890): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2890): CheckJNI is ON
+D/dalvikvm( 2890): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2890): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2890): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2890): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2890): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2890): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2890): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2890): failed to load memtrack module: -2
+D/AndroidRuntime( 2890): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2890): Shutting down VM
+D/dalvikvm( 2890): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2890
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2901): HostConnection::get() New Host Connection established 0xb9566130, tid 2901
+D/AndroidRuntime( 2906): 
+D/AndroidRuntime( 2906): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2906): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2906): CheckJNI is ON
+D/dalvikvm( 2906): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2906): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2906): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2906): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2906): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2906): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2906): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2906): failed to load memtrack module: -2
+D/AndroidRuntime( 2906): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2906): Shutting down VM
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2906
+D/dalvikvm( 2906): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2917): 
+D/AndroidRuntime( 2917): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2917): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2917): CheckJNI is ON
+D/dalvikvm( 2917): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2917): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2917): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2917): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2917): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2917): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2917): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2917): failed to load memtrack module: -2
+D/AndroidRuntime( 2917): Calling main entry com.android.commands.wm.Wm
+I/WindowManager( 1555): Using new display size: 1024x600
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+I/ActivityManager( 1555): Config changes=d00 {1.0 310mcc260mnc en_US ldltr sw400dp w682dp h374dp 240dpi nrml long land finger -keyb/v/h tball/v s.10}
+D/AndroidRuntime( 2917): Shutting down VM
+D/dalvikvm( 1720): GC_CONCURRENT freed 326K, 13% free 2968K/3404K, paused 0ms+1ms, total 2ms
+I/InputReader( 1555): Reconfiguring input devices.  changes=0x00000004
+I/InputReader( 1555): Device reconfigured: id=0, name='qwerty2', size 1024x600, orientation 0, mode 1, display id 0
+I/InputReader( 1555): Reconfiguring input devices.  changes=0x00000004
+D/dalvikvm( 2917): GC_CONCURRENT freed 91K, 15% free 551K/644K, paused 0ms+0ms, total 0ms
+D/PhoneStatusBar( 1632): mSettingsPanelGravity = 55
+D/dalvikvm( 1856): GC_EXPLICIT freed 10576K, 29% free 7634K/10712K, paused 0ms+1ms, total 4ms
+E/StrictMode( 1856): class com.android.launcher2.Launcher; instances=3; limit=1
+E/StrictMode( 1856): android.os.StrictMode$InstanceCountViolation: class com.android.launcher2.Launcher; instances=3; limit=1
+E/StrictMode( 1856): 	at android.os.StrictMode.setClassInstanceLimit(StrictMode.java:1)
+D/EGL_emulation( 1632): eglMakeCurrent: 0xb8cb85b0: ver 3 0
+E/AppsCustomizePagedView( 1856): Widget ComponentInfo{com.android.deskclock/com.android.alarmclock.DigitalAppWidgetProvider} can not fit on this device (503, 311)
+E/AppsCustomizePagedView( 1856): Widget ComponentInfo{com.android.protips/com.android.protips.ProtipWidget} can not fit on this device (441, 108)
+E/AppsCustomizePagedView( 1856): Widget ComponentInfo{com.android.settings/com.android.settings.widget.SettingsAppWidgetProvider} can not fit on this device (488, 75)
+W/Launcher.Workspace( 1856): Failed to add to item at (0,-1) to CellLayout
+D/dalvikvm( 1856): GC_FOR_ALLOC freed 2635K, 40% free 6440K/10712K, paused 2ms, total 2ms
+D/EGL_emulation( 1856): eglMakeCurrent: 0xb8cbf2b0: ver 3 0
+D/dalvikvm( 1856): GC_FOR_ALLOC freed 196K, 36% free 6893K/10712K, paused 1ms, total 1ms
+I/dalvikvm-heap( 1856): Grow heap (frag case) to 8.984MB for 2301964-byte allocation
+D/dalvikvm( 1856): GC_FOR_ALLOC freed 4K, 30% free 9137K/12964K, paused 2ms, total 2ms
+D/dalvikvm( 1856): GC_CONCURRENT freed 1K, 29% free 9230K/12964K, paused 1ms+0ms, total 2ms
+D/dalvikvm( 1856): GC_FOR_ALLOC freed <1K, 29% free 9232K/12964K, paused 2ms, total 2ms
+I/dalvikvm-heap( 1856): Grow heap (frag case) to 11.268MB for 2301964-byte allocation
+D/dalvikvm( 1856): GC_CONCURRENT freed <1K, 25% free 11480K/15216K, paused 1ms+0ms, total 2ms
+D/dalvikvm( 1856): WAIT_FOR_CONCURRENT_GC blocked 1ms
+I/WindowManager( 1555): Screen frozen for +154ms due to Window{956d72d8 u0 com.android.launcher/com.android.launcher2.Launcher}
+D/AndroidRuntime( 2934): 
+D/AndroidRuntime( 2934): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2934): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2934): CheckJNI is ON
+D/dalvikvm( 2934): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2934): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2934): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2934): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2934): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2934): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2934): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2934): failed to load memtrack module: -2
+D/AndroidRuntime( 2934): Calling main entry com.android.commands.wm.Wm
+I/WindowManager( 1555): Using new display density: 160
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/AndroidRuntime( 2934): Shutting down VM
+D/dalvikvm( 2934): GC_CONCURRENT freed 91K, 15% free 551K/644K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): Config changes=1d00 {1.0 310mcc260mnc en_US ldltr sw600dp w1024dp h562dp 160dpi lrg long land finger -keyb/v/h tball/v s.11}
+I/ActivityThread( 1555): Switching default density from 240 to 160
+I/ActivityThread( 1987): Switching default density from 240 to 160
+I/ActivityThread( 1974): Switching default density from 240 to 160
+I/ActivityThread( 1952): Switching default density from 240 to 160
+I/ActivityThread( 2207): Switching default density from 240 to 160
+I/ActivityThread( 1769): Switching default density from 240 to 160
+I/ActivityThread( 1922): Switching default density from 240 to 160
+I/ActivityThread( 1736): Switching default density from 240 to 160
+I/ActivityThread( 1784): Switching default density from 240 to 160
+I/ActivityThread( 2057): Switching default density from 240 to 160
+I/ActivityThread( 2191): Switching default density from 240 to 160
+I/ActivityThread( 1750): Switching default density from 240 to 160
+D/dalvikvm( 1856): GC_EXPLICIT freed 4687K, 35% free 6969K/10684K, paused 0ms+0ms, total 2ms
+E/StrictMode( 1856): class com.android.launcher2.Launcher; instances=2; limit=1
+E/StrictMode( 1856): android.os.StrictMode$InstanceCountViolation: class com.android.launcher2.Launcher; instances=2; limit=1
+E/StrictMode( 1856): 	at android.os.StrictMode.setClassInstanceLimit(StrictMode.java:1)
+D/PhoneStatusBar( 1632): mSettingsPanelGravity = 8388661
+I/ActivityThread( 1880): Switching default density from 240 to 160
+I/ActivityThread( 1720): Switching default density from 240 to 160
+I/ActivityThread( 1894): Switching default density from 240 to 160
+I/ActivityThread( 2026): Switching default density from 240 to 160
+I/ActivityThread( 1856): Switching default density from 240 to 160
+I/ActivityThread( 1838): Switching default density from 240 to 160
+I/ActivityThread( 1632): Switching default density from 240 to 160
+D/dalvikvm( 1856): GC_FOR_ALLOC freed 1626K, 47% free 5676K/10684K, paused 2ms, total 2ms
+I/dalvikvm-heap( 1856): Grow heap (frag case) to 6.210MB for 640012-byte allocation
+D/dalvikvm( 1856): GC_FOR_ALLOC freed <1K, 45% free 6300K/11312K, paused 1ms, total 1ms
+D/EGL_emulation( 1856): eglMakeCurrent: 0xb8cbf2b0: ver 3 0
+D/dalvikvm( 1856): GC_FOR_ALLOC freed 1677K, 52% free 5532K/11312K, paused 1ms, total 1ms
+I/dalvikvm-heap( 1856): Grow heap (frag case) to 7.656MB for 2301964-byte allocation
+D/dalvikvm( 1856): GC_FOR_ALLOC freed 5K, 43% free 7775K/13564K, paused 3ms, total 3ms
+D/dalvikvm( 1856): GC_CONCURRENT freed 1K, 43% free 7816K/13564K, paused 0ms+1ms, total 2ms
+D/dalvikvm( 1856): GC_FOR_ALLOC freed 4K, 43% free 7814K/13564K, paused 1ms, total 1ms
+I/dalvikvm-heap( 1856): Grow heap (frag case) to 9.883MB for 2301964-byte allocation
+D/dalvikvm( 1856): GC_FOR_ALLOC freed <1K, 37% free 10062K/15816K, paused 2ms, total 2ms
+I/WindowManager( 1555): Screen frozen for +115ms due to Window{953dc890 u0 com.android.launcher/com.android.launcher2.Launcher}
+D/dalvikvm( 1856): GC_CONCURRENT freed <1K, 37% free 10062K/15816K, paused 0ms+0ms, total 2ms
+D/dalvikvm( 1555): GC_EXPLICIT freed 140K, 52% free 5574K/11588K, paused 0ms+0ms, total 5ms
+D/AndroidRuntime( 2949): 
+D/AndroidRuntime( 2949): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2949): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2949): CheckJNI is ON
+D/dalvikvm( 2949): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2949): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2949): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2949): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2949): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2949): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2949): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2949): failed to load memtrack module: -2
+D/AndroidRuntime( 2949): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2949): Shutting down VM
+D/dalvikvm( 2949): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+1ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2949
+D/AndroidRuntime( 2960): 
+D/AndroidRuntime( 2960): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2960): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2960): CheckJNI is ON
+D/dalvikvm( 2960): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2960): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2960): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2960): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2960): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2960): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2960): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2960): failed to load memtrack module: -2
+D/AndroidRuntime( 2960): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2960): Shutting down VM
+D/dalvikvm( 2960): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2960
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2971): HostConnection::get() New Host Connection established 0xb7dbf130, tid 2971
+D/AndroidRuntime( 2976): 
+D/AndroidRuntime( 2976): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2976): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2976): CheckJNI is ON
+D/dalvikvm( 2976): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2976): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2976): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2976): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2976): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2976): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2976): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2976): failed to load memtrack module: -2
+D/AndroidRuntime( 2976): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2976): Shutting down VM
+D/dalvikvm( 2976): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2976
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 2987): HostConnection::get() New Host Connection established 0xb78fe130, tid 2987
+D/AndroidRuntime( 2992): 
+D/AndroidRuntime( 2992): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 2992): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 2992): CheckJNI is ON
+D/dalvikvm( 2992): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2992): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2992): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2992): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 2992): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 2992): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 2992): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 2992): failed to load memtrack module: -2
+D/AndroidRuntime( 2992): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2992): Shutting down VM
+D/dalvikvm( 2992): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 2992
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3003): HostConnection::get() New Host Connection established 0xb8c81130, tid 3003
+D/AndroidRuntime( 3008): 
+D/AndroidRuntime( 3008): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3008): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3008): CheckJNI is ON
+D/dalvikvm( 3008): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3008): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3008): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3008): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3008): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3008): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3008): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3008): failed to load memtrack module: -2
+D/AndroidRuntime( 3008): Calling main entry com.android.commands.input.Input
+I/Input   ( 3008): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=299038, downTime=299038, deviceId=-1, source=0x101 }
+I/Input   ( 3008): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=299038, downTime=299038, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3008): Shutting down VM
+D/dalvikvm( 3008): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 3019): 
+D/AndroidRuntime( 3019): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3019): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3019): CheckJNI is ON
+D/dalvikvm( 3019): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3019): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3019): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3019): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3019): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3019): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3019): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3019): failed to load memtrack module: -2
+D/AndroidRuntime( 3019): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3019): Shutting down VM
+D/dalvikvm( 3019): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3019
+D/dalvikvm( 1736): GC_CONCURRENT freed 445K, 17% free 3241K/3864K, paused 1ms+0ms, total 3ms
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3030): HostConnection::get() New Host Connection established 0xb7c71130, tid 3030
+D/AndroidRuntime( 3035): 
+D/AndroidRuntime( 3035): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3035): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3035): CheckJNI is ON
+D/dalvikvm( 3035): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3035): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3035): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3035): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3035): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3035): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3035): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3035): failed to load memtrack module: -2
+D/AndroidRuntime( 3035): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3035): Shutting down VM
+D/dalvikvm( 3035): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3035
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3046): HostConnection::get() New Host Connection established 0xb9174130, tid 3046
+D/AndroidRuntime( 3051): 
+D/AndroidRuntime( 3051): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3051): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3051): CheckJNI is ON
+D/dalvikvm( 3051): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3051): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3051): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3051): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3051): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3051): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3051): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3051): failed to load memtrack module: -2
+D/AndroidRuntime( 3051): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3051): Shutting down VM
+D/dalvikvm( 3051): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3051
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3062): HostConnection::get() New Host Connection established 0xb93f1130, tid 3062
+D/AndroidRuntime( 3067): 
+D/AndroidRuntime( 3067): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3067): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3067): CheckJNI is ON
+D/dalvikvm( 3067): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3067): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3067): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3067): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3067): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3067): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3067): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3067): failed to load memtrack module: -2
+D/AndroidRuntime( 3067): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3067
+D/AndroidRuntime( 3067): Shutting down VM
+D/dalvikvm( 3067): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 3078): 
+D/AndroidRuntime( 3078): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3078): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3078): CheckJNI is ON
+D/dalvikvm( 3078): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3078): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3078): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3078): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3078): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3078): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3078): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3078): failed to load memtrack module: -2
+D/AndroidRuntime( 3078): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3078): Shutting down VM
+D/dalvikvm( 3078): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3078
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3089): HostConnection::get() New Host Connection established 0xb8f85130, tid 3089
+D/AndroidRuntime( 3094): 
+D/AndroidRuntime( 3094): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3094): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3094): CheckJNI is ON
+D/dalvikvm( 3094): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3094): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3094): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3094): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3094): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3094): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3094): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3094): failed to load memtrack module: -2
+D/AndroidRuntime( 3094): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3094): Shutting down VM
+D/dalvikvm( 3094): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3094
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3105): HostConnection::get() New Host Connection established 0xb924f130, tid 3105
+D/AndroidRuntime( 3110): 
+D/AndroidRuntime( 3110): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3110): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3110): CheckJNI is ON
+D/dalvikvm( 3110): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3110): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3110): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3110): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3110): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3110): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3110): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3110): failed to load memtrack module: -2
+D/AndroidRuntime( 3110): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3110): Shutting down VM
+D/dalvikvm( 3110): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3110
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3121): HostConnection::get() New Host Connection established 0xb865a130, tid 3121
+D/AndroidRuntime( 3126): 
+D/AndroidRuntime( 3126): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3126): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3126): CheckJNI is ON
+D/dalvikvm( 3126): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3126): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3126): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3126): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3126): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3126): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3126): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3126): failed to load memtrack module: -2
+D/AndroidRuntime( 3126): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3126): Shutting down VM
+D/dalvikvm( 3126): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3126
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3137): HostConnection::get() New Host Connection established 0xb8dc9130, tid 3137
+D/AndroidRuntime( 3142): 
+D/AndroidRuntime( 3142): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3142): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3142): CheckJNI is ON
+D/dalvikvm( 3142): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3142): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3142): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3142): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3142): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3142): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3142): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3142): failed to load memtrack module: -2
+D/AndroidRuntime( 3142): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3142): Shutting down VM
+D/dalvikvm( 3142): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3142
+D/AndroidRuntime( 3153): 
+D/AndroidRuntime( 3153): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3153): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3153): CheckJNI is ON
+D/dalvikvm( 3153): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3153): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3153): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3153): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3153): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3153): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3153): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3153): failed to load memtrack module: -2
+D/AndroidRuntime( 3153): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3153): Shutting down VM
+D/dalvikvm( 3153): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3153
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3164): HostConnection::get() New Host Connection established 0xb7893130, tid 3164
+D/AndroidRuntime( 3169): 
+D/AndroidRuntime( 3169): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3169): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3169): CheckJNI is ON
+D/dalvikvm( 3169): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3169): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3169): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3169): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3169): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3169): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3169): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3169): failed to load memtrack module: -2
+D/AndroidRuntime( 3169): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3169): Shutting down VM
+D/dalvikvm( 3169): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3169
+D/AndroidRuntime( 3180): 
+D/AndroidRuntime( 3180): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3180): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3180): CheckJNI is ON
+D/dalvikvm( 3180): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3180): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3180): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3180): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3180): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3180): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3180): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3180): failed to load memtrack module: -2
+D/AndroidRuntime( 3180): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3180): Shutting down VM
+D/dalvikvm( 3180): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3180
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3191): HostConnection::get() New Host Connection established 0xb7cb9130, tid 3191
+D/AndroidRuntime( 3196): 
+D/AndroidRuntime( 3196): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3196): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3196): CheckJNI is ON
+D/dalvikvm( 3196): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3196): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3196): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3196): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3196): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3196): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3196): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3196): failed to load memtrack module: -2
+D/AndroidRuntime( 3196): Calling main entry com.android.commands.input.Input
+I/Input   ( 3196): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=375228, downTime=375228, deviceId=-1, source=0x101 }
+I/Input   ( 3196): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=375228, downTime=375228, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3196): Shutting down VM
+D/dalvikvm( 3196): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 1ms
+D/AndroidRuntime( 3207): 
+D/AndroidRuntime( 3207): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3207): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3207): CheckJNI is ON
+D/dalvikvm( 3207): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3207): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3207): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3207): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3207): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3207): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3207): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3207): failed to load memtrack module: -2
+D/AndroidRuntime( 3207): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3207): Shutting down VM
+D/dalvikvm( 3207): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3207
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3218): HostConnection::get() New Host Connection established 0xb7dab130, tid 3218
+D/AndroidRuntime( 3223): 
+D/AndroidRuntime( 3223): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3223): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3223): CheckJNI is ON
+D/dalvikvm( 3223): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3223): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3223): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3223): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3223): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3223): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3223): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3223): failed to load memtrack module: -2
+D/AndroidRuntime( 3223): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3223): Shutting down VM
+D/dalvikvm( 3223): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3223
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3234): HostConnection::get() New Host Connection established 0xb7f39130, tid 3234
+D/AndroidRuntime( 3239): 
+D/AndroidRuntime( 3239): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3239): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3239): CheckJNI is ON
+D/dalvikvm( 3239): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3239): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3239): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3239): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3239): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3239): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3239): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3239): failed to load memtrack module: -2
+D/AndroidRuntime( 3239): Calling main entry com.android.commands.input.Input
+I/Input   ( 3239): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=392187, downTime=392187, deviceId=-1, source=0x101 }
+I/Input   ( 3239): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=392187, downTime=392187, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3239): Shutting down VM
+D/dalvikvm( 3239): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 3250): 
+D/AndroidRuntime( 3250): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3250): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3250): CheckJNI is ON
+D/dalvikvm( 3250): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3250): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3250): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3250): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3250): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3250): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3250): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3250): failed to load memtrack module: -2
+D/AndroidRuntime( 3250): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3250): Shutting down VM
+D/dalvikvm( 3250): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3250
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3261): HostConnection::get() New Host Connection established 0xb81c0130, tid 3261
+D/AndroidRuntime( 3266): 
+D/AndroidRuntime( 3266): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3266): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3266): CheckJNI is ON
+D/dalvikvm( 3266): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3266): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3266): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3266): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3266): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3266): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3266): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3266): failed to load memtrack module: -2
+D/AndroidRuntime( 3266): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3266): Shutting down VM
+D/dalvikvm( 3266): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3266
+D/AndroidRuntime( 3277): 
+D/AndroidRuntime( 3277): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3277): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3277): CheckJNI is ON
+D/dalvikvm( 3277): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3277): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3277): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3277): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3277): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3277): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3277): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3277): failed to load memtrack module: -2
+D/AndroidRuntime( 3277): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3277): Shutting down VM
+D/dalvikvm( 3277): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3277
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3288): HostConnection::get() New Host Connection established 0xb7788130, tid 3288
+D/AndroidRuntime( 3293): 
+D/AndroidRuntime( 3293): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3293): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3293): CheckJNI is ON
+D/dalvikvm( 3293): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3293): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3293): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3293): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3293): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3293): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3293): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3293): failed to load memtrack module: -2
+D/AndroidRuntime( 3293): Calling main entry com.android.commands.input.Input
+I/Input   ( 3293): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=413398, downTime=413398, deviceId=-1, source=0x101 }
+I/Input   ( 3293): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=413398, downTime=413398, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3293): Shutting down VM
+D/dalvikvm( 3293): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 1ms
+D/AndroidRuntime( 3304): 
+D/AndroidRuntime( 3304): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3304): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3304): CheckJNI is ON
+D/dalvikvm( 3304): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3304): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3304): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3304): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3304): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3304): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3304): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3304): failed to load memtrack module: -2
+D/AndroidRuntime( 3304): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3304): Shutting down VM
+D/dalvikvm( 3304): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3304
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3315): HostConnection::get() New Host Connection established 0xb8e48130, tid 3315
+D/AndroidRuntime( 3320): 
+D/AndroidRuntime( 3320): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3320): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3320): CheckJNI is ON
+D/dalvikvm( 3320): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3320): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3320): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3320): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3320): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3320): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3320): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3320): failed to load memtrack module: -2
+D/AndroidRuntime( 3320): Calling main entry com.android.commands.input.Input
+I/Input   ( 3320): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=420012, downTime=420012, deviceId=-1, source=0x101 }
+I/Input   ( 3320): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=420012, downTime=420012, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3320): Shutting down VM
+D/dalvikvm( 3320): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 3331): 
+D/AndroidRuntime( 3331): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3331): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3331): CheckJNI is ON
+D/dalvikvm( 3331): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3331): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3331): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3331): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3331): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3331): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3331): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3331): failed to load memtrack module: -2
+D/AndroidRuntime( 3331): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3331): Shutting down VM
+D/dalvikvm( 3331): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3331
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3342): HostConnection::get() New Host Connection established 0xb7d71130, tid 3342
+D/AndroidRuntime( 3347): 
+D/AndroidRuntime( 3347): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3347): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3347): CheckJNI is ON
+D/dalvikvm( 3347): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3347): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3347): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3347): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3347): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3347): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3347): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3347): failed to load memtrack module: -2
+D/AndroidRuntime( 3347): Calling main entry com.android.commands.input.Input
+I/Input   ( 3347): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=426623, downTime=426623, deviceId=-1, source=0x101 }
+I/Input   ( 3347): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=426623, downTime=426623, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3347): Shutting down VM
+D/dalvikvm( 3347): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 3358): 
+D/AndroidRuntime( 3358): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3358): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3358): CheckJNI is ON
+D/dalvikvm( 3358): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3358): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3358): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3358): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3358): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3358): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3358): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3358): failed to load memtrack module: -2
+D/AndroidRuntime( 3358): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3358): Shutting down VM
+D/dalvikvm( 3358): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3358
+D/AndroidRuntime( 3369): 
+D/AndroidRuntime( 3369): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3369): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3369): CheckJNI is ON
+D/dalvikvm( 3369): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3369): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3369): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3369): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3369): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3369): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3369): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3369): failed to load memtrack module: -2
+D/AndroidRuntime( 3369): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3369): Shutting down VM
+D/dalvikvm( 3369): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3369
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3380): HostConnection::get() New Host Connection established 0xb7cd0130, tid 3380
+D/AndroidRuntime( 3385): 
+D/AndroidRuntime( 3385): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3385): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3385): CheckJNI is ON
+D/dalvikvm( 3385): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3385): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3385): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3385): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3385): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3385): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3385): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3385): failed to load memtrack module: -2
+D/AndroidRuntime( 3385): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3385): Shutting down VM
+D/dalvikvm( 3385): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3385
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3396): HostConnection::get() New Host Connection established 0xb8df6130, tid 3396
+D/AndroidRuntime( 3401): 
+D/AndroidRuntime( 3401): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3401): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3401): CheckJNI is ON
+D/dalvikvm( 3401): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3401): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3401): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3401): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3401): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3401): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3401): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3401): failed to load memtrack module: -2
+D/AndroidRuntime( 3401): Calling main entry com.android.commands.input.Input
+I/Input   ( 3401): injectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=446832, downTime=446832, deviceId=-1, source=0x101 }
+I/Input   ( 3401): injectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=446832, downTime=446832, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3401): Shutting down VM
+D/dalvikvm( 3401): GC_CONCURRENT freed 96K, 15% free 554K/652K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 3412): 
+D/AndroidRuntime( 3412): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3412): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3412): CheckJNI is ON
+D/dalvikvm( 3412): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3412): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3412): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3412): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3412): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3412): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3412): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3412): failed to load memtrack module: -2
+D/AndroidRuntime( 3412): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3412): Shutting down VM
+D/dalvikvm( 3412): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3412
+D/AndroidRuntime( 3423): 
+D/AndroidRuntime( 3423): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3423): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3423): CheckJNI is ON
+D/dalvikvm( 3423): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3423): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3423): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3423): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3423): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3423): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3423): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3423): failed to load memtrack module: -2
+D/AndroidRuntime( 3423): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3423): Shutting down VM
+D/dalvikvm( 3423): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3423
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3434): HostConnection::get() New Host Connection established 0xb9748130, tid 3434
+D/AndroidRuntime( 3439): 
+D/AndroidRuntime( 3439): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3439): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3439): CheckJNI is ON
+D/dalvikvm( 3439): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3439): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3439): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3439): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3439): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3439): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3439): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3439): failed to load memtrack module: -2
+D/AndroidRuntime( 3439): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3439): Shutting down VM
+D/dalvikvm( 3439): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3439
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3450): HostConnection::get() New Host Connection established 0xb8aa7130, tid 3450
+D/AndroidRuntime( 3455): 
+D/AndroidRuntime( 3455): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3455): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3455): CheckJNI is ON
+D/dalvikvm( 3455): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3455): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3455): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3455): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3455): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3455): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3455): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3455): failed to load memtrack module: -2
+D/AndroidRuntime( 3455): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3455): Shutting down VM
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3455
+D/dalvikvm( 3455): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 1ms+0ms, total 1ms
+D/AndroidRuntime( 3466): 
+D/AndroidRuntime( 3466): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3466): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3466): CheckJNI is ON
+D/dalvikvm( 3466): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3466): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3466): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3466): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3466): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3466): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3466): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3466): failed to load memtrack module: -2
+D/AndroidRuntime( 3466): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3466): Shutting down VM
+D/dalvikvm( 3466): GC_CONCURRENT freed 95K, 15% free 576K/676K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3466
+D/gralloc_ranchu( 1143): gralloc_alloc: Creating ashmem region of size 2457600
+D/        ( 3477): HostConnection::get() New Host Connection established 0xb9381130, tid 3477
+D/AndroidRuntime( 3482): 
+D/AndroidRuntime( 3482): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+W/linker  ( 3482): libdvm.so has text relocations. This is wasting memory and is a security risk. Please fix.
+D/AndroidRuntime( 3482): CheckJNI is ON
+D/dalvikvm( 3482): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3482): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3482): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3482): Added shared lib libnativehelper.so 0x0
+D/dalvikvm( 3482): No JNI_OnLoad found in libnativehelper.so 0x0, skipping init
+D/dalvikvm( 3482): Note: class Landroid/app/ActivityManagerNative; has 179 unimplemented (abstract) methods
+E/memtrack( 3482): Couldn't load memtrack module (No such file or directory)
+E/android.os.Debug( 3482): failed to load memtrack module: -2
+D/AndroidRuntime( 3482): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3482): Shutting down VM
+D/dalvikvm( 3482): GC_CONCURRENT freed 95K, 15% free 577K/676K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1555): START u0 {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras)} from pid 3482

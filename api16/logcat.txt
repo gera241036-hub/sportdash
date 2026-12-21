@@ -1,0 +1,2014 @@
+--------- beginning of /dev/log/main
+D/AndroidRuntime( 1965): 
+D/AndroidRuntime( 1965): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 1965): CheckJNI is ON
+D/dalvikvm( 1965): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 1965): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 1965): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 1965): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 1965): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 1965): Shutting down VM
+I/AndroidRuntime( 1965): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 1965): GC_CONCURRENT freed 97K, 77% free 474K/2048K, paused 0ms+0ms, total 0ms
+--------- beginning of /dev/log/system
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main u=0} from pid 1965
+W/SurfaceTexture( 1138): [StatusBar] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 1981): 
+D/AndroidRuntime( 1981): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 1981): CheckJNI is ON
+D/dalvikvm( 1981): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 1981): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 1981): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 1981): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 1981): Calling main entry com.android.commands.input.Input
+I/Input   ( 1981): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=47595, downTime=47595, deviceId=-1, source=0x101 }
+I/Input   ( 1981): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=47595, downTime=47595, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 1981): Shutting down VM
+I/AndroidRuntime( 1981): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 1981): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 2ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 1993): 
+D/AndroidRuntime( 1993): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 1993): CheckJNI is ON
+D/dalvikvm( 1993): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 1993): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 1993): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 1993): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 1993): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 1993): Shutting down VM
+I/AndroidRuntime( 1993): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 1993): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 1993
+D/AndroidRuntime( 2009): 
+D/AndroidRuntime( 2009): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2009): CheckJNI is ON
+D/dalvikvm( 2009): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2009): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2009): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2009): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2009): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2009): Shutting down VM
+I/AndroidRuntime( 2009): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2009): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2009
+D/AndroidRuntime( 2025): 
+D/AndroidRuntime( 2025): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2025): CheckJNI is ON
+D/dalvikvm( 2025): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2025): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2025): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2025): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2025): Calling main entry com.android.commands.input.Input
+I/Input   ( 2025): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=70635, downTime=70635, deviceId=-1, source=0x101 }
+I/Input   ( 2025): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=70635, downTime=70635, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2025): Shutting down VM
+I/AndroidRuntime( 2025): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2025): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2037): 
+D/AndroidRuntime( 2037): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2037): CheckJNI is ON
+D/dalvikvm( 2037): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2037): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2037): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2037): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2037): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2037): Shutting down VM
+I/AndroidRuntime( 2037): NOTE: attach of thread 'Binder_3' failed
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2037
+D/dalvikvm( 2037): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2053): 
+D/AndroidRuntime( 2053): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2053): CheckJNI is ON
+D/dalvikvm( 2053): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2053): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2053): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2053): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2053): Calling main entry com.android.commands.input.Input
+I/Input   ( 2053): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=81230, downTime=81230, deviceId=-1, source=0x101 }
+I/Input   ( 2053): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=81230, downTime=81230, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2053): Shutting down VM
+I/AndroidRuntime( 2053): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2053): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+1ms, total 1ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2065): 
+D/AndroidRuntime( 2065): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2065): CheckJNI is ON
+D/dalvikvm( 2065): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2065): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2065): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2065): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2065): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2065): Shutting down VM
+D/dalvikvm( 2065): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2065
+D/AndroidRuntime( 2081): 
+D/AndroidRuntime( 2081): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2081): CheckJNI is ON
+D/dalvikvm( 2081): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2081): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2081): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2081): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2081): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2081): Shutting down VM
+I/AndroidRuntime( 2081): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2081): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2081
+E/ThrottleService( 1367): problem during onPollAlarm: java.lang.IllegalStateException: problem parsing stats: java.io.FileNotFoundException: /proc/net/xt_qtaguid/iface_stat_all: open failed: ENOENT (No such file or directory)
+E/ThrottleService( 1367): Error reading data file
+D/AndroidRuntime( 2097): 
+D/AndroidRuntime( 2097): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2097): CheckJNI is ON
+D/dalvikvm( 2097): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2097): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2097): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2097): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2097): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2097): Shutting down VM
+I/AndroidRuntime( 2097): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2097): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2097
+W/SurfaceTexture( 1138): [StatusBar] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2113): 
+D/AndroidRuntime( 2113): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2113): CheckJNI is ON
+D/dalvikvm( 2113): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2113): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2113): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2113): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2113): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2113): Shutting down VM
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2113
+I/AndroidRuntime( 2113): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2113): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 1ms+0ms, total 1ms
+D/AndroidRuntime( 2129): 
+D/AndroidRuntime( 2129): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2129): CheckJNI is ON
+D/dalvikvm( 2129): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2129): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2129): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2129): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2129): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2129): Shutting down VM
+D/dalvikvm( 2129): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2129
+D/dalvikvm( 1503): GC_CONCURRENT freed 327K, 8% free 6562K/7111K, paused 0ms+0ms, total 2ms
+D/AndroidRuntime( 2145): 
+D/AndroidRuntime( 2145): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2145): CheckJNI is ON
+D/dalvikvm( 2145): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2145): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2145): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2145): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2145): Calling main entry com.android.commands.input.Input
+I/Input   ( 2145): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=125245, downTime=125245, deviceId=-1, source=0x101 }
+I/Input   ( 2145): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=125245, downTime=125245, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2145): Shutting down VM
+I/AndroidRuntime( 2145): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2145): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2157): 
+D/AndroidRuntime( 2157): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2157): CheckJNI is ON
+D/dalvikvm( 2157): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2157): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2157): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2157): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2157): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2157): Shutting down VM
+I/AndroidRuntime( 2157): NOTE: attach of thread 'Binder_3' failed
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2157
+D/dalvikvm( 2157): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 1ms+0ms, total 1ms
+D/AndroidRuntime( 2173): 
+D/AndroidRuntime( 2173): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2173): CheckJNI is ON
+D/dalvikvm( 2173): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2173): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2173): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2173): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2173): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2173): Shutting down VM
+I/AndroidRuntime( 2173): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2173): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+1ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2173
+D/AndroidRuntime( 2185): 
+D/AndroidRuntime( 2185): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2185): CheckJNI is ON
+D/dalvikvm( 2185): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2185): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2185): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2185): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2185): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2185): Shutting down VM
+I/AndroidRuntime( 2185): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2185): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2185
+D/AndroidRuntime( 2201): 
+D/AndroidRuntime( 2201): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2201): CheckJNI is ON
+D/dalvikvm( 2201): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2201): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2201): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2201): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2201): Calling main entry com.android.commands.input.Input
+I/Input   ( 2201): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=148467, downTime=148467, deviceId=-1, source=0x101 }
+I/Input   ( 2201): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=148467, downTime=148467, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2201): Shutting down VM
+I/AndroidRuntime( 2201): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2201): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+1ms, total 1ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2213): 
+D/AndroidRuntime( 2213): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2213): CheckJNI is ON
+D/dalvikvm( 2213): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2213): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2213): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2213): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2213): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2213): Shutting down VM
+I/AndroidRuntime( 2213): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2213): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2213
+D/AndroidRuntime( 2229): 
+D/AndroidRuntime( 2229): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2229): CheckJNI is ON
+D/dalvikvm( 2229): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2229): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2229): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2229): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2229): Calling main entry com.android.commands.input.Input
+I/Input   ( 2229): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=158101, downTime=158101, deviceId=-1, source=0x101 }
+I/Input   ( 2229): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=158101, downTime=158101, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2229): Shutting down VM
+I/AndroidRuntime( 2229): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2229): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2241): 
+D/AndroidRuntime( 2241): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2241): CheckJNI is ON
+D/dalvikvm( 2241): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2241): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2241): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2241): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2241): Calling main entry com.android.commands.input.Input
+I/Input   ( 2241): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=160353, downTime=160353, deviceId=-1, source=0x101 }
+I/Input   ( 2241): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=160353, downTime=160353, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2241): Shutting down VM
+I/AndroidRuntime( 2241): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2241): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2253): 
+D/AndroidRuntime( 2253): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2253): CheckJNI is ON
+D/dalvikvm( 2253): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2253): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2253): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2253): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2253): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2253): Shutting down VM
+D/dalvikvm( 2253): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2253
+W/SurfaceTexture( 1138): [StatusBar] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2269): 
+D/AndroidRuntime( 2269): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2269): CheckJNI is ON
+D/dalvikvm( 2269): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2269): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2269): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2269): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2269): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2269): Shutting down VM
+D/dalvikvm( 2269): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/AndroidRuntime( 2269): NOTE: attach of thread 'Binder_3' failed
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2269
+D/AndroidRuntime( 2285): 
+D/AndroidRuntime( 2285): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2285): CheckJNI is ON
+D/dalvikvm( 2285): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2285): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2285): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2285): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2285): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2285): Shutting down VM
+I/AndroidRuntime( 2285): NOTE: attach of thread 'Binder_2' failed
+D/dalvikvm( 2285): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2285
+D/AndroidRuntime( 2300): 
+D/AndroidRuntime( 2300): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2300): CheckJNI is ON
+D/dalvikvm( 2300): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2300): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2300): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2300): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2300): Calling main entry com.android.commands.input.Input
+I/Input   ( 2300): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=187754, downTime=187754, deviceId=-1, source=0x101 }
+I/Input   ( 2300): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=187754, downTime=187754, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2300): Shutting down VM
+I/AndroidRuntime( 2300): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2300): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 1ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2312): 
+D/AndroidRuntime( 2312): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2312): CheckJNI is ON
+D/dalvikvm( 2312): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2312): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2312): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2312): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2312): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2312): Shutting down VM
+I/AndroidRuntime( 2312): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2312): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2312
+D/AndroidRuntime( 2328): 
+D/AndroidRuntime( 2328): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2328): CheckJNI is ON
+D/dalvikvm( 2328): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2328): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2328): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2328): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2328): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2328): Shutting down VM
+I/AndroidRuntime( 2328): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2328): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2328
+D/AndroidRuntime( 2344): 
+D/AndroidRuntime( 2344): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2344): CheckJNI is ON
+D/dalvikvm( 2344): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2344): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2344): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2344): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2344): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2344): Shutting down VM
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2344
+I/AndroidRuntime( 2344): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2344): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+D/AndroidRuntime( 2356): 
+D/AndroidRuntime( 2356): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2356): CheckJNI is ON
+D/dalvikvm( 2356): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2356): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2356): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2356): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2356): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2356): Shutting down VM
+I/AndroidRuntime( 2356): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2356): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2356
+D/AndroidRuntime( 2372): 
+D/AndroidRuntime( 2372): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2372): CheckJNI is ON
+D/dalvikvm( 2372): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2372): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2372): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2372): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2372): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2372): Shutting down VM
+I/AndroidRuntime( 2372): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2372): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2372
+W/SurfaceTexture( 1138): [StatusBar] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2388): 
+D/AndroidRuntime( 2388): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2388): CheckJNI is ON
+D/dalvikvm( 2388): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2388): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2388): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2388): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2388): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2388): Shutting down VM
+I/AndroidRuntime( 2388): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2388): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2388
+D/AndroidRuntime( 2404): 
+D/AndroidRuntime( 2404): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2404): CheckJNI is ON
+D/dalvikvm( 2404): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2404): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2404): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2404): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2404): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2404): Shutting down VM
+I/AndroidRuntime( 2404): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2404): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2404
+D/AndroidRuntime( 2420): 
+D/AndroidRuntime( 2420): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2420): CheckJNI is ON
+D/dalvikvm( 2420): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2420): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2420): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2420): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2420): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2420): Shutting down VM
+I/AndroidRuntime( 2420): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2420): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+1ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2420
+D/AndroidRuntime( 2436): 
+D/AndroidRuntime( 2436): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2436): CheckJNI is ON
+D/dalvikvm( 2436): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2436): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2436): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2436): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2436): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2436): Shutting down VM
+I/AndroidRuntime( 2436): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2436): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2436
+D/AndroidRuntime( 2452): 
+D/AndroidRuntime( 2452): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2452): CheckJNI is ON
+D/dalvikvm( 2452): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2452): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2452): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2452): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2452): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2452): Shutting down VM
+I/AndroidRuntime( 2452): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2452): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2452
+D/AndroidRuntime( 2468): 
+D/AndroidRuntime( 2468): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2468): CheckJNI is ON
+D/dalvikvm( 2468): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2468): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2468): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2468): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2468): Calling main entry com.android.commands.input.Input
+I/Input   ( 2468): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=265491, downTime=265491, deviceId=-1, source=0x101 }
+I/Input   ( 2468): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=265491, downTime=265491, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2468): Shutting down VM
+D/dalvikvm( 2468): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 1ms
+I/AndroidRuntime( 2468): NOTE: attach of thread 'Binder_3' failed
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2480): 
+D/AndroidRuntime( 2480): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2480): CheckJNI is ON
+D/dalvikvm( 2480): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2480): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2480): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2480): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2480): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2480): Shutting down VM
+I/AndroidRuntime( 2480): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2480): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2480
+D/AndroidRuntime( 2496): 
+D/AndroidRuntime( 2496): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2496): CheckJNI is ON
+D/dalvikvm( 2496): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2496): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2496): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2496): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2496): Calling main entry com.android.commands.input.Input
+I/Input   ( 2496): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=276076, downTime=276076, deviceId=-1, source=0x101 }
+I/Input   ( 2496): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=276076, downTime=276076, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2496): Shutting down VM
+I/AndroidRuntime( 2496): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2496): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2508): 
+D/AndroidRuntime( 2508): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2508): CheckJNI is ON
+D/dalvikvm( 2508): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2508): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2508): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2508): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2508): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2508): Shutting down VM
+I/AndroidRuntime( 2508): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2508): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2508
+W/SurfaceTexture( 1138): [StatusBar] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2524): 
+D/AndroidRuntime( 2524): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2524): CheckJNI is ON
+D/dalvikvm( 2524): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2524): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2524): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2524): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2524): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2524): Shutting down VM
+I/AndroidRuntime( 2524): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2524): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2524
+D/AndroidRuntime( 2540): 
+D/AndroidRuntime( 2540): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2540): CheckJNI is ON
+D/dalvikvm( 2540): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2540): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2540): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2540): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2540): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2540): Shutting down VM
+I/AndroidRuntime( 2540): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2540): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2540
+D/AndroidRuntime( 2556): 
+D/AndroidRuntime( 2556): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2556): CheckJNI is ON
+D/dalvikvm( 2556): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2556): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2556): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2556): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2556): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2556): Shutting down VM
+D/dalvikvm( 2556): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2556
+D/AndroidRuntime( 2568): 
+D/AndroidRuntime( 2568): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2568): CheckJNI is ON
+D/dalvikvm( 2568): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2568): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2568): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2568): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2568): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2568): Shutting down VM
+I/AndroidRuntime( 2568): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2568): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2568
+D/AndroidRuntime( 2580): 
+D/AndroidRuntime( 2580): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2580): CheckJNI is ON
+D/dalvikvm( 2580): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2580): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2580): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2580): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2580): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2580): Shutting down VM
+I/AndroidRuntime( 2580): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2580): GC_CONCURRENT freed 94K, 79% free 444K/2048K, paused 0ms+0ms, total 0ms
+I/WindowManager( 1367): Using new display size: 1024x600
+D/AndroidRuntime( 2592): 
+D/AndroidRuntime( 2592): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2592): CheckJNI is ON
+D/dalvikvm( 2592): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2592): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2592): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2592): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2592): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2592): Shutting down VM
+I/AndroidRuntime( 2592): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2592): GC_CONCURRENT freed 99K, 78% free 451K/2048K, paused 0ms+0ms, total 1ms
+D/AndroidRuntime( 2604): 
+D/AndroidRuntime( 2604): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2604): CheckJNI is ON
+D/dalvikvm( 2604): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2604): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2604): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2604): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2604): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2604): Shutting down VM
+I/AndroidRuntime( 2604): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2604): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2604
+D/AndroidRuntime( 2620): 
+D/AndroidRuntime( 2620): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2620): CheckJNI is ON
+D/dalvikvm( 2620): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2620): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2620): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2620): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2620): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2620): Shutting down VM
+I/AndroidRuntime( 2620): NOTE: attach of thread 'Binder_3' failed
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2620
+D/dalvikvm( 2620): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+D/AndroidRuntime( 2636): 
+D/AndroidRuntime( 2636): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2636): CheckJNI is ON
+D/dalvikvm( 2636): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2636): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2636): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2636): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2636): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2636): Shutting down VM
+I/AndroidRuntime( 2636): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2636): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2636
+D/AndroidRuntime( 2648): 
+D/AndroidRuntime( 2648): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2648): CheckJNI is ON
+D/dalvikvm( 2648): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2648): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2648): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2648): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2648): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2648): Shutting down VM
+D/dalvikvm( 2648): GC_CONCURRENT freed 95K, 79% free 444K/2048K, paused 0ms+0ms, total 0ms
+I/WindowManager( 1367): Using new display size: 1024x600
+D/AndroidRuntime( 2660): 
+D/AndroidRuntime( 2660): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2660): CheckJNI is ON
+D/dalvikvm( 2660): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2660): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2660): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2660): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2660): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2660): Shutting down VM
+D/dalvikvm( 2660): GC_CONCURRENT freed 99K, 78% free 451K/2048K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2672): 
+D/AndroidRuntime( 2672): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2672): CheckJNI is ON
+D/dalvikvm( 2672): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2672): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2672): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2672): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2672): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2672): Shutting down VM
+I/AndroidRuntime( 2672): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2672): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2672
+W/SurfaceTexture( 1138): [StatusBar] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2684): 
+D/AndroidRuntime( 2684): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2684): CheckJNI is ON
+D/dalvikvm( 2684): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2684): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2684): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2684): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2684): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2684): Shutting down VM
+I/AndroidRuntime( 2684): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2684): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2684
+D/AndroidRuntime( 2700): 
+D/AndroidRuntime( 2700): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2700): CheckJNI is ON
+D/dalvikvm( 2700): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2700): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2700): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2700): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2700): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2700): Shutting down VM
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2700
+I/AndroidRuntime( 2700): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2700): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2716): 
+D/AndroidRuntime( 2716): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2716): CheckJNI is ON
+D/dalvikvm( 2716): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2716): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2716): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2716): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2716): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2716): Shutting down VM
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2716
+I/AndroidRuntime( 2716): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2716): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2732): 
+D/AndroidRuntime( 2732): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2732): CheckJNI is ON
+D/dalvikvm( 2732): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2732): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2732): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2732): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2732): Calling main entry com.android.commands.input.Input
+I/Input   ( 2732): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=374040, downTime=374040, deviceId=-1, source=0x101 }
+I/Input   ( 2732): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=374040, downTime=374040, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2732): Shutting down VM
+D/dalvikvm( 2732): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 0ms
+I/AndroidRuntime( 2732): NOTE: attach of thread 'Binder_3' failed
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2744): 
+D/AndroidRuntime( 2744): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2744): CheckJNI is ON
+D/dalvikvm( 2744): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2744): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2744): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2744): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2744): Calling main entry com.android.commands.am.Am
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2744
+D/AndroidRuntime( 2744): Shutting down VM
+I/AndroidRuntime( 2744): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2744): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+1ms, total 1ms
+D/AndroidRuntime( 2760): 
+D/AndroidRuntime( 2760): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2760): CheckJNI is ON
+D/dalvikvm( 2760): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2760): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2760): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2760): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2760): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2760): Shutting down VM
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2760
+I/AndroidRuntime( 2760): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2760): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 2776): 
+D/AndroidRuntime( 2776): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2776): CheckJNI is ON
+D/dalvikvm( 2776): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2776): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2776): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2776): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2776): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2776): Shutting down VM
+D/dalvikvm( 2776): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2776
+D/AndroidRuntime( 2792): 
+D/AndroidRuntime( 2792): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2792): CheckJNI is ON
+D/dalvikvm( 2792): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2792): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2792): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2792): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2792): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2792): Shutting down VM
+I/AndroidRuntime( 2792): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2792): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2792
+W/SurfaceTexture( 1138): [StatusBar] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2804): 
+D/AndroidRuntime( 2804): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2804): CheckJNI is ON
+D/dalvikvm( 2804): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2804): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2804): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2804): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2804): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2804): Shutting down VM
+D/dalvikvm( 2804): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2804
+D/AndroidRuntime( 2820): 
+D/AndroidRuntime( 2820): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2820): CheckJNI is ON
+D/dalvikvm( 2820): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2820): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2820): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2820): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2820): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2820): Shutting down VM
+D/dalvikvm( 2820): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2820
+D/AndroidRuntime( 2836): 
+D/AndroidRuntime( 2836): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2836): CheckJNI is ON
+D/dalvikvm( 2836): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2836): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2836): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2836): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2836): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2836): Shutting down VM
+I/AndroidRuntime( 2836): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2836): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2836
+D/dalvikvm( 1367): GC_CONCURRENT freed 661K, 50% free 8268K/16263K, paused 1ms+1ms, total 5ms
+D/AndroidRuntime( 2852): 
+D/AndroidRuntime( 2852): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2852): CheckJNI is ON
+D/dalvikvm( 2852): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2852): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2852): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2852): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2852): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2852): Shutting down VM
+I/AndroidRuntime( 2852): NOTE: attach of thread 'Binder_2' failed
+D/dalvikvm( 2852): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2852
+D/AndroidRuntime( 2867): 
+D/AndroidRuntime( 2867): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2867): CheckJNI is ON
+D/dalvikvm( 2867): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2867): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2867): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2867): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2867): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2867): Shutting down VM
+D/dalvikvm( 2867): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2867
+D/AndroidRuntime( 2879): 
+D/AndroidRuntime( 2879): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2879): CheckJNI is ON
+D/dalvikvm( 2879): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2879): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2879): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2879): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2879): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2879): Shutting down VM
+I/AndroidRuntime( 2879): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2879): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2879
+D/AndroidRuntime( 2895): 
+D/AndroidRuntime( 2895): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2895): CheckJNI is ON
+D/dalvikvm( 2895): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2895): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2895): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2895): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2895): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2895): Shutting down VM
+D/dalvikvm( 2895): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2895
+D/AndroidRuntime( 2907): 
+D/AndroidRuntime( 2907): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2907): CheckJNI is ON
+D/dalvikvm( 2907): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2907): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2907): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2907): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2907): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2907): Shutting down VM
+I/AndroidRuntime( 2907): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2907): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+1ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2907
+W/SurfaceTexture( 1138): [StatusBar] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2923): 
+D/AndroidRuntime( 2923): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2923): CheckJNI is ON
+D/dalvikvm( 2923): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2923): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2923): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2923): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2923): Calling main entry com.android.commands.input.Input
+I/Input   ( 2923): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=468179, downTime=468179, deviceId=-1, source=0x101 }
+I/Input   ( 2923): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=468179, downTime=468179, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2923): Shutting down VM
+I/AndroidRuntime( 2923): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2923): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 1ms+0ms, total 1ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2935): 
+D/AndroidRuntime( 2935): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2935): CheckJNI is ON
+D/dalvikvm( 2935): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2935): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2935): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2935): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2935): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2935): Shutting down VM
+D/dalvikvm( 2935): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/AndroidRuntime( 2935): NOTE: attach of thread 'Binder_3' failed
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2935
+D/AndroidRuntime( 2951): 
+D/AndroidRuntime( 2951): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2951): CheckJNI is ON
+D/dalvikvm( 2951): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2951): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2951): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2951): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2951): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2951): Shutting down VM
+D/dalvikvm( 2951): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2951
+D/AndroidRuntime( 2967): 
+D/AndroidRuntime( 2967): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2967): CheckJNI is ON
+D/dalvikvm( 2967): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2967): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2967): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2967): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2967): Calling main entry com.android.commands.input.Input
+I/Input   ( 2967): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=489169, downTime=489169, deviceId=-1, source=0x101 }
+I/Input   ( 2967): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=489169, downTime=489169, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 2967): Shutting down VM
+I/AndroidRuntime( 2967): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2967): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 1ms+0ms, total 1ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 2979): 
+D/AndroidRuntime( 2979): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2979): CheckJNI is ON
+D/dalvikvm( 2979): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2979): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2979): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2979): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2979): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2979): Shutting down VM
+I/AndroidRuntime( 2979): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2979): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2979
+D/AndroidRuntime( 2995): 
+D/AndroidRuntime( 2995): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 2995): CheckJNI is ON
+D/dalvikvm( 2995): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 2995): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 2995): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 2995): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 2995): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 2995): Shutting down VM
+I/AndroidRuntime( 2995): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 2995): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 2995
+D/AndroidRuntime( 3007): 
+D/AndroidRuntime( 3007): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3007): CheckJNI is ON
+D/dalvikvm( 3007): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3007): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3007): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3007): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3007): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3007): Shutting down VM
+D/dalvikvm( 3007): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3007
+D/AndroidRuntime( 3023): 
+D/AndroidRuntime( 3023): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3023): CheckJNI is ON
+D/dalvikvm( 3023): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3023): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3023): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3023): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3023): Calling main entry com.android.commands.input.Input
+I/Input   ( 3023): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=514388, downTime=514388, deviceId=-1, source=0x101 }
+I/Input   ( 3023): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=514388, downTime=514388, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3023): Shutting down VM
+I/AndroidRuntime( 3023): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3023): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 3035): 
+D/AndroidRuntime( 3035): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3035): CheckJNI is ON
+D/dalvikvm( 3035): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3035): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3035): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3035): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3035): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3035): Shutting down VM
+I/AndroidRuntime( 3035): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3035): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3035
+D/AndroidRuntime( 3051): 
+D/AndroidRuntime( 3051): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3051): CheckJNI is ON
+D/dalvikvm( 3051): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3051): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3051): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3051): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3051): Calling main entry com.android.commands.input.Input
+I/Input   ( 3051): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=522982, downTime=522982, deviceId=-1, source=0x101 }
+I/Input   ( 3051): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=522982, downTime=522982, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3051): Shutting down VM
+I/AndroidRuntime( 3051): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3051): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 3063): 
+D/AndroidRuntime( 3063): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3063): CheckJNI is ON
+D/dalvikvm( 3063): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3063): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3063): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3063): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3063): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3063): Shutting down VM
+I/AndroidRuntime( 3063): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3063): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3063
+W/SurfaceTexture( 1138): [StatusBar] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 3079): 
+D/AndroidRuntime( 3079): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3079): CheckJNI is ON
+D/dalvikvm( 3079): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3079): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3079): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3079): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3079): Calling main entry com.android.commands.input.Input
+I/Input   ( 3079): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=531614, downTime=531614, deviceId=-1, source=0x101 }
+I/Input   ( 3079): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=531614, downTime=531614, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3079): Shutting down VM
+I/AndroidRuntime( 3079): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3079): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 0ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 3091): 
+D/AndroidRuntime( 3091): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3091): CheckJNI is ON
+D/dalvikvm( 3091): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3091): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3091): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3091): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3091): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3091): Shutting down VM
+I/AndroidRuntime( 3091): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3091): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3091
+D/AndroidRuntime( 3103): 
+D/AndroidRuntime( 3103): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3103): CheckJNI is ON
+D/dalvikvm( 3103): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3103): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3103): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3103): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3103): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3103): Shutting down VM
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3103
+I/AndroidRuntime( 3103): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3103): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 3119): 
+D/AndroidRuntime( 3119): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3119): CheckJNI is ON
+D/dalvikvm( 3119): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3119): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3119): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3119): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3119): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3119): Shutting down VM
+I/AndroidRuntime( 3119): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3119): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 1ms+0ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3119
+D/AndroidRuntime( 3135): 
+D/AndroidRuntime( 3135): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3135): CheckJNI is ON
+D/dalvikvm( 3135): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3135): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3135): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3135): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3135): Calling main entry com.android.commands.input.Input
+I/Input   ( 3135): InjectKeyEvent: KeyEvent { action=ACTION_DOWN, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=555790, downTime=555790, deviceId=-1, source=0x101 }
+I/Input   ( 3135): InjectKeyEvent: KeyEvent { action=ACTION_UP, keyCode=KEYCODE_BACK, scanCode=0, metaState=0, flags=0x0, repeatCount=0, eventTime=555790, downTime=555790, deviceId=-1, source=0x101 }
+D/AndroidRuntime( 3135): Shutting down VM
+I/AndroidRuntime( 3135): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3135): GC_CONCURRENT freed 98K, 79% free 440K/2048K, paused 0ms+0ms, total 1ms
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 3147): 
+D/AndroidRuntime( 3147): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3147): CheckJNI is ON
+D/dalvikvm( 3147): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3147): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3147): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3147): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3147): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3147): Shutting down VM
+I/AndroidRuntime( 3147): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3147): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3147
+D/AndroidRuntime( 3159): 
+D/AndroidRuntime( 3159): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3159): CheckJNI is ON
+D/dalvikvm( 3159): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3159): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3159): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3159): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3159): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3159): Shutting down VM
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3159
+D/dalvikvm( 3159): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+D/AndroidRuntime( 3175): 
+D/AndroidRuntime( 3175): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3175): CheckJNI is ON
+D/dalvikvm( 3175): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3175): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3175): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3175): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3175): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3175): Shutting down VM
+I/AndroidRuntime( 3175): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3175): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3175
+D/AndroidRuntime( 3191): 
+D/AndroidRuntime( 3191): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3191): CheckJNI is ON
+D/dalvikvm( 3191): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3191): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3191): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3191): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3191): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3191): Shutting down VM
+I/AndroidRuntime( 3191): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3191): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3191
+W/SurfaceTexture( 1138): [StatusBar] updateTexImage: clearing GL error: 0x502
+W/SurfaceTexture( 1138): [com.android.launcher/com.android.launcher2.Launcher] updateTexImage: clearing GL error: 0x502
+D/AndroidRuntime( 3203): 
+D/AndroidRuntime( 3203): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3203): CheckJNI is ON
+D/dalvikvm( 3203): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3203): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3203): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3203): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3203): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3203): Shutting down VM
+I/AndroidRuntime( 3203): NOTE: attach of thread 'Binder_3' failed
+D/dalvikvm( 3203): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+0ms, total 0ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3203
+D/AndroidRuntime( 3219): 
+D/AndroidRuntime( 3219): >>>>>> AndroidRuntime START com.android.internal.os.RuntimeInit <<<<<<
+D/AndroidRuntime( 3219): CheckJNI is ON
+D/dalvikvm( 3219): Trying to load lib libjavacore.so 0x0
+D/dalvikvm( 3219): Added shared lib libjavacore.so 0x0
+D/dalvikvm( 3219): Trying to load lib libnativehelper.so 0x0
+D/dalvikvm( 3219): Added shared lib libnativehelper.so 0x0
+D/AndroidRuntime( 3219): Calling main entry com.android.commands.am.Am
+D/AndroidRuntime( 3219): Shutting down VM
+D/dalvikvm( 3219): GC_CONCURRENT freed 98K, 77% free 476K/2048K, paused 0ms+1ms, total 1ms
+I/ActivityManager( 1367): START {flg=0x10000000 cmp=com.stradaos.launcher.debug/com.stradaos.launcher.Main (has extras) u=0} from pid 3219
+D/dalvikvm( 1503): GC_CONCURRENT freed 418K, 9% free 6539K/7111K, paused 10ms+0ms, total 12ms
